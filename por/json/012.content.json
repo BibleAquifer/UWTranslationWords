@@ -3370,7 +3370,7 @@
 {
 "id": "keyterm:InfectiousSkinDisease",
 "type": "keyterm",
-"confidence": 0.6711,
+"confidence": 0.6825,
 "match_method": "scored",
 "preferred_label": "doença infecciosa da pele"
 }
@@ -4180,7 +4180,7 @@
 {
 "id": "person:Levi.3",
 "type": "person",
-"confidence": 0.8584,
+"confidence": 0.8608,
 "match_method": "scored",
 "preferred_label": "Levi"
 }
@@ -4606,21 +4606,21 @@
 {
 "id": "place:HermonMount",
 "type": "place",
-"confidence": 0.648,
+"confidence": 0.6436,
 "match_method": "scored",
 "preferred_label": "Monte Hermom"
 },
 {
 "id": "place:HouseOfTheForestOfLebanon",
 "type": "place",
-"confidence": 0.624,
+"confidence": 0.6364,
 "match_method": "scored",
 "preferred_label": "Palácio da Floresta do Líbano"
 },
 {
 "id": "place:LebanonMount",
 "type": "place",
-"confidence": 0.608,
+"confidence": 0.6073,
 "match_method": "scored",
 "preferred_label": "Monte Líbano"
 }
@@ -5529,7 +5529,15 @@
 "language": "por"
 }
 ],
-"acai": []
+"acai": [
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.5605,
+"match_method": "scored",
+"preferred_label": "degrau da porta"
+}
+]
 }
 },
 {
@@ -8244,7 +8252,7 @@
 {
 "id": "keyterm:NewMoonFestival",
 "type": "keyterm",
-"confidence": 0.7491,
+"confidence": 0.7327,
 "match_method": "scored",
 "preferred_label": "festa da lua nova"
 }
@@ -8964,7 +8972,7 @@
 {
 "id": "realia:TheHolyPlace",
 "type": "realia",
-"confidence": 0.6056,
+"confidence": 0.6055,
 "match_method": "scored",
 "preferred_label": "Lugar Santo"
 }
