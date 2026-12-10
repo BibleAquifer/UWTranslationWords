@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>unfoldingWord® Translation Words</b> © 2022 unfoldingWord. Released under CC BY-SA 4.0 license. <cite>unfoldingWord® Translation Words</cite> has been adapted in the following languages: Tok Pisin, Arabic (عربي), French (Français), Hindi (हिंदी), Indonesian (Bahasa Indonesia), Portuguese (Português), Russian (Русский), Spanish (Español), Swahili (Kiswahili), and Simplified Chinese (简体中文) from <cite>unfoldingWord® Translation Words</cite> © 2022 unfoldingWord. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "UWTranslationWords",
-"date_created": "2026-11-18",
+"date_created": "2026-12-09",
 "language": "fra",
 "localizations": [
 "eng",
@@ -39,8 +39,10 @@
 "por",
 "spa",
 "swh",
+"zhs",
 "zht",
-"jpn"
+"jpn",
+"guj"
 ],
 "order": "alphabetical",
 "content_type": "Html"
@@ -51,7 +53,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-11-18T09:45:24.818099"
+"dateCreated": "2026-12-09T17:45:57.277115"
 },
 "idAuthorities": {
 "aquifer": {
@@ -65,7 +67,7 @@
 "primary": {
 "aquifer": {
 "UWTranslationWords": {
-"timestamp": "2026-11-18T09:45:24.818099"
+"timestamp": "2026-12-09T17:45:57.277115"
 }
 }
 },
@@ -260,7 +262,7 @@
 },
 "json/005.content.json": {
 "mimeType": "text/json",
-"size": 640137,
+"size": 642740,
 "scope": {
 "c": [
 "Caïn",
@@ -325,6 +327,7 @@
 "Consacrer",
 "conscience",
 "Conseil",
+"consulter, rechercher, faire des recherches, inspecter, s'enquérir",
 "Consumer",
 "Corinthe",
 "Corne",
@@ -1001,7 +1004,7 @@
 },
 "json/021.content.json": {
 "mimeType": "text/json",
-"size": 691051,
+"size": 689711,
 "scope": {
 "s": [
 "Saba",
@@ -1039,7 +1042,6 @@
 "Scribe",
 "Se lamenter",
 "Se moquer",
-"Se renseigner",
 "Seigneur",
 "Seigneur",
 "Selah",
@@ -1218,7 +1220,7 @@
 },
 "md/003.content.md": {
 "mimeType": "text/markdown",
-"size": 156553
+"size": 156555
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
@@ -1238,7 +1240,7 @@
 },
 "md/027.content.md": {
 "mimeType": "text/markdown",
-"size": 7015
+"size": 7280
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
@@ -1250,7 +1252,7 @@
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
-"size": 179625
+"size": 180632
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
@@ -1262,11 +1264,11 @@
 },
 "md/021.content.md": {
 "mimeType": "text/markdown",
-"size": 184753
+"size": 184303
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 128589
+"size": 128653
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
@@ -1294,7 +1296,7 @@
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 135389
+"size": 135360
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
@@ -1334,7 +1336,7 @@
 },
 "docx/005.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 79112
+"size": 79452
 },
 "docx/006.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -1398,7 +1400,7 @@
 },
 "docx/021.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-"size": 78371
+"size": 78228
 },
 "docx/022.content.docx": {
 "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -1442,7 +1444,7 @@
 },
 "pdf/005.content.pdf": {
 "mimeType": "application/pdf",
-"size": 565788
+"size": 572971
 },
 "pdf/006.content.pdf": {
 "mimeType": "application/pdf",
@@ -1506,7 +1508,7 @@
 },
 "pdf/021.content.pdf": {
 "mimeType": "application/pdf",
-"size": 508339
+"size": 505590
 },
 "pdf/022.content.pdf": {
 "mimeType": "application/pdf",
@@ -1589,6 +1591,11 @@
 "language": "swh",
 "title": "Makabila 12 ya Israeli"
 },
+"zhs": {
+"content_id": 390357,
+"language": "zhs",
+"title": "以色列的12个支派"
+},
 "zht": {
 "content_id": 390357,
 "language": "zht",
@@ -1635,6 +1642,11 @@
 "content_id": 626852,
 "language": "swh",
 "title": "Aroni"
+},
+"zhs": {
+"content_id": 390358,
+"language": "zhs",
+"title": "亚伦"
 },
 "zht": {
 "content_id": 390358,
@@ -1683,6 +1695,11 @@
 "language": "swh",
 "title": "Abeli"
 },
+"zhs": {
+"content_id": 390359,
+"language": "zhs",
+"title": "亚伯"
+},
 "zht": {
 "content_id": 390359,
 "language": "zht",
@@ -1729,6 +1746,11 @@
 "content_id": 626853,
 "language": "swh",
 "title": "Abiathari"
+},
+"zhs": {
+"content_id": 390360,
+"language": "zhs",
+"title": "亚比亚他"
 },
 "zht": {
 "content_id": 390360,
@@ -1777,6 +1799,11 @@
 "language": "swh",
 "title": "Abiya"
 },
+"zhs": {
+"content_id": 390361,
+"language": "zhs",
+"title": "亚比亚"
+},
 "zht": {
 "content_id": 390361,
 "language": "zht",
@@ -1824,6 +1851,11 @@
 "language": "swh",
 "title": "Abimeleki"
 },
+"zhs": {
+"content_id": 390362,
+"language": "zhs",
+"title": "亚比米勒"
+},
 "zht": {
 "content_id": 390362,
 "language": "zht",
@@ -1870,6 +1902,11 @@
 "content_id": 626855,
 "language": "swh",
 "title": "Abneri"
+},
+"zhs": {
+"content_id": 390363,
+"language": "zhs",
+"title": "押尼珥"
 },
 "zht": {
 "content_id": 390363,
@@ -1923,6 +1960,11 @@
 "language": "jpn",
 "title": "Abomination"
 },
+"zhs": {
+"content_id": 390364,
+"language": "zhs",
+"title": "憎恶"
+},
 "zht": {
 "content_id": 390364,
 "language": "zht",
@@ -1969,6 +2011,11 @@
 "content_id": 575355,
 "language": "swh",
 "title": "Abrahamu"
+},
+"zhs": {
+"content_id": 390365,
+"language": "zhs",
+"title": "亚伯拉罕"
 },
 "zht": {
 "content_id": 390365,
@@ -2017,6 +2064,11 @@
 "language": "swh",
 "title": "Absalomu"
 },
+"zhs": {
+"content_id": 390366,
+"language": "zhs",
+"title": "押沙龙"
+},
 "zht": {
 "content_id": 390366,
 "language": "zht",
@@ -2063,6 +2115,11 @@
 "content_id": 626857,
 "language": "swh",
 "title": "Shimo la Kuzimu"
+},
+"zhs": {
+"content_id": 390367,
+"language": "zhs",
+"title": "深渊"
 },
 "zht": {
 "content_id": 390367,
@@ -2111,6 +2168,11 @@
 "language": "swh",
 "title": "Mumvi"
 },
+"zhs": {
+"content_id": 390368,
+"language": "zhs",
+"title": "皂荚木"
+},
 "zht": {
 "content_id": 390368,
 "language": "zht",
@@ -2157,6 +2219,11 @@
 "content_id": 626859,
 "language": "swh",
 "title": "Kukubali"
+},
+"zhs": {
+"content_id": 390369,
+"language": "zhs",
+"title": "承认"
 },
 "zht": {
 "content_id": 390369,
@@ -2205,6 +2272,11 @@
 "language": "swh",
 "title": "Adamu"
 },
+"zhs": {
+"content_id": 390370,
+"language": "zhs",
+"title": "亚当"
+},
 "zht": {
 "content_id": 390370,
 "language": "zht",
@@ -2251,6 +2323,11 @@
 "content_id": 626861,
 "language": "swh",
 "title": "Onya"
+},
+"zhs": {
+"content_id": 390371,
+"language": "zhs",
+"title": "告诫"
 },
 "zht": {
 "content_id": 390371,
@@ -2299,6 +2376,11 @@
 "language": "swh",
 "title": "Adonia"
 },
+"zhs": {
+"content_id": 390372,
+"language": "zhs",
+"title": "亚多尼雅"
+},
 "zht": {
 "content_id": 390372,
 "language": "zht",
@@ -2345,6 +2427,11 @@
 "content_id": 626863,
 "language": "swh",
 "title": "Upokeaji"
+},
+"zhs": {
+"content_id": 390373,
+"language": "zhs",
+"title": "收养"
 },
 "zht": {
 "content_id": 390373,
@@ -2398,6 +2485,11 @@
 "language": "jpn",
 "title": "Adultery"
 },
+"zhs": {
+"content_id": 390374,
+"language": "zhs",
+"title": "奸淫"
+},
 "zht": {
 "content_id": 390374,
 "language": "zht",
@@ -2444,6 +2536,11 @@
 "content_id": 575357,
 "language": "swh",
 "title": "Mpinzani"
+},
+"zhs": {
+"content_id": 390375,
+"language": "zhs",
+"title": "仇敌"
 },
 "zht": {
 "content_id": 390375,
@@ -2492,6 +2589,11 @@
 "language": "swh",
 "title": "Kutesa"
 },
+"zhs": {
+"content_id": 390376,
+"language": "zhs",
+"title": "痛苦"
+},
 "zht": {
 "content_id": 390376,
 "language": "zht",
@@ -2538,6 +2640,11 @@
 "content_id": 575358,
 "language": "swh",
 "title": "Umri"
+},
+"zhs": {
+"content_id": 390378,
+"language": "zhs",
+"title": "年龄"
 },
 "zht": {
 "content_id": 390378,
@@ -2586,6 +2693,11 @@
 "language": "swh",
 "title": "Ahabu"
 },
+"zhs": {
+"content_id": 390379,
+"language": "zhs",
+"title": "亚哈"
+},
 "zht": {
 "content_id": 390379,
 "language": "zht",
@@ -2632,6 +2744,11 @@
 "content_id": 626867,
 "language": "swh",
 "title": "Ahasuero"
+},
+"zhs": {
+"content_id": 390380,
+"language": "zhs",
+"title": "亚哈随鲁"
 },
 "zht": {
 "content_id": 390380,
@@ -2680,6 +2797,11 @@
 "language": "swh",
 "title": "Ahazi"
 },
+"zhs": {
+"content_id": 390381,
+"language": "zhs",
+"title": "亚哈斯"
+},
 "zht": {
 "content_id": 390381,
 "language": "zht",
@@ -2726,6 +2848,11 @@
 "content_id": 626868,
 "language": "swh",
 "title": "Ahazia"
+},
+"zhs": {
+"content_id": 390382,
+"language": "zhs",
+"title": "亚哈谢"
 },
 "zht": {
 "content_id": 390382,
@@ -2774,6 +2901,11 @@
 "language": "swh",
 "title": "Ahiya"
 },
+"zhs": {
+"content_id": 390383,
+"language": "zhs",
+"title": "亚希雅"
+},
 "zht": {
 "content_id": 390383,
 "language": "zht",
@@ -2820,6 +2952,11 @@
 "content_id": 626870,
 "language": "swh",
 "title": "Ai"
+},
+"zhs": {
+"content_id": 390384,
+"language": "zhs",
+"title": "艾城"
 },
 "zht": {
 "content_id": 390384,
@@ -2868,6 +3005,11 @@
 "language": "swh",
 "title": "Tarumbeta"
 },
+"zhs": {
+"content_id": 390385,
+"language": "zhs",
+"title": "警报"
+},
 "zht": {
 "content_id": 390385,
 "language": "zht",
@@ -2914,6 +3056,11 @@
 "content_id": 626872,
 "language": "swh",
 "title": "Mwenyezi"
+},
+"zhs": {
+"content_id": 390386,
+"language": "zhs",
+"title": "全能者"
 },
 "zht": {
 "content_id": 390386,
@@ -2962,6 +3109,11 @@
 "language": "swh",
 "title": "Sadaka"
 },
+"zhs": {
+"content_id": 390387,
+"language": "zhs",
+"title": "施舍"
+},
 "zht": {
 "content_id": 390387,
 "language": "zht",
@@ -3008,6 +3160,11 @@
 "content_id": 575361,
 "language": "swh",
 "title": "Madhabahu"
+},
+"zhs": {
+"content_id": 390388,
+"language": "zhs",
+"title": "祭坛"
 },
 "zht": {
 "content_id": 390388,
@@ -3056,6 +3213,11 @@
 "language": "swh",
 "title": "Madhabahu ya Uvumba"
 },
+"zhs": {
+"content_id": 390389,
+"language": "zhs",
+"title": "香坛"
+},
 "zht": {
 "content_id": 390389,
 "language": "zht",
@@ -3102,6 +3264,11 @@
 "content_id": 626874,
 "language": "swh",
 "title": "Waamaleki"
+},
+"zhs": {
+"content_id": 390390,
+"language": "zhs",
+"title": "亚玛力人"
 },
 "zht": {
 "content_id": 390390,
@@ -3150,6 +3317,11 @@
 "language": "swh",
 "title": "Amazia"
 },
+"zhs": {
+"content_id": 390391,
+"language": "zhs",
+"title": "亚玛谢"
+},
 "zht": {
 "content_id": 390391,
 "language": "zht",
@@ -3196,6 +3368,11 @@
 "content_id": 575362,
 "language": "swh",
 "title": "Amina"
+},
+"zhs": {
+"content_id": 390392,
+"language": "zhs",
+"title": "阿们"
 },
 "zht": {
 "content_id": 390392,
@@ -3244,6 +3421,11 @@
 "language": "swh",
 "title": "Amoni"
 },
+"zhs": {
+"content_id": 390393,
+"language": "zhs",
+"title": "亚扪"
+},
 "zht": {
 "content_id": 390393,
 "language": "zht",
@@ -3290,6 +3472,11 @@
 "content_id": 626877,
 "language": "swh",
 "title": "Amnoni"
+},
+"zhs": {
+"content_id": 390394,
+"language": "zhs",
+"title": "暗嫩"
 },
 "zht": {
 "content_id": 390394,
@@ -3338,6 +3525,11 @@
 "language": "swh",
 "title": "Waamori"
 },
+"zhs": {
+"content_id": 390395,
+"language": "zhs",
+"title": "亚摩利人"
+},
 "zht": {
 "content_id": 390395,
 "language": "zht",
@@ -3384,6 +3576,11 @@
 "content_id": 626879,
 "language": "swh",
 "title": "Amosi"
+},
+"zhs": {
+"content_id": 390396,
+"language": "zhs",
+"title": "阿摩司"
 },
 "zht": {
 "content_id": 390396,
@@ -3432,6 +3629,11 @@
 "language": "swh",
 "title": "Amozi"
 },
+"zhs": {
+"content_id": 390397,
+"language": "zhs",
+"title": "亚摩斯"
+},
 "zht": {
 "content_id": 390397,
 "language": "zht",
@@ -3478,6 +3680,11 @@
 "content_id": 575363,
 "language": "swh",
 "title": "Andrea"
+},
+"zhs": {
+"content_id": 390399,
+"language": "zhs",
+"title": "安得烈"
 },
 "zht": {
 "content_id": 390399,
@@ -3526,6 +3733,11 @@
 "language": "swh",
 "title": "Malaika"
 },
+"zhs": {
+"content_id": 390400,
+"language": "zhs",
+"title": "天使"
+},
 "zht": {
 "content_id": 390400,
 "language": "zht",
@@ -3572,6 +3784,11 @@
 "content_id": 626882,
 "language": "swh",
 "title": "Uchungu"
+},
+"zhs": {
+"content_id": 390401,
+"language": "zhs",
+"title": "痛苦"
 },
 "zht": {
 "content_id": 390401,
@@ -3620,6 +3837,11 @@
 "language": "swh",
 "title": "Anasi"
 },
+"zhs": {
+"content_id": 390402,
+"language": "zhs",
+"title": "亚那"
+},
 "zht": {
 "content_id": 390402,
 "language": "zht",
@@ -3666,6 +3888,11 @@
 "content_id": 575365,
 "language": "swh",
 "title": "Paka mafuta"
+},
+"zhs": {
+"content_id": 390403,
+"language": "zhs",
+"title": "膏抹"
 },
 "zht": {
 "content_id": 390403,
@@ -3714,6 +3941,11 @@
 "language": "swh",
 "title": "mpinga Kristo"
 },
+"zhs": {
+"content_id": 390404,
+"language": "zhs",
+"title": "敌基督"
+},
 "zht": {
 "content_id": 390404,
 "language": "zht",
@@ -3760,6 +3992,11 @@
 "content_id": 626885,
 "language": "swh",
 "title": "Antiokia"
+},
+"zhs": {
+"content_id": 390405,
+"language": "zhs",
+"title": "安提阿"
 },
 "zht": {
 "content_id": 390405,
@@ -3808,6 +4045,11 @@
 "language": "swh",
 "title": "Apolo"
 },
+"zhs": {
+"content_id": 390406,
+"language": "zhs",
+"title": "亚波罗"
+},
 "zht": {
 "content_id": 390406,
 "language": "zht",
@@ -3854,6 +4096,11 @@
 "content_id": 575366,
 "language": "swh",
 "title": "mtume"
+},
+"zhs": {
+"content_id": 390407,
+"language": "zhs",
+"title": "使徒"
 },
 "zht": {
 "content_id": 390407,
@@ -3902,6 +4149,11 @@
 "language": "swh",
 "title": "Kuteua"
 },
+"zhs": {
+"content_id": 390408,
+"language": "zhs",
+"title": "任命"
+},
 "zht": {
 "content_id": 390408,
 "language": "zht",
@@ -3948,6 +4200,11 @@
 "content_id": 626887,
 "language": "swh",
 "title": "Akila"
+},
+"zhs": {
+"content_id": 390409,
+"language": "zhs",
+"title": "亚居拉"
 },
 "zht": {
 "content_id": 390409,
@@ -3996,6 +4253,11 @@
 "language": "swh",
 "title": "Araba"
 },
+"zhs": {
+"content_id": 390410,
+"language": "zhs",
+"title": "亚拉巴"
+},
 "zht": {
 "content_id": 390410,
 "language": "zht",
@@ -4042,6 +4304,11 @@
 "content_id": 626889,
 "language": "swh",
 "title": "Waarabu"
+},
+"zhs": {
+"content_id": 390411,
+"language": "zhs",
+"title": "阿拉伯"
 },
 "zht": {
 "content_id": 390411,
@@ -4090,6 +4357,11 @@
 "language": "swh",
 "title": "Aramu"
 },
+"zhs": {
+"content_id": 390412,
+"language": "zhs",
+"title": "亚兰"
+},
 "zht": {
 "content_id": 390412,
 "language": "zht",
@@ -4136,6 +4408,11 @@
 "content_id": 626891,
 "language": "swh",
 "title": "Ararati"
+},
+"zhs": {
+"content_id": 390413,
+"language": "zhs",
+"title": "亚拉腊"
 },
 "zht": {
 "content_id": 390413,
@@ -4184,6 +4461,11 @@
 "language": "swh",
 "title": "Mshale"
 },
+"zhs": {
+"content_id": 390414,
+"language": "zhs",
+"title": "弓箭手"
+},
 "zht": {
 "content_id": 390414,
 "language": "zht",
@@ -4230,6 +4512,11 @@
 "content_id": 575368,
 "language": "swh",
 "title": "Safina"
+},
+"zhs": {
+"content_id": 390415,
+"language": "zhs",
+"title": "方舟"
 },
 "zht": {
 "content_id": 390415,
@@ -4278,6 +4565,11 @@
 "language": "swh",
 "title": "Sanduku la Agano"
 },
+"zhs": {
+"content_id": 390416,
+"language": "zhs",
+"title": "约柜"
+},
 "zht": {
 "content_id": 390416,
 "language": "zht",
@@ -4324,6 +4616,11 @@
 "content_id": 626894,
 "language": "swh",
 "title": "Silaha"
+},
+"zhs": {
+"content_id": 390417,
+"language": "zhs",
+"title": "军装"
 },
 "zht": {
 "content_id": 390417,
@@ -4372,6 +4669,11 @@
 "language": "swh",
 "title": "Mwenye kiburi"
 },
+"zhs": {
+"content_id": 390418,
+"language": "zhs",
+"title": "傲慢"
+},
 "zht": {
 "content_id": 390418,
 "language": "zht",
@@ -4418,6 +4720,11 @@
 "content_id": 626896,
 "language": "swh",
 "title": "Artashasta"
+},
+"zhs": {
+"content_id": 390419,
+"language": "zhs",
+"title": "亚达薛西"
 },
 "zht": {
 "content_id": 390419,
@@ -4466,6 +4773,11 @@
 "language": "swh",
 "title": "Asa"
 },
+"zhs": {
+"content_id": 390420,
+"language": "zhs",
+"title": "亚撒"
+},
 "zht": {
 "content_id": 390420,
 "language": "zht",
@@ -4512,6 +4824,11 @@
 "content_id": 626897,
 "language": "swh",
 "title": "Asafu"
+},
+"zhs": {
+"content_id": 390421,
+"language": "zhs",
+"title": "亚萨"
 },
 "zht": {
 "content_id": 390421,
@@ -4560,6 +4877,11 @@
 "language": "swh",
 "title": "Ashdodi"
 },
+"zhs": {
+"content_id": 390422,
+"language": "zhs",
+"title": "亚实突"
+},
 "zht": {
 "content_id": 390422,
 "language": "zht",
@@ -4606,6 +4928,11 @@
 "content_id": 626899,
 "language": "swh",
 "title": "Asheri"
+},
+"zhs": {
+"content_id": 390423,
+"language": "zhs",
+"title": "亚设"
 },
 "zht": {
 "content_id": 390423,
@@ -4654,6 +4981,11 @@
 "language": "swh",
 "title": "Asherimu"
 },
+"zhs": {
+"content_id": 390424,
+"language": "zhs",
+"title": "亚舍拉"
+},
 "zht": {
 "content_id": 390424,
 "language": "zht",
@@ -4700,6 +5032,11 @@
 "content_id": 626901,
 "language": "swh",
 "title": "Ashkeloni"
+},
+"zhs": {
+"content_id": 390425,
+"language": "zhs",
+"title": "亚实基伦"
 },
 "zht": {
 "content_id": 390425,
@@ -4748,6 +5085,11 @@
 "language": "swh",
 "title": "Asia"
 },
+"zhs": {
+"content_id": 390426,
+"language": "zhs",
+"title": "亚细亚"
+},
 "zht": {
 "content_id": 390426,
 "language": "zht",
@@ -4794,6 +5136,11 @@
 "content_id": 575370,
 "language": "swh",
 "title": "Mkutano"
+},
+"zhs": {
+"content_id": 390427,
+"language": "zhs",
+"title": "集会"
 },
 "zht": {
 "content_id": 390427,
@@ -4842,6 +5189,11 @@
 "language": "swh",
 "title": "Kabidhi"
 },
+"zhs": {
+"content_id": 390428,
+"language": "zhs",
+"title": "指派"
+},
 "zht": {
 "content_id": 390428,
 "language": "zht",
@@ -4888,6 +5240,11 @@
 "content_id": 626904,
 "language": "swh",
 "title": "Ashuru"
+},
+"zhs": {
+"content_id": 390429,
+"language": "zhs",
+"title": "亚述"
 },
 "zht": {
 "content_id": 390429,
@@ -4936,6 +5293,11 @@
 "language": "swh",
 "title": "Athalia"
 },
+"zhs": {
+"content_id": 390430,
+"language": "zhs",
+"title": "亚她利雅"
+},
 "zht": {
 "content_id": 390430,
 "language": "zht",
@@ -4982,6 +5344,11 @@
 "content_id": 626906,
 "language": "swh",
 "title": "Upatanisho"
+},
+"zhs": {
+"content_id": 390431,
+"language": "zhs",
+"title": "赎罪"
 },
 "zht": {
 "content_id": 390431,
@@ -5030,6 +5397,11 @@
 "language": "swh",
 "title": "Kifuniko cha Upatanisho"
 },
+"zhs": {
+"content_id": 390432,
+"language": "zhs",
+"title": "赎罪盖"
+},
 "zht": {
 "content_id": 390432,
 "language": "zht",
@@ -5076,6 +5448,11 @@
 "content_id": 575371,
 "language": "swh",
 "title": "Mamlaka"
+},
+"zhs": {
+"content_id": 390433,
+"language": "zhs",
+"title": "权柄"
 },
 "zht": {
 "content_id": 390433,
@@ -5124,6 +5501,11 @@
 "language": "swh",
 "title": "Kulipiza kisasi"
 },
+"zhs": {
+"content_id": 390434,
+"language": "zhs",
+"title": "报仇"
+},
 "zht": {
 "content_id": 390434,
 "language": "zht",
@@ -5170,6 +5552,11 @@
 "content_id": 626909,
 "language": "swh",
 "title": "Ajabu"
+},
+"zhs": {
+"content_id": 390435,
+"language": "zhs",
+"title": "敬畏"
 },
 "zht": {
 "content_id": 390435,
@@ -5218,6 +5605,11 @@
 "language": "swh",
 "title": "Shoka"
 },
+"zhs": {
+"content_id": 390436,
+"language": "zhs",
+"title": "斧子"
+},
 "zht": {
 "content_id": 390436,
 "language": "zht",
@@ -5264,6 +5656,11 @@
 "content_id": 626910,
 "language": "swh",
 "title": "Azaria"
+},
+"zhs": {
+"content_id": 390437,
+"language": "zhs",
+"title": "亚撒利雅"
 },
 "zht": {
 "content_id": 390437,
@@ -5312,6 +5709,11 @@
 "language": "swh",
 "title": "Baali"
 },
+"zhs": {
+"content_id": 390438,
+"language": "zhs",
+"title": "巴力"
+},
 "zht": {
 "content_id": 390438,
 "language": "zht",
@@ -5358,6 +5760,11 @@
 "content_id": 626912,
 "language": "swh",
 "title": "Baasha"
+},
+"zhs": {
+"content_id": 390439,
+"language": "zhs",
+"title": "巴沙"
 },
 "zht": {
 "content_id": 390439,
@@ -5406,6 +5813,11 @@
 "language": "swh",
 "title": "Babeli"
 },
+"zhs": {
+"content_id": 390440,
+"language": "zhs",
+"title": "巴别"
+},
 "zht": {
 "content_id": 390440,
 "language": "zht",
@@ -5452,6 +5864,11 @@
 "content_id": 575373,
 "language": "swh",
 "title": "Babuloni"
+},
+"zhs": {
+"content_id": 390441,
+"language": "zhs",
+"title": "巴比伦"
 },
 "zht": {
 "content_id": 390441,
@@ -5500,6 +5917,11 @@
 "language": "swh",
 "title": "Balaamu"
 },
+"zhs": {
+"content_id": 390442,
+"language": "zhs",
+"title": "巴兰"
+},
 "zht": {
 "content_id": 390442,
 "language": "zht",
@@ -5546,6 +5968,11 @@
 "content_id": 626915,
 "language": "swh",
 "title": "Karamu"
+},
+"zhs": {
+"content_id": 390443,
+"language": "zhs",
+"title": "筵席"
 },
 "zht": {
 "content_id": 390443,
@@ -5594,6 +6021,11 @@
 "language": "swh",
 "title": "Batiza"
 },
+"zhs": {
+"content_id": 390444,
+"language": "zhs",
+"title": "施洗"
+},
 "zht": {
 "content_id": 390444,
 "language": "zht",
@@ -5640,6 +6072,11 @@
 "content_id": 575375,
 "language": "swh",
 "title": "Baraba"
+},
+"zhs": {
+"content_id": 390445,
+"language": "zhs",
+"title": "巴拉巴"
 },
 "zht": {
 "content_id": 390445,
@@ -5688,6 +6125,11 @@
 "language": "swh",
 "title": "Shayiri"
 },
+"zhs": {
+"content_id": 390446,
+"language": "zhs",
+"title": "大麦"
+},
 "zht": {
 "content_id": 390446,
 "language": "zht",
@@ -5734,6 +6176,11 @@
 "content_id": 626917,
 "language": "swh",
 "title": "Barnaba"
+},
+"zhs": {
+"content_id": 390447,
+"language": "zhs",
+"title": "巴拿巴"
 },
 "zht": {
 "content_id": 390447,
@@ -5782,6 +6229,11 @@
 "language": "swh",
 "title": "kame"
 },
+"zhs": {
+"content_id": 390448,
+"language": "zhs",
+"title": "不生育"
+},
 "zht": {
 "content_id": 390448,
 "language": "zht",
@@ -5828,6 +6280,11 @@
 "content_id": 575376,
 "language": "swh",
 "title": "Bartholomayo"
+},
+"zhs": {
+"content_id": 390449,
+"language": "zhs",
+"title": "巴多罗买"
 },
 "zht": {
 "content_id": 390449,
@@ -5876,6 +6333,11 @@
 "language": "swh",
 "title": "Baruku"
 },
+"zhs": {
+"content_id": 390450,
+"language": "zhs",
+"title": "巴录"
+},
 "zht": {
 "content_id": 390450,
 "language": "zht",
@@ -5922,6 +6384,11 @@
 "content_id": 626920,
 "language": "swh",
 "title": "Bashani"
+},
+"zhs": {
+"content_id": 390451,
+"language": "zhs",
+"title": "巴珊"
 },
 "zht": {
 "content_id": 390451,
@@ -5970,6 +6437,11 @@
 "language": "swh",
 "title": "Bathsheba"
 },
+"zhs": {
+"content_id": 390452,
+"language": "zhs",
+"title": "拔示巴"
+},
 "zht": {
 "content_id": 390452,
 "language": "zht",
@@ -6016,6 +6488,11 @@
 "content_id": 575377,
 "language": "swh",
 "title": "Zaa"
+},
+"zhs": {
+"content_id": 390456,
+"language": "zhs",
+"title": "生"
 },
 "zht": {
 "content_id": 390456,
@@ -6064,6 +6541,11 @@
 "language": "swh",
 "title": "Mnyama Dubu"
 },
+"zhs": {
+"content_id": 390457,
+"language": "zhs",
+"title": "熊-动物"
+},
 "zht": {
 "content_id": 390457,
 "language": "zht",
@@ -6110,6 +6592,11 @@
 "content_id": 626926,
 "language": "swh",
 "title": "Mnyama"
+},
+"zhs": {
+"content_id": 390458,
+"language": "zhs",
+"title": "兽"
 },
 "zht": {
 "content_id": 390458,
@@ -6158,6 +6645,11 @@
 "language": "swh",
 "title": "Beelzebuli"
 },
+"zhs": {
+"content_id": 390459,
+"language": "zhs",
+"title": "别西卜"
+},
 "zht": {
 "content_id": 390459,
 "language": "zht",
@@ -6204,6 +6696,11 @@
 "content_id": 626927,
 "language": "swh",
 "title": "Beer-sheba"
+},
+"zhs": {
+"content_id": 390460,
+"language": "zhs",
+"title": "别是巴"
 },
 "zht": {
 "content_id": 390460,
@@ -6252,6 +6749,11 @@
 "language": "swh",
 "title": "Omba"
 },
+"zhs": {
+"content_id": 390462,
+"language": "zhs",
+"title": "乞求"
+},
 "zht": {
 "content_id": 390462,
 "language": "zht",
@@ -6298,6 +6800,11 @@
 "content_id": 575380,
 "language": "swh",
 "title": "Amini"
+},
+"zhs": {
+"content_id": 390464,
+"language": "zhs",
+"title": "相信"
 },
 "zht": {
 "content_id": 390464,
@@ -6346,6 +6853,11 @@
 "language": "swh",
 "title": "Mpendwa"
 },
+"zhs": {
+"content_id": 369006,
+"language": "zhs",
+"title": "亲爱的"
+},
 "zht": {
 "content_id": 369006,
 "language": "zht",
@@ -6392,6 +6904,11 @@
 "content_id": 626930,
 "language": "swh",
 "title": "Benaya"
+},
+"zhs": {
+"content_id": 390465,
+"language": "zhs",
+"title": "比拿雅"
 },
 "zht": {
 "content_id": 390465,
@@ -6440,6 +6957,11 @@
 "language": "swh",
 "title": "Benyamini"
 },
+"zhs": {
+"content_id": 390466,
+"language": "zhs",
+"title": "便雅悯"
+},
 "zht": {
 "content_id": 390466,
 "language": "zht",
@@ -6486,6 +7008,11 @@
 "content_id": 626932,
 "language": "swh",
 "title": "Beroya"
+},
+"zhs": {
+"content_id": 390467,
+"language": "zhs",
+"title": "庇哩亚"
 },
 "zht": {
 "content_id": 390467,
@@ -6534,6 +7061,11 @@
 "language": "swh",
 "title": "Bethania"
 },
+"zhs": {
+"content_id": 390468,
+"language": "zhs",
+"title": "伯大尼"
+},
 "zht": {
 "content_id": 390468,
 "language": "zht",
@@ -6580,6 +7112,11 @@
 "content_id": 626933,
 "language": "swh",
 "title": "Betheli"
+},
+"zhs": {
+"content_id": 390469,
+"language": "zhs",
+"title": "伯特利"
 },
 "zht": {
 "content_id": 390469,
@@ -6628,6 +7165,11 @@
 "language": "swh",
 "title": "Bethlehemu"
 },
+"zhs": {
+"content_id": 390470,
+"language": "zhs",
+"title": "伯利恒"
+},
 "zht": {
 "content_id": 390470,
 "language": "zht",
@@ -6674,6 +7216,11 @@
 "content_id": 626934,
 "language": "swh",
 "title": "Beth shemeshi"
+},
+"zhs": {
+"content_id": 390471,
+"language": "zhs",
+"title": "伯·示麦"
 },
 "zht": {
 "content_id": 390471,
@@ -6722,6 +7269,11 @@
 "language": "swh",
 "title": "Bethueli"
 },
+"zhs": {
+"content_id": 390472,
+"language": "zhs",
+"title": "彼土利"
+},
 "zht": {
 "content_id": 390472,
 "language": "zht",
@@ -6768,6 +7320,11 @@
 "content_id": 575384,
 "language": "swh",
 "title": "Kusaliti"
+},
+"zhs": {
+"content_id": 390473,
+"language": "zhs",
+"title": "背叛"
 },
 "zht": {
 "content_id": 390473,
@@ -6816,6 +7373,11 @@
 "language": "swh",
 "title": "Siku ya Wakati wa Biblia"
 },
+"zhs": {
+"content_id": 390474,
+"language": "zhs",
+"title": "圣经时间——日"
+},
 "zht": {
 "content_id": 390474,
 "language": "zht",
@@ -6862,6 +7424,11 @@
 "content_id": 575386,
 "language": "swh",
 "title": "Saa ya Wakati wa Kibiblia"
+},
+"zhs": {
+"content_id": 390475,
+"language": "zhs",
+"title": "圣经时间——时辰"
 },
 "zht": {
 "content_id": 390475,
@@ -6910,6 +7477,11 @@
 "language": "swh",
 "title": "Mwezi wa Wakati wa Kibiblia"
 },
+"zhs": {
+"content_id": 390476,
+"language": "zhs",
+"title": "圣经时间——月"
+},
 "zht": {
 "content_id": 390476,
 "language": "zht",
@@ -6956,6 +7528,11 @@
 "content_id": 575387,
 "language": "swh",
 "title": "Zamu ya usiku Wakati wa Biblia"
+},
+"zhs": {
+"content_id": 390477,
+"language": "zhs",
+"title": "圣经时间——更次"
 },
 "zht": {
 "content_id": 390477,
@@ -7004,6 +7581,11 @@
 "language": "swh",
 "title": "Juma la Wakati wa Kibiblia"
 },
+"zhs": {
+"content_id": 390478,
+"language": "zhs",
+"title": "圣经时间——周"
+},
 "zht": {
 "content_id": 390478,
 "language": "zht",
@@ -7050,6 +7632,11 @@
 "content_id": 575388,
 "language": "swh",
 "title": "Mwaka wa Wakati wa Kibiblia"
+},
+"zhs": {
+"content_id": 390479,
+"language": "zhs",
+"title": "圣经时间——年"
 },
 "zht": {
 "content_id": 390479,
@@ -7098,6 +7685,11 @@
 "language": "swh",
 "title": "Haki ya kuzaliwa"
 },
+"zhs": {
+"content_id": 390481,
+"language": "zhs",
+"title": "长子名分"
+},
 "zht": {
 "content_id": 390481,
 "language": "zht",
@@ -7144,6 +7736,11 @@
 "content_id": 626940,
 "language": "swh",
 "title": "Bila lawama"
+},
+"zhs": {
+"content_id": 390482,
+"language": "zhs",
+"title": "无可指摘"
 },
 "zht": {
 "content_id": 390482,
@@ -7192,6 +7789,11 @@
 "language": "swh",
 "title": "Kufuru"
 },
+"zhs": {
+"content_id": 390483,
+"language": "zhs",
+"title": "亵渎"
+},
 "zht": {
 "content_id": 390483,
 "language": "zht",
@@ -7238,6 +7840,11 @@
 "content_id": 626941,
 "language": "swh",
 "title": "Dosari"
+},
+"zhs": {
+"content_id": 390484,
+"language": "zhs",
+"title": "瑕疵"
 },
 "zht": {
 "content_id": 390484,
@@ -7286,6 +7893,11 @@
 "language": "swh",
 "title": "Bariki"
 },
+"zhs": {
+"content_id": 390485,
+"language": "zhs",
+"title": "祝福"
+},
 "zht": {
 "content_id": 390485,
 "language": "zht",
@@ -7332,6 +7944,11 @@
 "content_id": 575391,
 "language": "swh",
 "title": "Umwagaji damu"
+},
+"zhs": {
+"content_id": 390486,
+"language": "zhs",
+"title": "流血"
 },
 "zht": {
 "content_id": 390486,
@@ -7380,6 +7997,11 @@
 "language": "swh",
 "title": "Futa"
 },
+"zhs": {
+"content_id": 390487,
+"language": "zhs",
+"title": "抹去"
+},
 "zht": {
 "content_id": 390487,
 "language": "zht",
@@ -7426,6 +8048,11 @@
 "content_id": 575392,
 "language": "swh",
 "title": "Boazi"
+},
+"zhs": {
+"content_id": 390488,
+"language": "zhs",
+"title": "波阿斯"
 },
 "zht": {
 "content_id": 390488,
@@ -7474,6 +8101,11 @@
 "language": "swh",
 "title": "kifungo"
 },
+"zhs": {
+"content_id": 390489,
+"language": "zhs",
+"title": "束缚"
+},
 "zht": {
 "content_id": 390489,
 "language": "zht",
@@ -7520,6 +8152,11 @@
 "content_id": 626943,
 "language": "swh",
 "title": "Kitabu cha Maisha"
+},
+"zhs": {
+"content_id": 390490,
+"language": "zhs",
+"title": "生命册"
 },
 "zht": {
 "content_id": 390490,
@@ -7568,6 +8205,11 @@
 "language": "swh",
 "title": "Kuzaliwa mara ya pili"
 },
+"zhs": {
+"content_id": 390491,
+"language": "zhs",
+"title": "重生"
+},
 "zht": {
 "content_id": 390491,
 "language": "zht",
@@ -7614,6 +8256,11 @@
 "content_id": 575395,
 "language": "swh",
 "title": "Inama"
+},
+"zhs": {
+"content_id": 390492,
+"language": "zhs",
+"title": "鞠躬"
 },
 "zht": {
 "content_id": 390492,
@@ -7662,6 +8309,11 @@
 "language": "swh",
 "title": "Silaha ya Upinde"
 },
+"zhs": {
+"content_id": 390493,
+"language": "zhs",
+"title": "弓——武器"
+},
 "zht": {
 "content_id": 390493,
 "language": "zht",
@@ -7708,6 +8360,11 @@
 "content_id": 575396,
 "language": "swh",
 "title": "Mkate"
+},
+"zhs": {
+"content_id": 390494,
+"language": "zhs",
+"title": "饼"
 },
 "zht": {
 "content_id": 390494,
@@ -7756,6 +8413,11 @@
 "language": "swh",
 "title": "Deraya ya Kifua"
 },
+"zhs": {
+"content_id": 390495,
+"language": "zhs",
+"title": "护胸甲"
+},
 "zht": {
 "content_id": 390495,
 "language": "zht",
@@ -7802,6 +8464,11 @@
 "content_id": 626946,
 "language": "swh",
 "title": "Rushwa"
+},
+"zhs": {
+"content_id": 390496,
+"language": "zhs",
+"title": "贿赂"
 },
 "zht": {
 "content_id": 390496,
@@ -7850,6 +8517,11 @@
 "language": "swh",
 "title": "Bibi arusi"
 },
+"zhs": {
+"content_id": 390497,
+"language": "zhs",
+"title": "新娘"
+},
 "zht": {
 "content_id": 390497,
 "language": "zht",
@@ -7896,6 +8568,11 @@
 "content_id": 575397,
 "language": "swh",
 "title": "Bwana harusi"
+},
+"zhs": {
+"content_id": 390498,
+"language": "zhs",
+"title": "新郎"
 },
 "zht": {
 "content_id": 390498,
@@ -7944,6 +8621,11 @@
 "language": "swh",
 "title": "Shaba"
 },
+"zhs": {
+"content_id": 390499,
+"language": "zhs",
+"title": "青铜"
+},
 "zht": {
 "content_id": 390499,
 "language": "zht",
@@ -7990,6 +8672,11 @@
 "content_id": 626949,
 "language": "swh",
 "title": "Sadaka ya Kuteketezwa"
+},
+"zhs": {
+"content_id": 390500,
+"language": "zhs",
+"title": "燔祭"
 },
 "zht": {
 "content_id": 390500,
@@ -8038,6 +8725,11 @@
 "language": "swh",
 "title": "Zika"
 },
+"zhs": {
+"content_id": 390501,
+"language": "zhs",
+"title": "埋葬"
+},
 "zht": {
 "content_id": 390501,
 "language": "zht",
@@ -8084,6 +8776,11 @@
 "content_id": 575399,
 "language": "swh",
 "title": "Kaisari"
+},
+"zhs": {
+"content_id": 390502,
+"language": "zhs",
+"title": "凯撒"
 },
 "zht": {
 "content_id": 390502,
@@ -8132,6 +8829,11 @@
 "language": "swh",
 "title": "Kaisaria"
 },
+"zhs": {
+"content_id": 390503,
+"language": "zhs",
+"title": "凯撒利亚"
+},
 "zht": {
 "content_id": 390503,
 "language": "zht",
@@ -8178,6 +8880,11 @@
 "content_id": 575401,
 "language": "swh",
 "title": "Kayafa"
+},
+"zhs": {
+"content_id": 390504,
+"language": "zhs",
+"title": "该亚法"
 },
 "zht": {
 "content_id": 390504,
@@ -8226,6 +8933,11 @@
 "language": "swh",
 "title": "Kaini"
 },
+"zhs": {
+"content_id": 390505,
+"language": "zhs",
+"title": "该隐"
+},
 "zht": {
 "content_id": 390505,
 "language": "zht",
@@ -8273,6 +8985,11 @@
 "language": "swh",
 "title": "Kalebu"
 },
+"zhs": {
+"content_id": 390506,
+"language": "zhs",
+"title": "迦勒"
+},
 "zht": {
 "content_id": 390506,
 "language": "zht",
@@ -8314,6 +9031,11 @@
 "content_id": 575402,
 "language": "swh",
 "title": "Ngamia"
+},
+"zhs": {
+"content_id": 390510,
+"language": "zhs",
+"title": "骆驼"
 },
 "zht": {
 "content_id": 390510,
@@ -8362,6 +9084,11 @@
 "language": "swh",
 "title": "Kana"
 },
+"zhs": {
+"content_id": 390511,
+"language": "zhs",
+"title": "迦拿"
+},
 "zht": {
 "content_id": 390511,
 "language": "zht",
@@ -8408,6 +9135,11 @@
 "content_id": 575403,
 "language": "swh",
 "title": "Kanaani"
+},
+"zhs": {
+"content_id": 390512,
+"language": "zhs",
+"title": "迦南"
 },
 "zht": {
 "content_id": 390512,
@@ -8456,6 +9188,11 @@
 "language": "swh",
 "title": "Kapernaumu"
 },
+"zhs": {
+"content_id": 390513,
+"language": "zhs",
+"title": "迦百农"
+},
 "zht": {
 "content_id": 390513,
 "language": "zht",
@@ -8502,6 +9239,11 @@
 "content_id": 626956,
 "language": "swh",
 "title": "Mateka"
+},
+"zhs": {
+"content_id": 390514,
+"language": "zhs",
+"title": "被掳"
 },
 "zht": {
 "content_id": 390514,
@@ -8550,6 +9292,11 @@
 "language": "swh",
 "title": "Karmeli"
 },
+"zhs": {
+"content_id": 390515,
+"language": "zhs",
+"title": "迦密"
+},
 "zht": {
 "content_id": 390515,
 "language": "zht",
@@ -8596,6 +9343,11 @@
 "content_id": 575405,
 "language": "swh",
 "title": "Kutengwa"
+},
+"zhs": {
+"content_id": 369007,
+"language": "zhs",
+"title": "赶出"
 },
 "zht": {
 "content_id": 369007,
@@ -8644,6 +9396,11 @@
 "language": "swh",
 "title": "Kunyakuliwa"
 },
+"zhs": {
+"content_id": 390516,
+"language": "zhs",
+"title": "被提"
+},
 "zht": {
 "content_id": 390516,
 "language": "zht",
@@ -8686,6 +9443,11 @@
 "language": "swh",
 "title": "Mwerezi"
 },
+"zhs": {
+"content_id": 390517,
+"language": "zhs",
+"title": "香柏树"
+},
 "zht": {
 "content_id": 390517,
 "language": "zht",
@@ -8727,6 +9489,11 @@
 "content_id": 626960,
 "language": "swh",
 "title": "Sensa"
+},
+"zhs": {
+"content_id": 390518,
+"language": "zhs",
+"title": "人口普查"
 },
 "zht": {
 "content_id": 390518,
@@ -8775,6 +9542,11 @@
 "language": "swh",
 "title": "Senturioni"
 },
+"zhs": {
+"content_id": 390519,
+"language": "zhs",
+"title": "百夫长"
+},
 "zht": {
 "content_id": 390519,
 "language": "zht",
@@ -8816,6 +9588,11 @@
 "content_id": 575407,
 "language": "swh",
 "title": "Makapi"
+},
+"zhs": {
+"content_id": 390520,
+"language": "zhs",
+"title": "糠秕"
 },
 "zht": {
 "content_id": 390520,
@@ -8864,6 +9641,11 @@
 "language": "swh",
 "title": "Wakaldayo"
 },
+"zhs": {
+"content_id": 390521,
+"language": "zhs",
+"title": "迦勒底人"
+},
 "zht": {
 "content_id": 390521,
 "language": "zht",
@@ -8905,6 +9687,11 @@
 "content_id": 626962,
 "language": "swh",
 "title": "Gari la farasi"
+},
+"zhs": {
+"content_id": 390522,
+"language": "zhs",
+"title": "战车"
 },
 "zht": {
 "content_id": 390522,
@@ -8953,6 +9740,11 @@
 "language": "swh",
 "title": "Wakerethi"
 },
+"zhs": {
+"content_id": 390523,
+"language": "zhs",
+"title": "基利提人"
+},
 "zht": {
 "content_id": 390523,
 "language": "zht",
@@ -8995,6 +9787,11 @@
 "language": "swh",
 "title": "Makerubi"
 },
+"zhs": {
+"content_id": 390524,
+"language": "zhs",
+"title": "基路伯"
+},
 "zht": {
 "content_id": 390524,
 "language": "zht",
@@ -9036,6 +9833,11 @@
 "content_id": 626965,
 "language": "swh",
 "title": "Jemadari"
+},
+"zhs": {
+"content_id": 390525,
+"language": "zhs",
+"title": "首领"
 },
 "zht": {
 "content_id": 390525,
@@ -9084,6 +9886,11 @@
 "language": "swh",
 "title": "Kristo"
 },
+"zhs": {
+"content_id": 390526,
+"language": "zhs",
+"title": "基督"
+},
 "zht": {
 "content_id": 390526,
 "language": "zht",
@@ -9131,6 +9938,11 @@
 "language": "swh",
 "title": "Mkristo"
 },
+"zhs": {
+"content_id": 390527,
+"language": "zhs",
+"title": "基督徒"
+},
 "zht": {
 "content_id": 390527,
 "language": "zht",
@@ -9172,6 +9984,11 @@
 "content_id": 626967,
 "language": "swh",
 "title": "Mambo ya Nyakati"
+},
+"zhs": {
+"content_id": 390528,
+"language": "zhs",
+"title": "历代志"
 },
 "zht": {
 "content_id": 390528,
@@ -9220,6 +10037,11 @@
 "language": "swh",
 "title": "kanisa"
 },
+"zhs": {
+"content_id": 369008,
+"language": "zhs",
+"title": "教会"
+},
 "zht": {
 "content_id": 369008,
 "language": "zht",
@@ -9266,6 +10088,11 @@
 "content_id": 626968,
 "language": "swh",
 "title": "Kilikia"
+},
+"zhs": {
+"content_id": 390529,
+"language": "zhs",
+"title": "基利家"
 },
 "zht": {
 "content_id": 390529,
@@ -9314,6 +10141,11 @@
 "language": "swh",
 "title": "Tahiri"
 },
+"zhs": {
+"content_id": 390530,
+"language": "zhs",
+"title": "割礼"
+},
 "zht": {
 "content_id": 390530,
 "language": "zht",
@@ -9355,6 +10187,11 @@
 "content_id": 626970,
 "language": "swh",
 "title": "Raiya"
+},
+"zhs": {
+"content_id": 390531,
+"language": "zhs",
+"title": "公民"
 },
 "zht": {
 "content_id": 390531,
@@ -9403,6 +10240,11 @@
 "language": "swh",
 "title": "Mji wa Daudi"
 },
+"zhs": {
+"content_id": 390532,
+"language": "zhs",
+"title": "大卫城"
+},
 "zht": {
 "content_id": 390532,
 "language": "zht",
@@ -9444,6 +10286,11 @@
 "content_id": 626972,
 "language": "swh",
 "title": "Ukoo"
+},
+"zhs": {
+"content_id": 390533,
+"language": "zhs",
+"title": "支派"
 },
 "zht": {
 "content_id": 390533,
@@ -9492,6 +10339,11 @@
 "language": "swh",
 "title": "Safisha"
 },
+"zhs": {
+"content_id": 390534,
+"language": "zhs",
+"title": "洁净"
+},
 "zht": {
 "content_id": 390534,
 "language": "zht",
@@ -9538,6 +10390,11 @@
 "content_id": 626973,
 "language": "swh",
 "title": "Kolosai"
+},
+"zhs": {
+"content_id": 390535,
+"language": "zhs",
+"title": "歌罗西"
 },
 "zht": {
 "content_id": 390535,
@@ -9586,6 +10443,11 @@
 "language": "swh",
 "title": "Faraja"
 },
+"zhs": {
+"content_id": 390536,
+"language": "zhs",
+"title": "安慰"
+},
 "zht": {
 "content_id": 390536,
 "language": "zht",
@@ -9627,6 +10489,11 @@
 "content_id": 626974,
 "language": "swh",
 "title": "Kamanda"
+},
+"zhs": {
+"content_id": 390537,
+"language": "zhs",
+"title": "官长"
 },
 "zht": {
 "content_id": 390537,
@@ -9675,6 +10542,11 @@
 "language": "swh",
 "title": "Kujitolea"
 },
+"zhs": {
+"content_id": 390538,
+"language": "zhs",
+"title": "犯罪"
+},
 "zht": {
 "content_id": 390538,
 "language": "zht",
@@ -9721,6 +10593,11 @@
 "content_id": 626975,
 "language": "swh",
 "title": "Mwenzi"
+},
+"zhs": {
+"content_id": 369009,
+"language": "zhs",
+"title": "同伴"
 },
 "zht": {
 "content_id": 369009,
@@ -9769,6 +10646,11 @@
 "language": "swh",
 "title": "Huruma"
 },
+"zhs": {
+"content_id": 390539,
+"language": "zhs",
+"title": "怜悯"
+},
 "zht": {
 "content_id": 390539,
 "language": "zht",
@@ -9811,6 +10693,11 @@
 "language": "swh",
 "title": "Kuchukua mimba"
 },
+"zhs": {
+"content_id": 390540,
+"language": "zhs",
+"title": "怀孕"
+},
 "zht": {
 "content_id": 390540,
 "language": "zht",
@@ -9852,6 +10739,11 @@
 "content_id": 626976,
 "language": "swh",
 "title": "Suria"
+},
+"zhs": {
+"content_id": 390541,
+"language": "zhs",
+"title": "妾"
 },
 "zht": {
 "content_id": 390541,
@@ -9900,6 +10792,11 @@
 "language": "swh",
 "title": "Hukumu"
 },
+"zhs": {
+"content_id": 390542,
+"language": "zhs",
+"title": "定罪"
+},
 "zht": {
 "content_id": 390542,
 "language": "zht",
@@ -9946,6 +10843,11 @@
 "content_id": 575416,
 "language": "swh",
 "title": "Kiri"
+},
+"zhs": {
+"content_id": 390543,
+"language": "zhs",
+"title": "承认"
 },
 "zht": {
 "content_id": 390543,
@@ -9994,6 +10896,11 @@
 "language": "swh",
 "title": "Thibitisha"
 },
+"zhs": {
+"content_id": 390544,
+"language": "zhs",
+"title": "证实"
+},
 "zht": {
 "content_id": 390544,
 "language": "zht",
@@ -10040,6 +10947,11 @@
 "content_id": 626978,
 "language": "swh",
 "title": "Dhamiri"
+},
+"zhs": {
+"content_id": 390545,
+"language": "zhs",
+"title": "良心"
 },
 "zht": {
 "content_id": 390545,
@@ -10088,6 +11000,11 @@
 "language": "swh",
 "title": "Takasa"
 },
+"zhs": {
+"content_id": 390546,
+"language": "zhs",
+"title": "分别为圣"
+},
 "zht": {
 "content_id": 390546,
 "language": "zht",
@@ -10130,6 +11047,11 @@
 "language": "swh",
 "title": "Kula"
 },
+"zhs": {
+"content_id": 390547,
+"language": "zhs",
+"title": "消耗"
+},
 "zht": {
 "content_id": 390547,
 "language": "zht",
@@ -10171,6 +11093,11 @@
 "content_id": 626981,
 "language": "swh",
 "title": "Dharau"
+},
+"zhs": {
+"content_id": 390548,
+"language": "zhs",
+"title": "藐视"
 },
 "zht": {
 "content_id": 390548,
@@ -10219,6 +11146,11 @@
 "language": "swh",
 "title": "Korintho"
 },
+"zhs": {
+"content_id": 390549,
+"language": "zhs",
+"title": "哥林多"
+},
 "zht": {
 "content_id": 390549,
 "language": "zht",
@@ -10265,6 +11197,11 @@
 "content_id": 626983,
 "language": "swh",
 "title": "Kornelio"
+},
+"zhs": {
+"content_id": 390550,
+"language": "zhs",
+"title": "哥尼流"
 },
 "zht": {
 "content_id": 390550,
@@ -10313,6 +11250,11 @@
 "language": "swh",
 "title": "Jiwe la Pembeni"
 },
+"zhs": {
+"content_id": 390551,
+"language": "zhs",
+"title": "房角石"
+},
 "zht": {
 "content_id": 390551,
 "language": "zht",
@@ -10360,6 +11302,11 @@
 "language": "swh",
 "title": "Fisadi"
 },
+"zhs": {
+"content_id": 390552,
+"language": "zhs",
+"title": "腐败"
+},
 "zht": {
 "content_id": 390552,
 "language": "zht",
@@ -10402,6 +11349,11 @@
 "language": "swh",
 "title": "Baraza"
 },
+"zhs": {
+"content_id": 390553,
+"language": "zhs",
+"title": "议会"
+},
 "zht": {
 "content_id": 390553,
 "language": "zht",
@@ -10443,6 +11395,11 @@
 "content_id": 575420,
 "language": "swh",
 "title": "Mshauri"
+},
+"zhs": {
+"content_id": 390554,
+"language": "zhs",
+"title": "谋士"
 },
 "zht": {
 "content_id": 390554,
@@ -10491,6 +11448,11 @@
 "language": "swh",
 "title": "Ujasiri"
 },
+"zhs": {
+"content_id": 390555,
+"language": "zhs",
+"title": "勇气"
+},
 "zht": {
 "content_id": 390555,
 "language": "zht",
@@ -10532,6 +11494,11 @@
 "content_id": 575422,
 "language": "swh",
 "title": "Mahakama"
+},
+"zhs": {
+"content_id": 390557,
+"language": "zhs",
+"title": "院子"
 },
 "zht": {
 "content_id": 390557,
@@ -10580,6 +11547,11 @@
 "language": "swh",
 "title": "Agano"
 },
+"zhs": {
+"content_id": 390558,
+"language": "zhs",
+"title": "约"
+},
 "zht": {
 "content_id": 390558,
 "language": "zht",
@@ -10626,6 +11598,11 @@
 "content_id": 626985,
 "language": "swh",
 "title": "uaminifu wa agano"
+},
+"zhs": {
+"content_id": 390559,
+"language": "zhs",
+"title": "约的信实"
 },
 "zht": {
 "content_id": 390559,
@@ -10674,6 +11651,11 @@
 "language": "swh",
 "title": "Ng'ombe"
 },
+"zhs": {
+"content_id": 390560,
+"language": "zhs",
+"title": "牛"
+},
 "zht": {
 "content_id": 390560,
 "language": "zht",
@@ -10720,6 +11702,11 @@
 "content_id": 575425,
 "language": "swh",
 "title": "Uumbaji"
+},
+"zhs": {
+"content_id": 390561,
+"language": "zhs",
+"title": "创造"
 },
 "zht": {
 "content_id": 390561,
@@ -10768,6 +11755,11 @@
 "language": "swh",
 "title": "Kiumbe"
 },
+"zhs": {
+"content_id": 390562,
+"language": "zhs",
+"title": "受造之物"
+},
 "zht": {
 "content_id": 390562,
 "language": "zht",
@@ -10814,6 +11806,11 @@
 "content_id": 626987,
 "language": "swh",
 "title": "Krete"
+},
+"zhs": {
+"content_id": 390563,
+"language": "zhs",
+"title": "克里特"
 },
 "zht": {
 "content_id": 390563,
@@ -10862,6 +11859,11 @@
 "language": "swh",
 "title": "Msalaba"
 },
+"zhs": {
+"content_id": 390564,
+"language": "zhs",
+"title": "十字架"
+},
 "zht": {
 "content_id": 390564,
 "language": "zht",
@@ -10908,6 +11910,11 @@
 "content_id": 575427,
 "language": "swh",
 "title": "Taji"
+},
+"zhs": {
+"content_id": 390565,
+"language": "zhs",
+"title": "冠冕"
 },
 "zht": {
 "content_id": 390565,
@@ -10956,6 +11963,11 @@
 "language": "swh",
 "title": "Sulubisha"
 },
+"zhs": {
+"content_id": 390566,
+"language": "zhs",
+"title": "钉十字架"
+},
 "zht": {
 "content_id": 390566,
 "language": "zht",
@@ -10998,6 +12010,11 @@
 "language": "swh",
 "title": "Lia"
 },
+"zhs": {
+"content_id": 390567,
+"language": "zhs",
+"title": "呼求"
+},
 "zht": {
 "content_id": 390567,
 "language": "zht",
@@ -11039,6 +12056,11 @@
 "content_id": 626988,
 "language": "swh",
 "title": "Mnyweshaji"
+},
+"zhs": {
+"content_id": 390568,
+"language": "zhs",
+"title": "酒政"
 },
 "zht": {
 "content_id": 390568,
@@ -11087,6 +12109,11 @@
 "language": "swh",
 "title": "Laana"
 },
+"zhs": {
+"content_id": 390569,
+"language": "zhs",
+"title": "咒诅"
+},
 "zht": {
 "content_id": 390569,
 "language": "zht",
@@ -11128,6 +12155,11 @@
 "content_id": 575431,
 "language": "swh",
 "title": "Pazia"
+},
+"zhs": {
+"content_id": 390570,
+"language": "zhs",
+"title": "幔子"
 },
 "zht": {
 "content_id": 390570,
@@ -11176,6 +12208,11 @@
 "language": "swh",
 "title": "Kushi"
 },
+"zhs": {
+"content_id": 390571,
+"language": "zhs",
+"title": "古实"
+},
 "zht": {
 "content_id": 390571,
 "language": "zht",
@@ -11218,6 +12255,11 @@
 "language": "swh",
 "title": "Tengwa"
 },
+"zhs": {
+"content_id": 390572,
+"language": "zhs",
+"title": "剪除"
+},
 "zht": {
 "content_id": 390572,
 "language": "zht",
@@ -11259,6 +12301,11 @@
 "content_id": 626990,
 "language": "swh",
 "title": "Mvinje"
+},
+"zhs": {
+"content_id": 390573,
+"language": "zhs",
+"title": "柏树"
 },
 "zht": {
 "content_id": 390573,
@@ -11307,6 +12354,11 @@
 "language": "swh",
 "title": "Kipro"
 },
+"zhs": {
+"content_id": 390574,
+"language": "zhs",
+"title": "塞浦路斯"
+},
 "zht": {
 "content_id": 390574,
 "language": "zht",
@@ -11353,6 +12405,11 @@
 "content_id": 575433,
 "language": "swh",
 "title": "Kirene"
+},
+"zhs": {
+"content_id": 390575,
+"language": "zhs",
+"title": "古利奈"
 },
 "zht": {
 "content_id": 390575,
@@ -11401,6 +12458,11 @@
 "language": "swh",
 "title": "Koreshi"
 },
+"zhs": {
+"content_id": 390576,
+"language": "zhs",
+"title": "塞鲁士"
+},
 "zht": {
 "content_id": 390576,
 "language": "zht",
@@ -11442,6 +12504,11 @@
 "content_id": 626993,
 "language": "swh",
 "title": "Dameski"
+},
+"zhs": {
+"content_id": 390577,
+"language": "zhs",
+"title": "大马士革"
 },
 "zht": {
 "content_id": 390577,
@@ -11485,6 +12552,11 @@
 "language": "swh",
 "title": "Dani"
 },
+"zhs": {
+"content_id": 390578,
+"language": "zhs",
+"title": "但"
+},
 "zht": {
 "content_id": 390578,
 "language": "zht",
@@ -11527,6 +12599,11 @@
 "language": "swh",
 "title": "Danieli"
 },
+"zhs": {
+"content_id": 390579,
+"language": "zhs",
+"title": "但以理"
+},
 "zht": {
 "content_id": 390579,
 "language": "zht",
@@ -11568,6 +12645,11 @@
 "content_id": 626995,
 "language": "swh",
 "title": "Dario"
+},
+"zhs": {
+"content_id": 390580,
+"language": "zhs",
+"title": "大流士"
 },
 "zht": {
 "content_id": 390580,
@@ -11616,6 +12698,11 @@
 "language": "swh",
 "title": "Binti Sayuni"
 },
+"zhs": {
+"content_id": 390581,
+"language": "zhs",
+"title": "锡安女子"
+},
 "zht": {
 "content_id": 390581,
 "language": "zht",
@@ -11662,6 +12749,11 @@
 "content_id": 575436,
 "language": "swh",
 "title": "Daudi"
+},
+"zhs": {
+"content_id": 390582,
+"language": "zhs",
+"title": "大卫"
 },
 "zht": {
 "content_id": 390582,
@@ -11710,6 +12802,11 @@
 "language": "swh",
 "title": "Siku ya Bwana"
 },
+"zhs": {
+"content_id": 390583,
+"language": "zhs",
+"title": "主的日子"
+},
 "zht": {
 "content_id": 390583,
 "language": "zht",
@@ -11756,6 +12853,11 @@
 "content_id": 626997,
 "language": "swh",
 "title": "shemasi"
+},
+"zhs": {
+"content_id": 390584,
+"language": "zhs",
+"title": "执事"
 },
 "zht": {
 "content_id": 390584,
@@ -11804,6 +12906,11 @@
 "language": "swh",
 "title": "Kudanganya"
 },
+"zhs": {
+"content_id": 390585,
+"language": "zhs",
+"title": "欺骗"
+},
 "zht": {
 "content_id": 390585,
 "language": "zht",
@@ -11851,6 +12958,11 @@
 "language": "swh",
 "title": "Tangaza"
 },
+"zhs": {
+"content_id": 390586,
+"language": "zhs",
+"title": "宣告"
+},
 "zht": {
 "content_id": 390586,
 "language": "zht",
@@ -11892,6 +13004,11 @@
 "content_id": 626998,
 "language": "swh",
 "title": "Amri"
+},
+"zhs": {
+"content_id": 390587,
+"language": "zhs",
+"title": "法令"
 },
 "zht": {
 "content_id": 390587,
@@ -11935,6 +13052,11 @@
 "language": "swh",
 "title": "Kujitolea"
 },
+"zhs": {
+"content_id": 390588,
+"language": "zhs",
+"title": "奉献"
+},
 "zht": {
 "content_id": 390588,
 "language": "zht",
@@ -11976,6 +13098,11 @@
 "content_id": 627000,
 "language": "swh",
 "title": "Swala"
+},
+"zhs": {
+"content_id": 390589,
+"language": "zhs",
+"title": "鹿"
 },
 "zht": {
 "content_id": 390589,
@@ -12024,6 +13151,11 @@
 "language": "swh",
 "title": "Najisi"
 },
+"zhs": {
+"content_id": 390590,
+"language": "zhs",
+"title": "玷污"
+},
 "zht": {
 "content_id": 390590,
 "language": "zht",
@@ -12070,6 +13202,11 @@
 "content_id": 575440,
 "language": "swh",
 "title": "Furaha"
+},
+"zhs": {
+"content_id": 390591,
+"language": "zhs",
+"title": "喜悦"
 },
 "zht": {
 "content_id": 390591,
@@ -12118,6 +13255,11 @@
 "language": "swh",
 "title": "Delila"
 },
+"zhs": {
+"content_id": 390592,
+"language": "zhs",
+"title": "大利拉"
+},
 "zht": {
 "content_id": 390592,
 "language": "zht",
@@ -12164,6 +13306,11 @@
 "content_id": 575441,
 "language": "swh",
 "title": "Mkombozi"
+},
+"zhs": {
+"content_id": 390594,
+"language": "zhs",
+"title": "拯救者"
 },
 "zht": {
 "content_id": 390594,
@@ -12212,6 +13359,11 @@
 "language": "swh",
 "title": "Pepo"
 },
+"zhs": {
+"content_id": 390595,
+"language": "zhs",
+"title": "鬼"
+},
 "zht": {
 "content_id": 390595,
 "language": "zht",
@@ -12258,6 +13410,11 @@
 "content_id": 575443,
 "language": "swh",
 "title": "Mpagawa na Pepo mchafu"
+},
+"zhs": {
+"content_id": 390596,
+"language": "zhs",
+"title": "被鬼附"
 },
 "zht": {
 "content_id": 390596,
@@ -12306,6 +13463,11 @@
 "language": "swh",
 "title": "Mzawa"
 },
+"zhs": {
+"content_id": 390597,
+"language": "zhs",
+"title": "后裔"
+},
 "zht": {
 "content_id": 390597,
 "language": "zht",
@@ -12347,6 +13509,11 @@
 "content_id": 627004,
 "language": "swh",
 "title": "Kufuru"
+},
+"zhs": {
+"content_id": 390598,
+"language": "zhs",
+"title": "亵渎"
 },
 "zht": {
 "content_id": 390598,
@@ -12390,6 +13557,11 @@
 "language": "swh",
 "title": "Jangwa"
 },
+"zhs": {
+"content_id": 390599,
+"language": "zhs",
+"title": "旷野"
+},
 "zht": {
 "content_id": 390599,
 "language": "zht",
@@ -12432,6 +13604,11 @@
 "language": "swh",
 "title": "Ukiwa"
 },
+"zhs": {
+"content_id": 390600,
+"language": "zhs",
+"title": "荒凉"
+},
 "zht": {
 "content_id": 390600,
 "language": "zht",
@@ -12473,6 +13650,11 @@
 "content_id": 575446,
 "language": "swh",
 "title": "Mwangamizi"
+},
+"zhs": {
+"content_id": 390601,
+"language": "zhs",
+"title": "毁灭的"
 },
 "zht": {
 "content_id": 390601,
@@ -12521,6 +13703,11 @@
 "language": "swh",
 "title": "Kinachochukiza"
 },
+"zhs": {
+"content_id": 390602,
+"language": "zhs",
+"title": "可憎"
+},
 "zht": {
 "content_id": 390602,
 "language": "zht",
@@ -12562,6 +13749,11 @@
 "content_id": 627006,
 "language": "swh",
 "title": "Iliyoharibika"
+},
+"zhs": {
+"content_id": 390603,
+"language": "zhs",
+"title": "毁坏"
 },
 "zht": {
 "content_id": 390603,
@@ -12605,6 +13797,11 @@
 "language": "swh",
 "title": "Kula"
 },
+"zhs": {
+"content_id": 390604,
+"language": "zhs",
+"title": "吞灭"
+},
 "zht": {
 "content_id": 390604,
 "language": "zht",
@@ -12646,6 +13843,11 @@
 "content_id": 627007,
 "language": "swh",
 "title": "Utambuzi"
+},
+"zhs": {
+"content_id": 390605,
+"language": "zhs",
+"title": "察验"
 },
 "zht": {
 "content_id": 390605,
@@ -12694,6 +13896,11 @@
 "language": "swh",
 "title": "Mwanafunzi"
 },
+"zhs": {
+"content_id": 390606,
+"language": "zhs",
+"title": "门徒"
+},
 "zht": {
 "content_id": 390606,
 "language": "zht",
@@ -12741,6 +13948,11 @@
 "language": "swh",
 "title": "Aibu"
 },
+"zhs": {
+"content_id": 390609,
+"language": "zhs",
+"title": "羞辱"
+},
 "zht": {
 "content_id": 390609,
 "language": "zht",
@@ -12783,6 +13995,11 @@
 "language": "swh",
 "title": "Tawanya"
 },
+"zhs": {
+"content_id": 390610,
+"language": "zhs",
+"title": "分散"
+},
 "zht": {
 "content_id": 390610,
 "language": "zht",
@@ -12824,6 +14041,11 @@
 "content_id": 627012,
 "language": "swh",
 "title": "Uaguzi"
+},
+"zhs": {
+"content_id": 390611,
+"language": "zhs",
+"title": "占卜"
 },
 "zht": {
 "content_id": 390611,
@@ -12872,6 +14094,11 @@
 "language": "swh",
 "title": "Kimungu"
 },
+"zhs": {
+"content_id": 390612,
+"language": "zhs",
+"title": "神的"
+},
 "zht": {
 "content_id": 390612,
 "language": "zht",
@@ -12918,6 +14145,11 @@
 "content_id": 575449,
 "language": "swh",
 "title": "Fundisho"
+},
+"zhs": {
+"content_id": 390613,
+"language": "zhs",
+"title": "教义"
 },
 "zht": {
 "content_id": 390613,
@@ -12966,6 +14198,11 @@
 "language": "swh",
 "title": "Utawala"
 },
+"zhs": {
+"content_id": 390614,
+"language": "zhs",
+"title": "统治权"
+},
 "zht": {
 "content_id": 390614,
 "language": "zht",
@@ -13013,6 +14250,11 @@
 "language": "swh",
 "title": "Punda"
 },
+"zhs": {
+"content_id": 390615,
+"language": "zhs",
+"title": "驴"
+},
 "zht": {
 "content_id": 390615,
 "language": "zht",
@@ -13054,6 +14296,11 @@
 "content_id": 627015,
 "language": "swh",
 "title": "Maangamizi"
+},
+"zhs": {
+"content_id": 390616,
+"language": "zhs",
+"title": "灾祸"
 },
 "zht": {
 "content_id": 390616,
@@ -13097,6 +14344,11 @@
 "language": "swh",
 "title": "Mwimo wa mlango"
 },
+"zhs": {
+"content_id": 390617,
+"language": "zhs",
+"title": "门柱"
+},
 "zht": {
 "content_id": 390617,
 "language": "zht",
@@ -13138,6 +14390,11 @@
 "content_id": 575451,
 "language": "swh",
 "title": "Hua"
+},
+"zhs": {
+"content_id": 390618,
+"language": "zhs",
+"title": "鸽子"
 },
 "zht": {
 "content_id": 390618,
@@ -13186,6 +14443,11 @@
 "language": "swh",
 "title": "Ndoto"
 },
+"zhs": {
+"content_id": 390619,
+"language": "zhs",
+"title": "梦"
+},
 "zht": {
 "content_id": 390619,
 "language": "zht",
@@ -13227,6 +14489,11 @@
 "content_id": 627017,
 "language": "swh",
 "title": "Sadaka ya Kinywaji"
+},
+"zhs": {
+"content_id": 390620,
+"language": "zhs",
+"title": "奠祭"
 },
 "zht": {
 "content_id": 390620,
@@ -13275,6 +14542,11 @@
 "language": "swh",
 "title": "Kulewa"
 },
+"zhs": {
+"content_id": 390621,
+"language": "zhs",
+"title": "醉"
+},
 "zht": {
 "content_id": 390621,
 "language": "zht",
@@ -13316,6 +14588,11 @@
 "content_id": 627018,
 "language": "swh",
 "title": "Kinyesi"
+},
+"zhs": {
+"content_id": 390622,
+"language": "zhs",
+"title": "粪土"
 },
 "zht": {
 "content_id": 390622,
@@ -13364,6 +14641,11 @@
 "language": "swh",
 "title": "Tai"
 },
+"zhs": {
+"content_id": 390623,
+"language": "zhs",
+"title": "鹰"
+},
 "zht": {
 "content_id": 390623,
 "language": "zht",
@@ -13410,6 +14692,11 @@
 "content_id": 575455,
 "language": "swh",
 "title": "Dunia"
+},
+"zhs": {
+"content_id": 390624,
+"language": "zhs",
+"title": "地"
 },
 "zht": {
 "content_id": 390624,
@@ -13458,6 +14745,11 @@
 "language": "swh",
 "title": "Edeni"
 },
+"zhs": {
+"content_id": 390625,
+"language": "zhs",
+"title": "伊甸"
+},
 "zht": {
 "content_id": 390625,
 "language": "zht",
@@ -13504,6 +14796,11 @@
 "content_id": 627020,
 "language": "swh",
 "title": "Edomu"
+},
+"zhs": {
+"content_id": 390626,
+"language": "zhs",
+"title": "以东"
 },
 "zht": {
 "content_id": 390626,
@@ -13552,6 +14849,11 @@
 "language": "swh",
 "title": "Misri"
 },
+"zhs": {
+"content_id": 390627,
+"language": "zhs",
+"title": "埃及"
+},
 "zht": {
 "content_id": 390627,
 "language": "zht",
@@ -13598,6 +14900,11 @@
 "content_id": 627021,
 "language": "swh",
 "title": "Ekroni"
+},
+"zhs": {
+"content_id": 390628,
+"language": "zhs",
+"title": "以革伦"
 },
 "zht": {
 "content_id": 390628,
@@ -13646,6 +14953,11 @@
 "language": "swh",
 "title": "Elamu"
 },
+"zhs": {
+"content_id": 390629,
+"language": "zhs",
+"title": "以拦"
+},
 "zht": {
 "content_id": 390629,
 "language": "zht",
@@ -13692,6 +15004,11 @@
 "content_id": 575457,
 "language": "swh",
 "title": "mzee"
+},
+"zhs": {
+"content_id": 369010,
+"language": "zhs",
+"title": "长老"
 },
 "zht": {
 "content_id": 369010,
@@ -13740,6 +15057,11 @@
 "language": "swh",
 "title": "Eleazari"
 },
+"zhs": {
+"content_id": 390630,
+"language": "zhs",
+"title": "以利亚撒"
+},
 "zht": {
 "content_id": 390630,
 "language": "zht",
@@ -13786,6 +15108,11 @@
 "content_id": 575459,
 "language": "swh",
 "title": "Chagua"
+},
+"zhs": {
+"content_id": 390631,
+"language": "zhs",
+"title": "选民"
 },
 "zht": {
 "content_id": 390631,
@@ -13834,6 +15161,11 @@
 "language": "swh",
 "title": "Eliakimu"
 },
+"zhs": {
+"content_id": 390632,
+"language": "zhs",
+"title": "以利亚敬"
+},
 "zht": {
 "content_id": 390632,
 "language": "zht",
@@ -13880,6 +15212,11 @@
 "content_id": 575461,
 "language": "swh",
 "title": "Eliya"
+},
+"zhs": {
+"content_id": 390633,
+"language": "zhs",
+"title": "以利亚"
 },
 "zht": {
 "content_id": 390633,
@@ -13928,6 +15265,11 @@
 "language": "swh",
 "title": "Elisha"
 },
+"zhs": {
+"content_id": 390634,
+"language": "zhs",
+"title": "以利沙"
+},
 "zht": {
 "content_id": 390634,
 "language": "zht",
@@ -13974,6 +15316,11 @@
 "content_id": 627024,
 "language": "swh",
 "title": "Elizabeti"
+},
+"zhs": {
+"content_id": 390635,
+"language": "zhs",
+"title": "伊利莎白"
 },
 "zht": {
 "content_id": 390635,
@@ -14022,6 +15369,11 @@
 "language": "swh",
 "title": "Himiza"
 },
+"zhs": {
+"content_id": 390636,
+"language": "zhs",
+"title": "劝慰"
+},
 "zht": {
 "content_id": 390636,
 "language": "zht",
@@ -14068,6 +15420,11 @@
 "content_id": 575462,
 "language": "swh",
 "title": "Vumilia"
+},
+"zhs": {
+"content_id": 390637,
+"language": "zhs",
+"title": "忍耐"
 },
 "zht": {
 "content_id": 390637,
@@ -14116,6 +15473,11 @@
 "language": "swh",
 "title": "Engedi"
 },
+"zhs": {
+"content_id": 390638,
+"language": "zhs",
+"title": "隐·基底"
+},
 "zht": {
 "content_id": 390638,
 "language": "zht",
@@ -14162,6 +15524,11 @@
 "content_id": 627027,
 "language": "swh",
 "title": "Henoko"
+},
+"zhs": {
+"content_id": 390639,
+"language": "zhs",
+"title": "以诺"
 },
 "zht": {
 "content_id": 390639,
@@ -14210,6 +15577,11 @@
 "language": "swh",
 "title": "Kufanywa Mtumwa"
 },
+"zhs": {
+"content_id": 390640,
+"language": "zhs",
+"title": "作奴仆"
+},
 "zht": {
 "content_id": 390640,
 "language": "zht",
@@ -14256,6 +15628,11 @@
 "content_id": 575463,
 "language": "swh",
 "title": "Husuda"
+},
+"zhs": {
+"content_id": 390641,
+"language": "zhs",
+"title": "嫉妒"
 },
 "zht": {
 "content_id": 390641,
@@ -14304,6 +15681,11 @@
 "language": "swh",
 "title": "Efeso"
 },
+"zhs": {
+"content_id": 390642,
+"language": "zhs",
+"title": "以弗所"
+},
 "zht": {
 "content_id": 390642,
 "language": "zht",
@@ -14350,6 +15732,11 @@
 "content_id": 627030,
 "language": "swh",
 "title": "Efodi"
+},
+"zhs": {
+"content_id": 390643,
+"language": "zhs",
+"title": "以弗得"
 },
 "zht": {
 "content_id": 390643,
@@ -14398,6 +15785,11 @@
 "language": "swh",
 "title": "Efraimu"
 },
+"zhs": {
+"content_id": 390644,
+"language": "zhs",
+"title": "以法莲"
+},
 "zht": {
 "content_id": 390644,
 "language": "zht",
@@ -14444,6 +15836,11 @@
 "content_id": 627033,
 "language": "swh",
 "title": "Esau"
+},
+"zhs": {
+"content_id": 390646,
+"language": "zhs",
+"title": "以扫"
 },
 "zht": {
 "content_id": 390646,
@@ -14492,6 +15889,11 @@
 "language": "swh",
 "title": "Esta"
 },
+"zhs": {
+"content_id": 390647,
+"language": "zhs",
+"title": "以斯帖"
+},
 "zht": {
 "content_id": 390647,
 "language": "zht",
@@ -14538,6 +15940,11 @@
 "content_id": 575464,
 "language": "swh",
 "title": "Milele"
+},
+"zhs": {
+"content_id": 390648,
+"language": "zhs",
+"title": "永恒"
 },
 "zht": {
 "content_id": 390648,
@@ -14586,6 +15993,11 @@
 "language": "swh",
 "title": "Ethiopia"
 },
+"zhs": {
+"content_id": 390649,
+"language": "zhs",
+"title": "衣索匹亚"
+},
 "zht": {
 "content_id": 390649,
 "language": "zht",
@@ -14632,6 +16044,11 @@
 "content_id": 575465,
 "language": "swh",
 "title": "Towashi"
+},
+"zhs": {
+"content_id": 390650,
+"language": "zhs",
+"title": "太监"
 },
 "zht": {
 "content_id": 390650,
@@ -14680,6 +16097,11 @@
 "language": "swh",
 "title": "Frati"
 },
+"zhs": {
+"content_id": 390651,
+"language": "zhs",
+"title": "幼发拉底河"
+},
 "zht": {
 "content_id": 390651,
 "language": "zht",
@@ -14726,6 +16148,11 @@
 "content_id": 627037,
 "language": "swh",
 "title": "Mwinjilisti"
+},
+"zhs": {
+"content_id": 390652,
+"language": "zhs",
+"title": "传福音者"
 },
 "zht": {
 "content_id": 390652,
@@ -14774,6 +16201,11 @@
 "language": "swh",
 "title": "Hawa"
 },
+"zhs": {
+"content_id": 390653,
+"language": "zhs",
+"title": "夏娃"
+},
 "zht": {
 "content_id": 390653,
 "language": "zht",
@@ -14820,6 +16252,11 @@
 "content_id": 575466,
 "language": "swh",
 "title": "Uovu"
+},
+"zhs": {
+"content_id": 369011,
+"language": "zhs",
+"title": "邪恶"
 },
 "zht": {
 "content_id": 369011,
@@ -14868,6 +16305,11 @@
 "language": "swh",
 "title": "Kuinua"
 },
+"zhs": {
+"content_id": 390654,
+"language": "zhs",
+"title": "高举"
+},
 "zht": {
 "content_id": 390654,
 "language": "zht",
@@ -14914,6 +16356,11 @@
 "content_id": 627039,
 "language": "swh",
 "title": "Himiza"
+},
+"zhs": {
+"content_id": 390655,
+"language": "zhs",
+"title": "劝勉"
 },
 "zht": {
 "content_id": 390655,
@@ -14962,6 +16409,11 @@
 "language": "swh",
 "title": "Uhamisho"
 },
+"zhs": {
+"content_id": 390656,
+"language": "zhs",
+"title": "被掳"
+},
 "zht": {
 "content_id": 390656,
 "language": "zht",
@@ -15008,6 +16460,11 @@
 "content_id": 627041,
 "language": "swh",
 "title": "Ezekieli"
+},
+"zhs": {
+"content_id": 390658,
+"language": "zhs",
+"title": "以西结"
 },
 "zht": {
 "content_id": 390658,
@@ -15056,6 +16513,11 @@
 "language": "swh",
 "title": "Imani"
 },
+"zhs": {
+"content_id": 390660,
+"language": "zhs",
+"title": "信心"
+},
 "zht": {
 "content_id": 390660,
 "language": "zht",
@@ -15102,6 +16564,11 @@
 "content_id": 575470,
 "language": "swh",
 "title": "Mwaminifu"
+},
+"zhs": {
+"content_id": 369012,
+"language": "zhs",
+"title": "忠心"
 },
 "zht": {
 "content_id": 369012,
@@ -15150,6 +16617,11 @@
 "language": "swh",
 "title": "Asiye na imani"
 },
+"zhs": {
+"content_id": 390661,
+"language": "zhs",
+"title": "不信的"
+},
 "zht": {
 "content_id": 390661,
 "language": "zht",
@@ -15196,6 +16668,11 @@
 "content_id": 627044,
 "language": "swh",
 "title": "Mungu wa Uongo"
+},
+"zhs": {
+"content_id": 390662,
+"language": "zhs",
+"title": "假神"
 },
 "zht": {
 "content_id": 390662,
@@ -15244,6 +16721,11 @@
 "language": "swh",
 "title": "Nabii wa uongo"
 },
+"zhs": {
+"content_id": 390663,
+"language": "zhs",
+"title": "假先知"
+},
 "zht": {
 "content_id": 390663,
 "language": "zht",
@@ -15290,6 +16772,11 @@
 "content_id": 627045,
 "language": "swh",
 "title": "Familia"
+},
+"zhs": {
+"content_id": 390665,
+"language": "zhs",
+"title": "家庭"
 },
 "zht": {
 "content_id": 390665,
@@ -15338,6 +16825,11 @@
 "language": "swh",
 "title": "Njaa"
 },
+"zhs": {
+"content_id": 390666,
+"language": "zhs",
+"title": "饥荒"
+},
 "zht": {
 "content_id": 390666,
 "language": "zht",
@@ -15384,6 +16876,11 @@
 "content_id": 575474,
 "language": "swh",
 "title": "Haraka"
+},
+"zhs": {
+"content_id": 390667,
+"language": "zhs",
+"title": "禁食"
 },
 "zht": {
 "content_id": 390667,
@@ -15432,6 +16929,11 @@
 "language": "swh",
 "title": "Fadhila"
 },
+"zhs": {
+"content_id": 390668,
+"language": "zhs",
+"title": "恩惠"
+},
 "zht": {
 "content_id": 390668,
 "language": "zht",
@@ -15478,6 +16980,11 @@
 "content_id": 575475,
 "language": "swh",
 "title": "Hofu"
+},
+"zhs": {
+"content_id": 390669,
+"language": "zhs",
+"title": "害怕"
 },
 "zht": {
 "content_id": 390669,
@@ -15526,6 +17033,11 @@
 "language": "swh",
 "title": "Karamu"
 },
+"zhs": {
+"content_id": 390670,
+"language": "zhs",
+"title": "筵席"
+},
 "zht": {
 "content_id": 390670,
 "language": "zht",
@@ -15572,6 +17084,11 @@
 "content_id": 627047,
 "language": "swh",
 "title": "Ushirika"
+},
+"zhs": {
+"content_id": 390671,
+"language": "zhs",
+"title": "团契"
 },
 "zht": {
 "content_id": 390671,
@@ -15620,6 +17137,11 @@
 "language": "swh",
 "title": "Sadaka ya Ushirika"
 },
+"zhs": {
+"content_id": 390672,
+"language": "zhs",
+"title": "平安祭"
+},
 "zht": {
 "content_id": 390672,
 "language": "zht",
@@ -15666,6 +17188,11 @@
 "content_id": 575477,
 "language": "swh",
 "title": "Tamasha"
+},
+"zhs": {
+"content_id": 390673,
+"language": "zhs",
+"title": "节期"
 },
 "zht": {
 "content_id": 390673,
@@ -15714,6 +17241,11 @@
 "language": "swh",
 "title": "Mti wa Fir"
 },
+"zhs": {
+"content_id": 390675,
+"language": "zhs",
+"title": "松树"
+},
 "zht": {
 "content_id": 390675,
 "language": "zht",
@@ -15760,6 +17292,11 @@
 "content_id": 627050,
 "language": "swh",
 "title": "Mzaliwa wa Kwanza"
+},
+"zhs": {
+"content_id": 390676,
+"language": "zhs",
+"title": "长子"
 },
 "zht": {
 "content_id": 390676,
@@ -15808,6 +17345,11 @@
 "language": "swh",
 "title": "Tunda la Kwanza"
 },
+"zhs": {
+"content_id": 390677,
+"language": "zhs",
+"title": "初熟的果子"
+},
 "zht": {
 "content_id": 390677,
 "language": "zht",
@@ -15854,6 +17396,11 @@
 "content_id": 575479,
 "language": "swh",
 "title": "Mvuvi"
+},
+"zhs": {
+"content_id": 390678,
+"language": "zhs",
+"title": "渔夫"
 },
 "zht": {
 "content_id": 390678,
@@ -15902,6 +17449,11 @@
 "language": "swh",
 "title": "Gharika"
 },
+"zhs": {
+"content_id": 390680,
+"language": "zhs",
+"title": "洪水"
+},
 "zht": {
 "content_id": 390680,
 "language": "zht",
@@ -15948,6 +17500,11 @@
 "content_id": 575482,
 "language": "swh",
 "title": "Filimbi"
+},
+"zhs": {
+"content_id": 390681,
+"language": "zhs",
+"title": "笛"
 },
 "zht": {
 "content_id": 390681,
@@ -15996,6 +17553,11 @@
 "language": "swh",
 "title": "Mpumbavu"
 },
+"zhs": {
+"content_id": 390682,
+"language": "zhs",
+"title": "愚昧"
+},
 "zht": {
 "content_id": 390682,
 "language": "zht",
@@ -16042,6 +17604,11 @@
 "content_id": 575484,
 "language": "swh",
 "title": "Kiti cha miguu"
+},
+"zhs": {
+"content_id": 390683,
+"language": "zhs",
+"title": "脚凳"
 },
 "zht": {
 "content_id": 390683,
@@ -16090,6 +17657,11 @@
 "language": "swh",
 "title": "Mgeni"
 },
+"zhs": {
+"content_id": 390684,
+"language": "zhs",
+"title": "外邦人"
+},
 "zht": {
 "content_id": 390684,
 "language": "zht",
@@ -16136,6 +17708,11 @@
 "content_id": 575486,
 "language": "swh",
 "title": "Samehe"
+},
+"zhs": {
+"content_id": 390686,
+"language": "zhs",
+"title": "饶恕"
 },
 "zht": {
 "content_id": 390686,
@@ -16184,6 +17761,11 @@
 "language": "swh",
 "title": "Uzinzi"
 },
+"zhs": {
+"content_id": 390687,
+"language": "zhs",
+"title": "通奸"
+},
 "zht": {
 "content_id": 390687,
 "language": "zht",
@@ -16230,6 +17812,11 @@
 "content_id": 575488,
 "language": "swh",
 "title": "Aliyeachwa"
+},
+"zhs": {
+"content_id": 390688,
+"language": "zhs",
+"title": "离弃"
 },
 "zht": {
 "content_id": 390688,
@@ -16278,6 +17865,11 @@
 "language": "swh",
 "title": "Msingi"
 },
+"zhs": {
+"content_id": 390689,
+"language": "zhs",
+"title": "根基"
+},
 "zht": {
 "content_id": 390689,
 "language": "zht",
@@ -16324,6 +17916,11 @@
 "content_id": 627053,
 "language": "swh",
 "title": "Chemchemi"
+},
+"zhs": {
+"content_id": 390690,
+"language": "zhs",
+"title": "泉源"
 },
 "zht": {
 "content_id": 390690,
@@ -16372,6 +17969,11 @@
 "language": "swh",
 "title": "Ubani"
 },
+"zhs": {
+"content_id": 390691,
+"language": "zhs",
+"title": "乳香"
+},
 "zht": {
 "content_id": 390691,
 "language": "zht",
@@ -16418,6 +18020,11 @@
 "content_id": 575491,
 "language": "swh",
 "title": "Bure"
+},
+"zhs": {
+"content_id": 390692,
+"language": "zhs",
+"title": "释放"
 },
 "zht": {
 "content_id": 390692,
@@ -16466,6 +18073,11 @@
 "language": "swh",
 "title": "Sadaka ya Hiari"
 },
+"zhs": {
+"content_id": 390693,
+"language": "zhs",
+"title": "甘心祭"
+},
 "zht": {
 "content_id": 390693,
 "language": "zht",
@@ -16512,6 +18124,11 @@
 "content_id": 575492,
 "language": "swh",
 "title": "Tunda"
+},
+"zhs": {
+"content_id": 390694,
+"language": "zhs",
+"title": "果子"
 },
 "zht": {
 "content_id": 390694,
@@ -16560,6 +18177,11 @@
 "language": "swh",
 "title": "Timiza"
 },
+"zhs": {
+"content_id": 390695,
+"language": "zhs",
+"title": "应验"
+},
 "zht": {
 "content_id": 390695,
 "language": "zht",
@@ -16606,6 +18228,11 @@
 "content_id": 575494,
 "language": "swh",
 "title": "Tanuru"
+},
+"zhs": {
+"content_id": 390696,
+"language": "zhs",
+"title": "火炉"
 },
 "zht": {
 "content_id": 390696,
@@ -16654,6 +18281,11 @@
 "language": "swh",
 "title": "Gabrieli"
 },
+"zhs": {
+"content_id": 390697,
+"language": "zhs",
+"title": " 加百列"
+},
 "zht": {
 "content_id": 390697,
 "language": "zht",
@@ -16700,6 +18332,11 @@
 "content_id": 627056,
 "language": "swh",
 "title": "Gad"
+},
+"zhs": {
+"content_id": 390698,
+"language": "zhs",
+"title": "迦得"
 },
 "zht": {
 "content_id": 390698,
@@ -16748,6 +18385,11 @@
 "language": "swh",
 "title": "Galatia"
 },
+"zhs": {
+"content_id": 390699,
+"language": "zhs",
+"title": "加拉太"
+},
 "zht": {
 "content_id": 390699,
 "language": "zht",
@@ -16794,6 +18436,11 @@
 "content_id": 575495,
 "language": "swh",
 "title": "Galilaya"
+},
+"zhs": {
+"content_id": 390700,
+"language": "zhs",
+"title": "加利利"
 },
 "zht": {
 "content_id": 390700,
@@ -16842,6 +18489,11 @@
 "language": "swh",
 "title": "Lango"
 },
+"zhs": {
+"content_id": 390701,
+"language": "zhs",
+"title": "门"
+},
 "zht": {
 "content_id": 390701,
 "language": "zht",
@@ -16888,6 +18540,11 @@
 "content_id": 627058,
 "language": "swh",
 "title": "Gathi"
+},
+"zhs": {
+"content_id": 390702,
+"language": "zhs",
+"title": "迦特"
 },
 "zht": {
 "content_id": 390702,
@@ -16936,6 +18593,11 @@
 "language": "swh",
 "title": "Gaza"
 },
+"zhs": {
+"content_id": 390703,
+"language": "zhs",
+"title": "加萨"
+},
 "zht": {
 "content_id": 390703,
 "language": "zht",
@@ -16982,6 +18644,11 @@
 "content_id": 575497,
 "language": "swh",
 "title": "Kizazi"
+},
+"zhs": {
+"content_id": 390706,
+"language": "zhs",
+"title": "世代"
 },
 "zht": {
 "content_id": 390706,
@@ -17030,6 +18697,11 @@
 "language": "swh",
 "title": "Mtu wa Mataifa"
 },
+"zhs": {
+"content_id": 369013,
+"language": "zhs",
+"title": "外邦人"
+},
 "zht": {
 "content_id": 369013,
 "language": "zht",
@@ -17076,6 +18748,11 @@
 "content_id": 627062,
 "language": "swh",
 "title": "Gerari"
+},
+"zhs": {
+"content_id": 390707,
+"language": "zhs",
+"title": "基拉耳"
 },
 "zht": {
 "content_id": 390707,
@@ -17124,6 +18801,11 @@
 "language": "swh",
 "title": "Geshuri"
 },
+"zhs": {
+"content_id": 390708,
+"language": "zhs",
+"title": "基述"
+},
 "zht": {
 "content_id": 390708,
 "language": "zht",
@@ -17171,6 +18853,11 @@
 "language": "swh",
 "title": "Gethsemane"
 },
+"zhs": {
+"content_id": 390709,
+"language": "zhs",
+"title": "客西马尼"
+},
 "zht": {
 "content_id": 390709,
 "language": "zht",
@@ -17212,6 +18899,11 @@
 "content_id": 627064,
 "language": "swh",
 "title": "Jitu"
+},
+"zhs": {
+"content_id": 390710,
+"language": "zhs",
+"title": "伟人"
 },
 "zht": {
 "content_id": 390710,
@@ -17260,6 +18952,11 @@
 "language": "swh",
 "title": "Gibea"
 },
+"zhs": {
+"content_id": 390711,
+"language": "zhs",
+"title": "基比亚"
+},
 "zht": {
 "content_id": 390711,
 "language": "zht",
@@ -17306,6 +19003,11 @@
 "content_id": 627066,
 "language": "swh",
 "title": "Gibeoni"
+},
+"zhs": {
+"content_id": 390712,
+"language": "zhs",
+"title": "基遍"
 },
 "zht": {
 "content_id": 390712,
@@ -17354,6 +19056,11 @@
 "language": "swh",
 "title": "Gideoni"
 },
+"zhs": {
+"content_id": 390713,
+"language": "zhs",
+"title": "基甸"
+},
 "zht": {
 "content_id": 390713,
 "language": "zht",
@@ -17395,6 +19102,11 @@
 "content_id": 627068,
 "language": "swh",
 "title": "Gileadi"
+},
+"zhs": {
+"content_id": 390714,
+"language": "zhs",
+"title": "基列"
 },
 "zht": {
 "content_id": 390714,
@@ -17443,6 +19155,11 @@
 "language": "swh",
 "title": "Gilgali"
 },
+"zhs": {
+"content_id": 390715,
+"language": "zhs",
+"title": "吉甲"
+},
 "zht": {
 "content_id": 390715,
 "language": "zht",
@@ -17484,6 +19201,11 @@
 "content_id": 627070,
 "language": "swh",
 "title": "Gird"
+},
+"zhs": {
+"content_id": 390716,
+"language": "zhs",
+"title": "束腰"
 },
 "zht": {
 "content_id": 390716,
@@ -17532,6 +19254,11 @@
 "language": "swh",
 "title": "Wagirgashi"
 },
+"zhs": {
+"content_id": 390717,
+"language": "zhs",
+"title": "革迦撒人"
+},
 "zht": {
 "content_id": 390717,
 "language": "zht",
@@ -17573,6 +19300,11 @@
 "content_id": 627072,
 "language": "swh",
 "title": "Kuokota"
+},
+"zhs": {
+"content_id": 390718,
+"language": "zhs",
+"title": "拾取"
 },
 "zht": {
 "content_id": 390718,
@@ -17621,6 +19353,11 @@
 "language": "swh",
 "title": "Utukufu"
 },
+"zhs": {
+"content_id": 390719,
+"language": "zhs",
+"title": "荣耀"
+},
 "zht": {
 "content_id": 390719,
 "language": "zht",
@@ -17662,6 +19399,11 @@
 "content_id": 575501,
 "language": "swh",
 "title": "Mbuzi"
+},
+"zhs": {
+"content_id": 390720,
+"language": "zhs",
+"title": "山羊"
 },
 "zht": {
 "content_id": 390720,
@@ -17710,6 +19452,11 @@
 "language": "swh",
 "title": "Mungu"
 },
+"zhs": {
+"content_id": 369014,
+"language": "zhs",
+"title": "神"
+},
 "zht": {
 "content_id": 369014,
 "language": "zht",
@@ -17757,6 +19504,11 @@
 "language": "swh",
 "title": "Uungu"
 },
+"zhs": {
+"content_id": 390721,
+"language": "zhs",
+"title": "敬虔"
+},
 "zht": {
 "content_id": 390721,
 "language": "zht",
@@ -17798,6 +19550,11 @@
 "content_id": 575503,
 "language": "swh",
 "title": "Mungu Baba"
+},
+"zhs": {
+"content_id": 390722,
+"language": "zhs",
+"title": "圣父"
 },
 "zht": {
 "content_id": 390722,
@@ -17846,6 +19603,11 @@
 "language": "swh",
 "title": "Dhahabu"
 },
+"zhs": {
+"content_id": 390723,
+"language": "zhs",
+"title": "黄金"
+},
 "zht": {
 "content_id": 390723,
 "language": "zht",
@@ -17892,6 +19654,11 @@
 "content_id": 575505,
 "language": "swh",
 "title": "Golgotha"
+},
+"zhs": {
+"content_id": 390724,
+"language": "zhs",
+"title": "各各他"
 },
 "zht": {
 "content_id": 390724,
@@ -17940,6 +19707,11 @@
 "language": "swh",
 "title": "Goliathi"
 },
+"zhs": {
+"content_id": 390725,
+"language": "zhs",
+"title": "歌利亚"
+},
 "zht": {
 "content_id": 390725,
 "language": "zht",
@@ -17986,6 +19758,11 @@
 "content_id": 575506,
 "language": "swh",
 "title": "Gomora"
+},
+"zhs": {
+"content_id": 390726,
+"language": "zhs",
+"title": "蛾摩拉"
 },
 "zht": {
 "content_id": 390726,
@@ -18034,6 +19811,11 @@
 "language": "swh",
 "title": "Nzuri"
 },
+"zhs": {
+"content_id": 369015,
+"language": "zhs",
+"title": "良善"
+},
 "zht": {
 "content_id": 369015,
 "language": "zht",
@@ -18080,6 +19862,11 @@
 "content_id": 575508,
 "language": "swh",
 "title": "Habari Njema"
+},
+"zhs": {
+"content_id": 390727,
+"language": "zhs",
+"title": "好消息"
 },
 "zht": {
 "content_id": 390727,
@@ -18128,6 +19915,11 @@
 "language": "swh",
 "title": "Gosheni"
 },
+"zhs": {
+"content_id": 390728,
+"language": "zhs",
+"title": "歌珊"
+},
 "zht": {
 "content_id": 390728,
 "language": "zht",
@@ -18175,6 +19967,11 @@
 "language": "swh",
 "title": "Umbea"
 },
+"zhs": {
+"content_id": 390729,
+"language": "zhs",
+"title": "说长道短"
+},
 "zht": {
 "content_id": 390729,
 "language": "zht",
@@ -18216,6 +20013,11 @@
 "content_id": 575509,
 "language": "swh",
 "title": "Gavana"
+},
+"zhs": {
+"content_id": 390730,
+"language": "zhs",
+"title": "巡抚"
 },
 "zht": {
 "content_id": 390730,
@@ -18264,6 +20066,11 @@
 "language": "swh",
 "title": "Neema"
 },
+"zhs": {
+"content_id": 390731,
+"language": "zhs",
+"title": "恩典"
+},
 "zht": {
 "content_id": 390731,
 "language": "zht",
@@ -18305,6 +20112,11 @@
 "content_id": 575510,
 "language": "swh",
 "title": "Nafaka"
+},
+"zhs": {
+"content_id": 390732,
+"language": "zhs",
+"title": "谷"
 },
 "zht": {
 "content_id": 390732,
@@ -18348,6 +20160,11 @@
 "language": "swh",
 "title": "Sadaka ya Nafaka"
 },
+"zhs": {
+"content_id": 390733,
+"language": "zhs",
+"title": "素祭"
+},
 "zht": {
 "content_id": 390733,
 "language": "zht",
@@ -18389,6 +20206,11 @@
 "content_id": 575511,
 "language": "swh",
 "title": "Zabibu"
+},
+"zhs": {
+"content_id": 390734,
+"language": "zhs",
+"title": "葡萄"
 },
 "zht": {
 "content_id": 390734,
@@ -18437,6 +20259,11 @@
 "language": "swh",
 "title": "Ugiriki"
 },
+"zhs": {
+"content_id": 390735,
+"language": "zhs",
+"title": "希腊"
+},
 "zht": {
 "content_id": 390735,
 "language": "zht",
@@ -18483,6 +20310,11 @@
 "content_id": 627080,
 "language": "swh",
 "title": "Kigiriki"
+},
+"zhs": {
+"content_id": 390736,
+"language": "zhs",
+"title": "希腊文"
 },
 "zht": {
 "content_id": 390736,
@@ -18531,6 +20363,11 @@
 "language": "swh",
 "title": "Hatia"
 },
+"zhs": {
+"content_id": 390737,
+"language": "zhs",
+"title": "罪责"
+},
 "zht": {
 "content_id": 390737,
 "language": "zht",
@@ -18573,6 +20410,11 @@
 "language": "swh",
 "title": "Sadaka ya Hatia"
 },
+"zhs": {
+"content_id": 390738,
+"language": "zhs",
+"title": "赎愆祭"
+},
 "zht": {
 "content_id": 390738,
 "language": "zht",
@@ -18614,6 +20456,11 @@
 "content_id": 627083,
 "language": "swh",
 "title": "Habakuki"
+},
+"zhs": {
+"content_id": 390739,
+"language": "zhs",
+"title": "哈巴谷"
 },
 "zht": {
 "content_id": 390739,
@@ -18662,6 +20509,11 @@
 "language": "swh",
 "title": "kuzimu"
 },
+"zhs": {
+"content_id": 390740,
+"language": "zhs",
+"title": "阴间"
+},
 "zht": {
 "content_id": 390740,
 "language": "zht",
@@ -18703,6 +20555,11 @@
 "content_id": 627084,
 "language": "swh",
 "title": "Hajiri"
+},
+"zhs": {
+"content_id": 390741,
+"language": "zhs",
+"title": "夏甲"
 },
 "zht": {
 "content_id": 390741,
@@ -18746,6 +20603,11 @@
 "language": "swh",
 "title": "Hagai"
 },
+"zhs": {
+"content_id": 390742,
+"language": "zhs",
+"title": "哈该"
+},
 "zht": {
 "content_id": 390742,
 "language": "zht",
@@ -18787,6 +20649,11 @@
 "content_id": 575513,
 "language": "swh",
 "title": "Mvua ya mawe"
+},
+"zhs": {
+"content_id": 390743,
+"language": "zhs",
+"title": "冰雹"
 },
 "zht": {
 "content_id": 390743,
@@ -18830,6 +20697,11 @@
 "language": "swh",
 "title": "Hamu"
 },
+"zhs": {
+"content_id": 390744,
+"language": "zhs",
+"title": "含"
+},
 "zht": {
 "content_id": 390744,
 "language": "zht",
@@ -18871,6 +20743,11 @@
 "content_id": 627087,
 "language": "swh",
 "title": "Hamathi"
+},
+"zhs": {
+"content_id": 390745,
+"language": "zhs",
+"title": "哈马"
 },
 "zht": {
 "content_id": 390745,
@@ -18914,6 +20791,11 @@
 "language": "swh",
 "title": "Hamori"
 },
+"zhs": {
+"content_id": 390746,
+"language": "zhs",
+"title": "哈抹"
+},
 "zht": {
 "content_id": 390746,
 "language": "zht",
@@ -18955,6 +20837,11 @@
 "content_id": 627089,
 "language": "swh",
 "title": "Hanania"
+},
+"zhs": {
+"content_id": 390747,
+"language": "zhs",
+"title": "哈拿尼雅"
 },
 "zht": {
 "content_id": 390747,
@@ -18998,6 +20885,11 @@
 "language": "swh",
 "title": "Kuning'inia"
 },
+"zhs": {
+"content_id": 390748,
+"language": "zhs",
+"title": "悬挂"
+},
 "zht": {
 "content_id": 390748,
 "language": "zht",
@@ -19039,6 +20931,11 @@
 "content_id": 627090,
 "language": "swh",
 "title": "Hana"
+},
+"zhs": {
+"content_id": 390749,
+"language": "zhs",
+"title": "哈拿"
 },
 "zht": {
 "content_id": 390749,
@@ -19082,6 +20979,11 @@
 "language": "swh",
 "title": "Harani"
 },
+"zhs": {
+"content_id": 390750,
+"language": "zhs",
+"title": "哈兰"
+},
 "zht": {
 "content_id": 390750,
 "language": "zht",
@@ -19123,6 +21025,11 @@
 "content_id": 575515,
 "language": "swh",
 "title": "Gumu"
+},
+"zhs": {
+"content_id": 390752,
+"language": "zhs",
+"title": "艰难"
 },
 "zht": {
 "content_id": 390752,
@@ -19166,6 +21073,11 @@
 "language": "swh",
 "title": "Kinubi"
 },
+"zhs": {
+"content_id": 390753,
+"language": "zhs",
+"title": "竖琴"
+},
 "zht": {
 "content_id": 390753,
 "language": "zht",
@@ -19208,6 +21120,11 @@
 "language": "swh",
 "title": "Mavuno"
 },
+"zhs": {
+"content_id": 390754,
+"language": "zhs",
+"title": "收成"
+},
 "zht": {
 "content_id": 390754,
 "language": "zht",
@@ -19249,6 +21166,11 @@
 "content_id": 627094,
 "language": "swh",
 "title": "Mwenye kiburi"
+},
+"zhs": {
+"content_id": 390755,
+"language": "zhs",
+"title": "高傲"
 },
 "zht": {
 "content_id": 390755,
@@ -19297,6 +21219,11 @@
 "language": "swh",
 "title": "Mbingu"
 },
+"zhs": {
+"content_id": 390756,
+"language": "zhs",
+"title": "天堂"
+},
 "zht": {
 "content_id": 390756,
 "language": "zht",
@@ -19344,6 +21271,11 @@
 "language": "swh",
 "title": "Waebrania"
 },
+"zhs": {
+"content_id": 390757,
+"language": "zhs",
+"title": "希伯来人"
+},
 "zht": {
 "content_id": 390757,
 "language": "zht",
@@ -19385,6 +21317,11 @@
 "content_id": 627096,
 "language": "swh",
 "title": "Hebroni"
+},
+"zhs": {
+"content_id": 390758,
+"language": "zhs",
+"title": "希伯仑"
 },
 "zht": {
 "content_id": 390758,
@@ -19433,6 +21370,11 @@
 "language": "swh",
 "title": "Mrithi"
 },
+"zhs": {
+"content_id": 390759,
+"language": "zhs",
+"title": "后嗣"
+},
 "zht": {
 "content_id": 390759,
 "language": "zht",
@@ -19480,6 +21422,11 @@
 "language": "swh",
 "title": "Jehanamu"
 },
+"zhs": {
+"content_id": 390760,
+"language": "zhs",
+"title": "地狱"
+},
 "zht": {
 "content_id": 390760,
 "language": "zht",
@@ -19521,6 +21468,11 @@
 "content_id": 575520,
 "language": "swh",
 "title": "Herodeantipa"
+},
+"zhs": {
+"content_id": 390761,
+"language": "zhs",
+"title": "希律安提帕"
 },
 "zht": {
 "content_id": 390761,
@@ -19564,6 +21516,11 @@
 "language": "swh",
 "title": "Herodia"
 },
+"zhs": {
+"content_id": 390762,
+"language": "zhs",
+"title": "希罗底"
+},
 "zht": {
 "content_id": 390762,
 "language": "zht",
@@ -19605,6 +21562,11 @@
 "content_id": 575522,
 "language": "swh",
 "title": "Herode Mkuu"
+},
+"zhs": {
+"content_id": 390763,
+"language": "zhs",
+"title": "大希律"
 },
 "zht": {
 "content_id": 390763,
@@ -19648,6 +21610,11 @@
 "language": "swh",
 "title": "Hezekia"
 },
+"zhs": {
+"content_id": 390765,
+"language": "zhs",
+"title": "希西家"
+},
 "zht": {
 "content_id": 390765,
 "language": "zht",
@@ -19689,6 +21656,11 @@
 "content_id": 627098,
 "language": "swh",
 "title": "Mahali pa Juu"
+},
+"zhs": {
+"content_id": 390766,
+"language": "zhs",
+"title": "邱坛"
 },
 "zht": {
 "content_id": 390766,
@@ -19737,6 +21709,11 @@
 "language": "swh",
 "title": "Kuhani Mkuu"
 },
+"zhs": {
+"content_id": 390767,
+"language": "zhs",
+"title": "大祭司"
+},
 "zht": {
 "content_id": 390767,
 "language": "zht",
@@ -19778,6 +21755,11 @@
 "content_id": 627099,
 "language": "swh",
 "title": "Hilkia"
+},
+"zhs": {
+"content_id": 390768,
+"language": "zhs",
+"title": "希勒家"
 },
 "zht": {
 "content_id": 390768,
@@ -19821,6 +21803,11 @@
 "language": "swh",
 "title": "Mhiti"
 },
+"zhs": {
+"content_id": 390769,
+"language": "zhs",
+"title": "赫人"
+},
 "zht": {
 "content_id": 390769,
 "language": "zht",
@@ -19862,6 +21849,11 @@
 "content_id": 627101,
 "language": "swh",
 "title": "Mhivi"
+},
+"zhs": {
+"content_id": 390770,
+"language": "zhs",
+"title": "希未人"
 },
 "zht": {
 "content_id": 390770,
@@ -19910,6 +21902,11 @@
 "language": "swh",
 "title": "Takatifu"
 },
+"zhs": {
+"content_id": 390771,
+"language": "zhs",
+"title": "圣洁"
+},
 "zht": {
 "content_id": 390771,
 "language": "zht",
@@ -19951,6 +21948,11 @@
 "content_id": 575526,
 "language": "swh",
 "title": "Mji Mtakatifu"
+},
+"zhs": {
+"content_id": 390772,
+"language": "zhs",
+"title": "圣城"
 },
 "zht": {
 "content_id": 390772,
@@ -19999,6 +22001,11 @@
 "language": "swh",
 "title": "Mtakatifu"
 },
+"zhs": {
+"content_id": 390773,
+"language": "zhs",
+"title": "圣者"
+},
 "zht": {
 "content_id": 390773,
 "language": "zht",
@@ -20045,6 +22052,11 @@
 "content_id": 575527,
 "language": "swh",
 "title": "Mahali Patakatifu"
+},
+"zhs": {
+"content_id": 390774,
+"language": "zhs",
+"title": "圣所"
 },
 "zht": {
 "content_id": 390774,
@@ -20093,6 +22105,11 @@
 "language": "swh",
 "title": "Roho Mtakatifu"
 },
+"zhs": {
+"content_id": 390775,
+"language": "zhs",
+"title": "圣灵"
+},
 "zht": {
 "content_id": 390775,
 "language": "zht",
@@ -20134,6 +22151,11 @@
 "content_id": 575529,
 "language": "swh",
 "title": "Asali"
+},
+"zhs": {
+"content_id": 390776,
+"language": "zhs",
+"title": "蜂蜜"
 },
 "zht": {
 "content_id": 390776,
@@ -20182,6 +22204,11 @@
 "language": "swh",
 "title": "Heshima"
 },
+"zhs": {
+"content_id": 390777,
+"language": "zhs",
+"title": "尊贵"
+},
 "zht": {
 "content_id": 390777,
 "language": "zht",
@@ -20229,6 +22256,11 @@
 "language": "swh",
 "title": "Tumaini"
 },
+"zhs": {
+"content_id": 369016,
+"language": "zhs",
+"title": "盼望"
+},
 "zht": {
 "content_id": 369016,
 "language": "zht",
@@ -20270,6 +22302,11 @@
 "content_id": 627103,
 "language": "swh",
 "title": "Pembe"
+},
+"zhs": {
+"content_id": 390778,
+"language": "zhs",
+"title": "角"
 },
 "zht": {
 "content_id": 390778,
@@ -20313,6 +22350,11 @@
 "language": "swh",
 "title": "Hofu"
 },
+"zhs": {
+"content_id": 390779,
+"language": "zhs",
+"title": "惊骇"
+},
 "zht": {
 "content_id": 390779,
 "language": "zht",
@@ -20354,6 +22396,11 @@
 "content_id": 627105,
 "language": "swh",
 "title": "Farasi"
+},
+"zhs": {
+"content_id": 390780,
+"language": "zhs",
+"title": "马"
 },
 "zht": {
 "content_id": 390780,
@@ -20397,6 +22444,11 @@
 "language": "swh",
 "title": "Wapanda farasi"
 },
+"zhs": {
+"content_id": 390781,
+"language": "zhs",
+"title": "马兵"
+},
 "zht": {
 "content_id": 390781,
 "language": "zht",
@@ -20439,6 +22491,11 @@
 "language": "swh",
 "title": "Hosea"
 },
+"zhs": {
+"content_id": 390782,
+"language": "zhs",
+"title": "何西阿"
+},
 "zht": {
 "content_id": 390782,
 "language": "zht",
@@ -20480,6 +22537,11 @@
 "content_id": 627108,
 "language": "swh",
 "title": "Hoshea"
+},
+"zhs": {
+"content_id": 390783,
+"language": "zhs",
+"title": "何细亚"
 },
 "zht": {
 "content_id": 390783,
@@ -20528,6 +22590,11 @@
 "language": "swh",
 "title": "Saa"
 },
+"zhs": {
+"content_id": 390784,
+"language": "zhs",
+"title": "时候"
+},
 "zht": {
 "content_id": 390784,
 "language": "zht",
@@ -20574,6 +22641,11 @@
 "content_id": 575533,
 "language": "swh",
 "title": "Nyumba"
+},
+"zhs": {
+"content_id": 390786,
+"language": "zhs",
+"title": "房子"
 },
 "zht": {
 "content_id": 390786,
@@ -20622,6 +22694,11 @@
 "language": "swh",
 "title": "Kaya"
 },
+"zhs": {
+"content_id": 390787,
+"language": "zhs",
+"title": "家"
+},
 "zht": {
 "content_id": 390787,
 "language": "zht",
@@ -20668,6 +22745,11 @@
 "content_id": 627110,
 "language": "swh",
 "title": "Nyumba ya Daudi"
+},
+"zhs": {
+"content_id": 390788,
+"language": "zhs",
+"title": "大卫家"
 },
 "zht": {
 "content_id": 390788,
@@ -20716,6 +22798,11 @@
 "language": "swh",
 "title": "Nyumba ya Mungu"
 },
+"zhs": {
+"content_id": 390789,
+"language": "zhs",
+"title": "神的殿"
+},
 "zht": {
 "content_id": 390789,
 "language": "zht",
@@ -20762,6 +22849,11 @@
 "content_id": 575536,
 "language": "swh",
 "title": "Mnyenyekevu"
+},
+"zhs": {
+"content_id": 390790,
+"language": "zhs",
+"title": "谦卑"
 },
 "zht": {
 "content_id": 390790,
@@ -20810,6 +22902,11 @@
 "language": "swh",
 "title": "Mnafiki"
 },
+"zhs": {
+"content_id": 390791,
+"language": "zhs",
+"title": "假冒为善的人"
+},
 "zht": {
 "content_id": 390791,
 "language": "zht",
@@ -20856,6 +22953,11 @@
 "content_id": 627111,
 "language": "swh",
 "title": "Ikonio"
+},
+"zhs": {
+"content_id": 390792,
+"language": "zhs",
+"title": "以哥念"
 },
 "zht": {
 "content_id": 390792,
@@ -20904,6 +23006,11 @@
 "language": "swh",
 "title": "Picha"
 },
+"zhs": {
+"content_id": 390793,
+"language": "zhs",
+"title": "形象"
+},
 "zht": {
 "content_id": 390793,
 "language": "zht",
@@ -20950,6 +23057,11 @@
 "content_id": 627112,
 "language": "swh",
 "title": "Mfano wa Mungu"
+},
+"zhs": {
+"content_id": 390794,
+"language": "zhs",
+"title": "神的形象"
 },
 "zht": {
 "content_id": 390794,
@@ -20998,6 +23110,11 @@
 "language": "swh",
 "title": "Uvumba"
 },
+"zhs": {
+"content_id": 390795,
+"language": "zhs",
+"title": "香"
+},
 "zht": {
 "content_id": 390795,
 "language": "zht",
@@ -21044,6 +23161,11 @@
 "content_id": 627114,
 "language": "swh",
 "title": "Katika Kristo"
+},
+"zhs": {
+"content_id": 390796,
+"language": "zhs",
+"title": "在基督里"
 },
 "zht": {
 "content_id": 390796,
@@ -21092,6 +23214,11 @@
 "language": "swh",
 "title": "Kurithi"
 },
+"zhs": {
+"content_id": 390797,
+"language": "zhs",
+"title": "继承"
+},
 "zht": {
 "content_id": 390797,
 "language": "zht",
@@ -21138,6 +23265,11 @@
 "content_id": 575540,
 "language": "swh",
 "title": "Uovu"
+},
+"zhs": {
+"content_id": 390798,
+"language": "zhs",
+"title": "罪孽"
 },
 "zht": {
 "content_id": 390798,
@@ -21186,6 +23318,11 @@
 "language": "swh",
 "title": "Asiye na hatia"
 },
+"zhs": {
+"content_id": 390799,
+"language": "zhs",
+"title": "无辜"
+},
 "zht": {
 "content_id": 390799,
 "language": "zht",
@@ -21196,7 +23333,7 @@
 "467016": {
 "content_id": "467016",
 "reference_id": 25870,
-"index_reference": "se renseigner",
+"index_reference": "consulter rechercher faire des recherches inspecter senquérir",
 "localizations": {
 "eng": {
 "content_id": 26728,
@@ -21233,10 +23370,20 @@
 "language": "swh",
 "title": "Uliza"
 },
+"zhs": {
+"content_id": 390800,
+"language": "zhs",
+"title": "求问"
+},
 "zht": {
 "content_id": 390800,
 "language": "zht",
 "title": "求問"
+},
+"guj": {
+"content_id": 881946,
+"language": "guj",
+"title": "પૂછવું, પુછે છે, તપાસ કરેલું, પૂછપરછ"
 }
 }
 },
@@ -21279,6 +23426,11 @@
 "content_id": 575542,
 "language": "swh",
 "title": "Elekeza"
+},
+"zhs": {
+"content_id": 390801,
+"language": "zhs",
+"title": "吩咐"
 },
 "zht": {
 "content_id": 390801,
@@ -21327,6 +23479,11 @@
 "language": "swh",
 "title": "Uadilifu"
 },
+"zhs": {
+"content_id": 390802,
+"language": "zhs",
+"title": "正直"
+},
 "zht": {
 "content_id": 390802,
 "language": "zht",
@@ -21373,6 +23530,11 @@
 "content_id": 627117,
 "language": "swh",
 "title": "Kuombea"
+},
+"zhs": {
+"content_id": 390803,
+"language": "zhs",
+"title": "代求"
 },
 "zht": {
 "content_id": 390803,
@@ -21421,6 +23583,11 @@
 "language": "swh",
 "title": "Tafsiri"
 },
+"zhs": {
+"content_id": 390804,
+"language": "zhs",
+"title": "阐释"
+},
 "zht": {
 "content_id": 390804,
 "language": "zht",
@@ -21467,6 +23634,11 @@
 "content_id": 575544,
 "language": "swh",
 "title": "Isaka"
+},
+"zhs": {
+"content_id": 390806,
+"language": "zhs",
+"title": "以撒"
 },
 "zht": {
 "content_id": 390806,
@@ -21515,6 +23687,11 @@
 "language": "swh",
 "title": "Isaya"
 },
+"zhs": {
+"content_id": 390807,
+"language": "zhs",
+"title": "以赛亚"
+},
 "zht": {
 "content_id": 390807,
 "language": "zht",
@@ -21561,6 +23738,11 @@
 "content_id": 627119,
 "language": "swh",
 "title": "Ishmaeli"
+},
+"zhs": {
+"content_id": 390808,
+"language": "zhs",
+"title": "以实玛利"
 },
 "zht": {
 "content_id": 390808,
@@ -21609,6 +23791,11 @@
 "language": "swh",
 "title": "Israeli"
 },
+"zhs": {
+"content_id": 390809,
+"language": "zhs",
+"title": "以色列"
+},
 "zht": {
 "content_id": 390809,
 "language": "zht",
@@ -21655,6 +23842,11 @@
 "content_id": 627120,
 "language": "swh",
 "title": "Isakari"
+},
+"zhs": {
+"content_id": 390810,
+"language": "zhs",
+"title": "以萨迦"
 },
 "zht": {
 "content_id": 390810,
@@ -21703,6 +23895,11 @@
 "language": "swh",
 "title": "Yakobo"
 },
+"zhs": {
+"content_id": 390811,
+"language": "zhs",
+"title": "雅各"
+},
 "zht": {
 "content_id": 390811,
 "language": "zht",
@@ -21749,6 +23946,11 @@
 "content_id": 575548,
 "language": "swh",
 "title": "Yakobo Ndugu wa Yesu"
+},
+"zhs": {
+"content_id": 390812,
+"language": "zhs",
+"title": "耶稣的兄弟雅各"
 },
 "zht": {
 "content_id": 390812,
@@ -21797,6 +23999,11 @@
 "language": "swh",
 "title": "Yakobo Mwana wa Alfayo"
 },
+"zhs": {
+"content_id": 390813,
+"language": "zhs",
+"title": "亚勒腓的儿子雅各"
+},
 "zht": {
 "content_id": 390813,
 "language": "zht",
@@ -21843,6 +24050,11 @@
 "content_id": 575550,
 "language": "swh",
 "title": "Yakobo Mwana wa Zebedayo"
+},
+"zhs": {
+"content_id": 390814,
+"language": "zhs",
+"title": "西庇太的儿子雅各"
 },
 "zht": {
 "content_id": 390814,
@@ -21891,6 +24103,11 @@
 "language": "swh",
 "title": "Yafeti"
 },
+"zhs": {
+"content_id": 390815,
+"language": "zhs",
+"title": "雅弗"
+},
 "zht": {
 "content_id": 390815,
 "language": "zht",
@@ -21937,6 +24154,11 @@
 "content_id": 627122,
 "language": "swh",
 "title": "wivu"
+},
+"zhs": {
+"content_id": 390816,
+"language": "zhs",
+"title": "嫉妒"
 },
 "zht": {
 "content_id": 390816,
@@ -21985,6 +24207,11 @@
 "language": "swh",
 "title": "Wayebusi"
 },
+"zhs": {
+"content_id": 390817,
+"language": "zhs",
+"title": "耶布斯人"
+},
 "zht": {
 "content_id": 390817,
 "language": "zht",
@@ -22031,6 +24258,11 @@
 "content_id": 627124,
 "language": "swh",
 "title": "Yekonia"
+},
+"zhs": {
+"content_id": 390818,
+"language": "zhs",
+"title": "约雅斤"
 },
 "zht": {
 "content_id": 390818,
@@ -22079,6 +24311,11 @@
 "language": "swh",
 "title": "Yehoyada"
 },
+"zhs": {
+"content_id": 390819,
+"language": "zhs",
+"title": "耶何耶大"
+},
 "zht": {
 "content_id": 390819,
 "language": "zht",
@@ -22125,6 +24362,11 @@
 "content_id": 627126,
 "language": "swh",
 "title": "Yehoyakimu"
+},
+"zhs": {
+"content_id": 390820,
+"language": "zhs",
+"title": "约雅敬"
 },
 "zht": {
 "content_id": 390820,
@@ -22173,6 +24415,11 @@
 "language": "swh",
 "title": "Yehoramu"
 },
+"zhs": {
+"content_id": 390821,
+"language": "zhs",
+"title": "约兰"
+},
 "zht": {
 "content_id": 390821,
 "language": "zht",
@@ -22219,6 +24466,11 @@
 "content_id": 575552,
 "language": "swh",
 "title": "Yehoshafati"
+},
+"zhs": {
+"content_id": 390822,
+"language": "zhs",
+"title": "约沙法"
 },
 "zht": {
 "content_id": 390822,
@@ -22267,6 +24519,11 @@
 "language": "swh",
 "title": "Yehu"
 },
+"zhs": {
+"content_id": 390823,
+"language": "zhs",
+"title": "耶户"
+},
 "zht": {
 "content_id": 390823,
 "language": "zht",
@@ -22313,6 +24570,11 @@
 "content_id": 627128,
 "language": "swh",
 "title": "Yeftha"
+},
+"zhs": {
+"content_id": 390824,
+"language": "zhs",
+"title": "耶弗他"
 },
 "zht": {
 "content_id": 390824,
@@ -22361,6 +24623,11 @@
 "language": "swh",
 "title": "Yeremia"
 },
+"zhs": {
+"content_id": 390825,
+"language": "zhs",
+"title": "耶利米"
+},
 "zht": {
 "content_id": 390825,
 "language": "zht",
@@ -22407,6 +24674,11 @@
 "content_id": 575554,
 "language": "swh",
 "title": "Yeriko"
+},
+"zhs": {
+"content_id": 390826,
+"language": "zhs",
+"title": "耶利哥"
 },
 "zht": {
 "content_id": 390826,
@@ -22455,6 +24727,11 @@
 "language": "swh",
 "title": "Yeroboamu"
 },
+"zhs": {
+"content_id": 390827,
+"language": "zhs",
+"title": "耶罗波安"
+},
 "zht": {
 "content_id": 390827,
 "language": "zht",
@@ -22501,6 +24778,11 @@
 "content_id": 575555,
 "language": "swh",
 "title": "Yerusalemu"
+},
+"zhs": {
+"content_id": 390828,
+"language": "zhs",
+"title": "耶路撒冷"
 },
 "zht": {
 "content_id": 390828,
@@ -22549,6 +24831,11 @@
 "language": "swh",
 "title": "Yese"
 },
+"zhs": {
+"content_id": 390829,
+"language": "zhs",
+"title": "耶西"
+},
 "zht": {
 "content_id": 390829,
 "language": "zht",
@@ -22595,6 +24882,11 @@
 "content_id": 575557,
 "language": "swh",
 "title": "Yesu"
+},
+"zhs": {
+"content_id": 390830,
+"language": "zhs",
+"title": "耶稣"
 },
 "zht": {
 "content_id": 390830,
@@ -22643,6 +24935,11 @@
 "language": "swh",
 "title": "Yethro"
 },
+"zhs": {
+"content_id": 390831,
+"language": "zhs",
+"title": "叶忒罗"
+},
 "zht": {
 "content_id": 390831,
 "language": "zht",
@@ -22689,6 +24986,11 @@
 "content_id": 575558,
 "language": "swh",
 "title": "Myahudi"
+},
+"zhs": {
+"content_id": 390832,
+"language": "zhs",
+"title": "犹太人"
 },
 "zht": {
 "content_id": 390832,
@@ -22737,6 +25039,11 @@
 "language": "swh",
 "title": "Viongozi wa Kiyahudi"
 },
+"zhs": {
+"content_id": 390833,
+"language": "zhs",
+"title": "犹太领袖"
+},
 "zht": {
 "content_id": 390833,
 "language": "zht",
@@ -22783,6 +25090,11 @@
 "content_id": 627132,
 "language": "swh",
 "title": "Yezebeli"
+},
+"zhs": {
+"content_id": 390834,
+"language": "zhs",
+"title": "耶洗别"
 },
 "zht": {
 "content_id": 390834,
@@ -22831,6 +25143,11 @@
 "language": "swh",
 "title": "Yezreeli"
 },
+"zhs": {
+"content_id": 390835,
+"language": "zhs",
+"title": "耶斯列"
+},
 "zht": {
 "content_id": 390835,
 "language": "zht",
@@ -22877,6 +25194,11 @@
 "content_id": 627134,
 "language": "swh",
 "title": "Yoabu"
+},
+"zhs": {
+"content_id": 390836,
+"language": "zhs",
+"title": "约押"
 },
 "zht": {
 "content_id": 390836,
@@ -22925,6 +25247,11 @@
 "language": "swh",
 "title": "Yoashi"
 },
+"zhs": {
+"content_id": 390837,
+"language": "zhs",
+"title": "约阿施"
+},
 "zht": {
 "content_id": 390837,
 "language": "zht",
@@ -22971,6 +25298,11 @@
 "content_id": 627136,
 "language": "swh",
 "title": "Ayubu"
+},
+"zhs": {
+"content_id": 390838,
+"language": "zhs",
+"title": "约伯"
 },
 "zht": {
 "content_id": 390838,
@@ -23019,6 +25351,11 @@
 "language": "swh",
 "title": "Yoeli"
 },
+"zhs": {
+"content_id": 390839,
+"language": "zhs",
+"title": "约珥"
+},
 "zht": {
 "content_id": 390839,
 "language": "zht",
@@ -23065,6 +25402,11 @@
 "content_id": 627138,
 "language": "swh",
 "title": "Yohana Marko"
+},
+"zhs": {
+"content_id": 390840,
+"language": "zhs",
+"title": "约翰·马克"
 },
 "zht": {
 "content_id": 390840,
@@ -23113,6 +25455,11 @@
 "language": "swh",
 "title": "Yohana mtume"
 },
+"zhs": {
+"content_id": 390841,
+"language": "zhs",
+"title": "使徒约翰"
+},
 "zht": {
 "content_id": 390841,
 "language": "zht",
@@ -23159,6 +25506,11 @@
 "content_id": 575560,
 "language": "swh",
 "title": "Yohana Mbatizaji"
+},
+"zhs": {
+"content_id": 390842,
+"language": "zhs",
+"title": "施洗约翰"
 },
 "zht": {
 "content_id": 390842,
@@ -23207,6 +25559,11 @@
 "language": "swh",
 "title": "Yona"
 },
+"zhs": {
+"content_id": 390843,
+"language": "zhs",
+"title": "约拿"
+},
 "zht": {
 "content_id": 390843,
 "language": "zht",
@@ -23253,6 +25610,11 @@
 "content_id": 627139,
 "language": "swh",
 "title": "Yonathani"
+},
+"zhs": {
+"content_id": 390844,
+"language": "zhs",
+"title": "约拿单"
 },
 "zht": {
 "content_id": 390844,
@@ -23301,6 +25663,11 @@
 "language": "swh",
 "title": "Yafa"
 },
+"zhs": {
+"content_id": 390845,
+"language": "zhs",
+"title": "约帕"
+},
 "zht": {
 "content_id": 390845,
 "language": "zht",
@@ -23347,6 +25714,11 @@
 "content_id": 627141,
 "language": "swh",
 "title": "Yoramu"
+},
+"zhs": {
+"content_id": 390846,
+"language": "zhs",
+"title": "约兰"
 },
 "zht": {
 "content_id": 390846,
@@ -23395,6 +25767,11 @@
 "language": "swh",
 "title": "Mto wa Yordani"
 },
+"zhs": {
+"content_id": 390847,
+"language": "zhs",
+"title": "约旦河"
+},
 "zht": {
 "content_id": 390847,
 "language": "zht",
@@ -23441,6 +25818,11 @@
 "content_id": 575563,
 "language": "swh",
 "title": "Yosefu Agano Jipya"
+},
+"zhs": {
+"content_id": 390848,
+"language": "zhs",
+"title": "约瑟（新约）"
 },
 "zht": {
 "content_id": 390848,
@@ -23489,6 +25871,11 @@
 "language": "swh",
 "title": "Yosefu Agano la Kale"
 },
+"zhs": {
+"content_id": 390849,
+"language": "zhs",
+"title": "约瑟（旧约）"
+},
 "zht": {
 "content_id": 390849,
 "language": "zht",
@@ -23535,6 +25922,11 @@
 "content_id": 627143,
 "language": "swh",
 "title": "Yoshua"
+},
+"zhs": {
+"content_id": 390850,
+"language": "zhs",
+"title": "约书亚"
 },
 "zht": {
 "content_id": 390850,
@@ -23583,6 +25975,11 @@
 "language": "swh",
 "title": "Yosia"
 },
+"zhs": {
+"content_id": 390851,
+"language": "zhs",
+"title": "约西亚"
+},
 "zht": {
 "content_id": 390851,
 "language": "zht",
@@ -23629,6 +26026,11 @@
 "content_id": 575565,
 "language": "swh",
 "title": "Yothamu"
+},
+"zhs": {
+"content_id": 390852,
+"language": "zhs",
+"title": "约坦"
 },
 "zht": {
 "content_id": 390852,
@@ -23677,6 +26079,11 @@
 "language": "swh",
 "title": "Furaha"
 },
+"zhs": {
+"content_id": 369017,
+"language": "zhs",
+"title": "喜乐"
+},
 "zht": {
 "content_id": 369017,
 "language": "zht",
@@ -23723,6 +26130,11 @@
 "content_id": 575567,
 "language": "swh",
 "title": "Yuda"
+},
+"zhs": {
+"content_id": 390853,
+"language": "zhs",
+"title": "犹大"
 },
 "zht": {
 "content_id": 390853,
@@ -23771,6 +26183,11 @@
 "language": "swh",
 "title": "Uyahudi"
 },
+"zhs": {
+"content_id": 390854,
+"language": "zhs",
+"title": "犹太教"
+},
 "zht": {
 "content_id": 390854,
 "language": "zht",
@@ -23817,6 +26234,11 @@
 "content_id": 575568,
 "language": "swh",
 "title": "Yuda Iskariote"
+},
+"zhs": {
+"content_id": 390855,
+"language": "zhs",
+"title": "加略人犹大"
 },
 "zht": {
 "content_id": 390855,
@@ -23865,6 +26287,11 @@
 "language": "swh",
 "title": "Yuda, mwana wa Yakobo"
 },
+"zhs": {
+"content_id": 390856,
+"language": "zhs",
+"title": "雅各的儿子犹大"
+},
 "zht": {
 "content_id": 390856,
 "language": "zht",
@@ -23911,6 +26338,11 @@
 "content_id": 575569,
 "language": "swh",
 "title": "Yudea"
+},
+"zhs": {
+"content_id": 390857,
+"language": "zhs",
+"title": "犹太"
 },
 "zht": {
 "content_id": 390857,
@@ -23959,6 +26391,11 @@
 "language": "swh",
 "title": "Hakimu"
 },
+"zhs": {
+"content_id": 390858,
+"language": "zhs",
+"title": "审判"
+},
 "zht": {
 "content_id": 390858,
 "language": "zht",
@@ -24005,6 +26442,11 @@
 "content_id": 575571,
 "language": "swh",
 "title": "Nafasi ya Hakimu"
+},
+"zhs": {
+"content_id": 390859,
+"language": "zhs",
+"title": "审判官"
 },
 "zht": {
 "content_id": 390859,
@@ -24053,6 +26495,11 @@
 "language": "swh",
 "title": "Siku ya Hukumu"
 },
+"zhs": {
+"content_id": 390860,
+"language": "zhs",
+"title": "审判日"
+},
 "zht": {
 "content_id": 390860,
 "language": "zht",
@@ -24099,6 +26546,11 @@
 "content_id": 575573,
 "language": "swh",
 "title": "Haki"
+},
+"zhs": {
+"content_id": 390861,
+"language": "zhs",
+"title": "公义"
 },
 "zht": {
 "content_id": 390861,
@@ -24147,6 +26599,11 @@
 "language": "swh",
 "title": "Kadeshi"
 },
+"zhs": {
+"content_id": 390862,
+"language": "zhs",
+"title": "加低斯"
+},
 "zht": {
 "content_id": 390862,
 "language": "zht",
@@ -24193,6 +26650,11 @@
 "content_id": 627147,
 "language": "swh",
 "title": "Kedari"
+},
+"zhs": {
+"content_id": 390863,
+"language": "zhs",
+"title": "基达"
 },
 "zht": {
 "content_id": 390863,
@@ -24241,6 +26703,11 @@
 "language": "swh",
 "title": "Kedeshi"
 },
+"zhs": {
+"content_id": 390864,
+"language": "zhs",
+"title": "基低斯"
+},
 "zht": {
 "content_id": 390864,
 "language": "zht",
@@ -24282,6 +26749,11 @@
 "content_id": 627150,
 "language": "swh",
 "title": "Jamaa"
+},
+"zhs": {
+"content_id": 390866,
+"language": "zhs",
+"title": "亲属"
 },
 "zht": {
 "content_id": 390866,
@@ -24330,6 +26802,11 @@
 "language": "swh",
 "title": "Mfalme"
 },
+"zhs": {
+"content_id": 390867,
+"language": "zhs",
+"title": "王"
+},
 "zht": {
 "content_id": 390867,
 "language": "zht",
@@ -24371,6 +26848,11 @@
 "content_id": 575575,
 "language": "swh",
 "title": "Ufalme"
+},
+"zhs": {
+"content_id": 390868,
+"language": "zhs",
+"title": "王国"
 },
 "zht": {
 "content_id": 390868,
@@ -24419,6 +26901,11 @@
 "language": "swh",
 "title": "Ufalme wa Mungu"
 },
+"zhs": {
+"content_id": 390869,
+"language": "zhs",
+"title": "神的国"
+},
 "zht": {
 "content_id": 390869,
 "language": "zht",
@@ -24465,6 +26952,11 @@
 "content_id": 627151,
 "language": "swh",
 "title": "Ufalme wa Israeli"
+},
+"zhs": {
+"content_id": 390870,
+"language": "zhs",
+"title": "以色列国"
 },
 "zht": {
 "content_id": 390870,
@@ -24513,6 +27005,11 @@
 "language": "swh",
 "title": "Ufalme wa Yuda"
 },
+"zhs": {
+"content_id": 390871,
+"language": "zhs",
+"title": "犹大国"
+},
 "zht": {
 "content_id": 390871,
 "language": "zht",
@@ -24559,6 +27056,11 @@
 "content_id": 575577,
 "language": "swh",
 "title": "Mfalme wa Wayahudi"
+},
+"zhs": {
+"content_id": 390872,
+"language": "zhs",
+"title": "犹太人的王"
 },
 "zht": {
 "content_id": 390872,
@@ -24607,6 +27109,11 @@
 "language": "swh",
 "title": "Busu"
 },
+"zhs": {
+"content_id": 390873,
+"language": "zhs",
+"title": "吻"
+},
 "zht": {
 "content_id": 390873,
 "language": "zht",
@@ -24653,6 +27160,11 @@
 "content_id": 575579,
 "language": "swh",
 "title": "Jua"
+},
+"zhs": {
+"content_id": 369018,
+"language": "zhs",
+"title": "知道"
 },
 "zht": {
 "content_id": 369018,
@@ -24701,6 +27213,11 @@
 "language": "swh",
 "title": "Kora"
 },
+"zhs": {
+"content_id": 390875,
+"language": "zhs",
+"title": "可拉"
+},
 "zht": {
 "content_id": 390875,
 "language": "zht",
@@ -24742,6 +27259,11 @@
 "content_id": 627155,
 "language": "swh",
 "title": "Labani"
+},
+"zhs": {
+"content_id": 390876,
+"language": "zhs",
+"title": "拉班"
 },
 "zht": {
 "content_id": 390876,
@@ -24790,6 +27312,11 @@
 "language": "swh",
 "title": "Kazi"
 },
+"zhs": {
+"content_id": 390878,
+"language": "zhs",
+"title": "劳动"
+},
 "zht": {
 "content_id": 390878,
 "language": "zht",
@@ -24831,6 +27358,11 @@
 "content_id": 627157,
 "language": "swh",
 "title": "Mwana-kondoo"
+},
+"zhs": {
+"content_id": 390879,
+"language": "zhs",
+"title": "羔羊"
 },
 "zht": {
 "content_id": 390879,
@@ -24874,6 +27406,11 @@
 "language": "swh",
 "title": "Lameki"
 },
+"zhs": {
+"content_id": 390880,
+"language": "zhs",
+"title": "拉麦"
+},
 "zht": {
 "content_id": 390880,
 "language": "zht",
@@ -24915,6 +27452,11 @@
 "content_id": 627159,
 "language": "swh",
 "title": "Omboleza"
+},
+"zhs": {
+"content_id": 390881,
+"language": "zhs",
+"title": "哀歌"
 },
 "zht": {
 "content_id": 390881,
@@ -24963,6 +27505,11 @@
 "language": "swh",
 "title": "Taa"
 },
+"zhs": {
+"content_id": 390882,
+"language": "zhs",
+"title": "灯"
+},
 "zht": {
 "content_id": 390882,
 "language": "zht",
@@ -25004,6 +27551,11 @@
 "content_id": 575582,
 "language": "swh",
 "title": "Kinara"
+},
+"zhs": {
+"content_id": 390883,
+"language": "zhs",
+"title": "灯台"
 },
 "zht": {
 "content_id": 390883,
@@ -25052,6 +27604,11 @@
 "language": "swh",
 "title": "Siku ya mwisho"
 },
+"zhs": {
+"content_id": 390884,
+"language": "zhs",
+"title": "末日"
+},
 "zht": {
 "content_id": 390884,
 "language": "zht",
@@ -25098,6 +27655,11 @@
 "content_id": 627161,
 "language": "swh",
 "title": "Sheria"
+},
+"zhs": {
+"content_id": 390885,
+"language": "zhs",
+"title": "法律"
 },
 "zht": {
 "content_id": 390885,
@@ -25146,6 +27708,11 @@
 "language": "swh",
 "title": "Halali"
 },
+"zhs": {
+"content_id": 390886,
+"language": "zhs",
+"title": "合法的"
+},
 "zht": {
 "content_id": 390886,
 "language": "zht",
@@ -25193,6 +27760,11 @@
 "language": "swh",
 "title": "Sheria ya Mose"
 },
+"zhs": {
+"content_id": 390887,
+"language": "zhs",
+"title": "摩西律法"
+},
 "zht": {
 "content_id": 390887,
 "language": "zht",
@@ -25234,6 +27806,11 @@
 "content_id": 627162,
 "language": "swh",
 "title": "Lazaro"
+},
+"zhs": {
+"content_id": 390888,
+"language": "zhs",
+"title": "拉撒路"
 },
 "zht": {
 "content_id": 390888,
@@ -25277,6 +27854,11 @@
 "language": "swh",
 "title": "Lea"
 },
+"zhs": {
+"content_id": 390889,
+"language": "zhs",
+"title": "利亚"
+},
 "zht": {
 "content_id": 390889,
 "language": "zht",
@@ -25318,6 +27900,11 @@
 "content_id": 575585,
 "language": "swh",
 "title": "Wanaume Waliojifunza"
+},
+"zhs": {
+"content_id": 390890,
+"language": "zhs",
+"title": "学者"
 },
 "zht": {
 "content_id": 390890,
@@ -25361,6 +27948,11 @@
 "language": "swh",
 "title": "Lebanoni"
 },
+"zhs": {
+"content_id": 390891,
+"language": "zhs",
+"title": "黎巴嫩"
+},
 "zht": {
 "content_id": 390891,
 "language": "zht",
@@ -25402,6 +27994,11 @@
 "content_id": 627165,
 "language": "swh",
 "title": "Chui"
+},
+"zhs": {
+"content_id": 390892,
+"language": "zhs",
+"title": "豹"
 },
 "zht": {
 "content_id": 390892,
@@ -25445,6 +28042,11 @@
 "language": "swh",
 "title": "Ukoma"
 },
+"zhs": {
+"content_id": 390893,
+"language": "zhs",
+"title": "麻风病"
+},
 "zht": {
 "content_id": 390893,
 "language": "zht",
@@ -25487,6 +28089,11 @@
 "language": "swh",
 "title": "Lewiathani"
 },
+"zhs": {
+"content_id": 390894,
+"language": "zhs",
+"title": "利维坦"
+},
 "zht": {
 "content_id": 390894,
 "language": "zht",
@@ -25528,6 +28135,11 @@
 "content_id": 627167,
 "language": "swh",
 "title": "Lawi"
+},
+"zhs": {
+"content_id": 390895,
+"language": "zhs",
+"title": "利未"
 },
 "zht": {
 "content_id": 390895,
@@ -25576,6 +28188,11 @@
 "language": "swh",
 "title": "Kama"
 },
+"zhs": {
+"content_id": 369019,
+"language": "zhs",
+"title": "像"
+},
 "zht": {
 "content_id": 369019,
 "language": "zht",
@@ -25623,6 +28240,11 @@
 "language": "swh",
 "title": "Simba"
 },
+"zhs": {
+"content_id": 390896,
+"language": "zhs",
+"title": "狮子"
+},
 "zht": {
 "content_id": 390896,
 "language": "zht",
@@ -25664,6 +28286,11 @@
 "content_id": 627169,
 "language": "swh",
 "title": "Mifugo"
+},
+"zhs": {
+"content_id": 390897,
+"language": "zhs",
+"title": "牲畜"
 },
 "zht": {
 "content_id": 390897,
@@ -25707,6 +28334,11 @@
 "language": "swh",
 "title": "Nzige"
 },
+"zhs": {
+"content_id": 390898,
+"language": "zhs",
+"title": "蝗虫"
+},
 "zht": {
 "content_id": 390898,
 "language": "zht",
@@ -25748,6 +28380,11 @@
 "content_id": 575589,
 "language": "swh",
 "title": "Viuno"
+},
+"zhs": {
+"content_id": 390899,
+"language": "zhs",
+"title": "腰"
 },
 "zht": {
 "content_id": 390899,
@@ -25796,6 +28433,11 @@
 "language": "swh",
 "title": "Bwana"
 },
+"zhs": {
+"content_id": 390900,
+"language": "zhs",
+"title": "主"
+},
 "zht": {
 "content_id": 390900,
 "language": "zht",
@@ -25838,6 +28480,11 @@
 "language": "swh",
 "title": "Karamu ya Bwana"
 },
+"zhs": {
+"content_id": 390901,
+"language": "zhs",
+"title": "主的晚餐"
+},
 "zht": {
 "content_id": 390901,
 "language": "zht",
@@ -25879,6 +28526,11 @@
 "content_id": 627171,
 "language": "swh",
 "title": "Bwana Mungu"
+},
+"zhs": {
+"content_id": 390902,
+"language": "zhs",
+"title": "主雅巍"
 },
 "zht": {
 "content_id": 390902,
@@ -25927,6 +28579,11 @@
 "language": "swh",
 "title": "Loti"
 },
+"zhs": {
+"content_id": 390903,
+"language": "zhs",
+"title": "罗得"
+},
 "zht": {
 "content_id": 390903,
 "language": "zht",
@@ -25968,6 +28625,11 @@
 "content_id": 575591,
 "language": "swh",
 "title": "Kura"
+},
+"zhs": {
+"content_id": 390904,
+"language": "zhs",
+"title": "签"
 },
 "zht": {
 "content_id": 390904,
@@ -26016,6 +28678,11 @@
 "language": "swh",
 "title": "Upendo"
 },
+"zhs": {
+"content_id": 369020,
+"language": "zhs",
+"title": "爱"
+},
 "zht": {
 "content_id": 369020,
 "language": "zht",
@@ -26063,6 +28730,11 @@
 "language": "swh",
 "title": "Mpenzi"
 },
+"zhs": {
+"content_id": 390905,
+"language": "zhs",
+"title": "爱人"
+},
 "zht": {
 "content_id": 390905,
 "language": "zht",
@@ -26104,6 +28776,11 @@
 "content_id": 627174,
 "language": "swh",
 "title": "Duni"
+},
+"zhs": {
+"content_id": 390906,
+"language": "zhs",
+"title": "卑微的"
 },
 "zht": {
 "content_id": 390906,
@@ -26152,6 +28829,11 @@
 "language": "swh",
 "title": "Luka"
 },
+"zhs": {
+"content_id": 390907,
+"language": "zhs",
+"title": "路加"
+},
 "zht": {
 "content_id": 390907,
 "language": "zht",
@@ -26199,6 +28881,11 @@
 "language": "swh",
 "title": "Tamaa"
 },
+"zhs": {
+"content_id": 390908,
+"language": "zhs",
+"title": "情欲"
+},
 "zht": {
 "content_id": 390908,
 "language": "zht",
@@ -26240,6 +28927,11 @@
 "content_id": 627176,
 "language": "swh",
 "title": "Luti"
+},
+"zhs": {
+"content_id": 390909,
+"language": "zhs",
+"title": "鲁特琴"
 },
 "zht": {
 "content_id": 390909,
@@ -26288,6 +28980,11 @@
 "language": "swh",
 "title": "Listra"
 },
+"zhs": {
+"content_id": 390910,
+"language": "zhs",
+"title": "路司得"
+},
 "zht": {
 "content_id": 390910,
 "language": "zht",
@@ -26334,6 +29031,11 @@
 "content_id": 627179,
 "language": "swh",
 "title": "Makedonia"
+},
+"zhs": {
+"content_id": 390912,
+"language": "zhs",
+"title": "马其顿"
 },
 "zht": {
 "content_id": 390912,
@@ -26382,6 +29084,11 @@
 "language": "swh",
 "title": "Uchawi"
 },
+"zhs": {
+"content_id": 390913,
+"language": "zhs",
+"title": "邪术"
+},
 "zht": {
 "content_id": 390913,
 "language": "zht",
@@ -26428,6 +29135,11 @@
 "content_id": 627181,
 "language": "swh",
 "title": "Hakimu"
+},
+"zhs": {
+"content_id": 390914,
+"language": "zhs",
+"title": "地方法官"
 },
 "zht": {
 "content_id": 390914,
@@ -26476,6 +29188,11 @@
 "language": "swh",
 "title": "Utukufu"
 },
+"zhs": {
+"content_id": 390915,
+"language": "zhs",
+"title": "威严"
+},
 "zht": {
 "content_id": 390915,
 "language": "zht",
@@ -26522,6 +29239,11 @@
 "content_id": 627183,
 "language": "swh",
 "title": "Muumbaji"
+},
+"zhs": {
+"content_id": 390916,
+"language": "zhs",
+"title": "创造者"
 },
 "zht": {
 "content_id": 390916,
@@ -26570,6 +29292,11 @@
 "language": "swh",
 "title": "Malaki"
 },
+"zhs": {
+"content_id": 390917,
+"language": "zhs",
+"title": "玛拉基"
+},
 "zht": {
 "content_id": 390917,
 "language": "zht",
@@ -26616,6 +29343,11 @@
 "content_id": 575594,
 "language": "swh",
 "title": "Meneja"
+},
+"zhs": {
+"content_id": 390918,
+"language": "zhs",
+"title": "经理"
 },
 "zht": {
 "content_id": 390918,
@@ -26664,6 +29396,11 @@
 "language": "swh",
 "title": "Manase"
 },
+"zhs": {
+"content_id": 390919,
+"language": "zhs",
+"title": "玛拿西"
+},
 "zht": {
 "content_id": 390919,
 "language": "zht",
@@ -26705,6 +29442,11 @@
 "content_id": 627185,
 "language": "swh",
 "title": "Mana"
+},
+"zhs": {
+"content_id": 390920,
+"language": "zhs",
+"title": "吗哪"
 },
 "zht": {
 "content_id": 390920,
@@ -26753,6 +29495,11 @@
 "language": "swh",
 "title": "Mtu wa Mungu"
 },
+"zhs": {
+"content_id": 390921,
+"language": "zhs",
+"title": "神人"
+},
 "zht": {
 "content_id": 390921,
 "language": "zht",
@@ -26799,6 +29546,11 @@
 "content_id": 627188,
 "language": "swh",
 "title": "Martha"
+},
+"zhs": {
+"content_id": 390923,
+"language": "zhs",
+"title": "马大"
 },
 "zht": {
 "content_id": 390923,
@@ -26847,6 +29599,11 @@
 "language": "swh",
 "title": "Maria"
 },
+"zhs": {
+"content_id": 390924,
+"language": "zhs",
+"title": "马利亚"
+},
 "zht": {
 "content_id": 390924,
 "language": "zht",
@@ -26893,6 +29650,11 @@
 "content_id": 575597,
 "language": "swh",
 "title": "Maria Magdalene"
+},
+"zhs": {
+"content_id": 390925,
+"language": "zhs",
+"title": "抹大拉的马利亚"
 },
 "zht": {
 "content_id": 390925,
@@ -26941,6 +29703,11 @@
 "language": "swh",
 "title": "Maria Dada yake Martha"
 },
+"zhs": {
+"content_id": 390926,
+"language": "zhs",
+"title": "马大的妹妹马利亚"
+},
 "zht": {
 "content_id": 390926,
 "language": "zht",
@@ -26987,6 +29754,11 @@
 "content_id": 575598,
 "language": "swh",
 "title": "Mathayo"
+},
+"zhs": {
+"content_id": 390927,
+"language": "zhs",
+"title": "马太"
 },
 "zht": {
 "content_id": 390927,
@@ -27035,6 +29807,11 @@
 "language": "swh",
 "title": "Sadaka ya Chakula"
 },
+"zhs": {
+"content_id": 390928,
+"language": "zhs",
+"title": "素祭"
+},
 "zht": {
 "content_id": 390928,
 "language": "zht",
@@ -27081,6 +29858,11 @@
 "content_id": 627191,
 "language": "swh",
 "title": "Mmedi"
+},
+"zhs": {
+"content_id": 390929,
+"language": "zhs",
+"title": "米底亚"
 },
 "zht": {
 "content_id": 390929,
@@ -27129,6 +29911,11 @@
 "language": "swh",
 "title": "Mpatanishi"
 },
+"zhs": {
+"content_id": 390930,
+"language": "zhs",
+"title": "中保"
+},
 "zht": {
 "content_id": 390930,
 "language": "zht",
@@ -27175,6 +29962,11 @@
 "content_id": 627193,
 "language": "swh",
 "title": "Tafakari"
+},
+"zhs": {
+"content_id": 390931,
+"language": "zhs",
+"title": "默想"
 },
 "zht": {
 "content_id": 390931,
@@ -27223,6 +30015,11 @@
 "language": "swh",
 "title": "Mediterania"
 },
+"zhs": {
+"content_id": 390932,
+"language": "zhs",
+"title": "地中海"
+},
 "zht": {
 "content_id": 390932,
 "language": "zht",
@@ -27269,6 +30066,11 @@
 "content_id": 575599,
 "language": "swh",
 "title": "Mpole"
+},
+"zhs": {
+"content_id": 390933,
+"language": "zhs",
+"title": "温柔"
 },
 "zht": {
 "content_id": 390933,
@@ -27317,6 +30119,11 @@
 "language": "swh",
 "title": "Melkizedeki"
 },
+"zhs": {
+"content_id": 390934,
+"language": "zhs",
+"title": "麦基洗德"
+},
 "zht": {
 "content_id": 390934,
 "language": "zht",
@@ -27363,6 +30170,11 @@
 "content_id": 575600,
 "language": "swh",
 "title": "Mwanachama"
+},
+"zhs": {
+"content_id": 390935,
+"language": "zhs",
+"title": "成员"
 },
 "zht": {
 "content_id": 390935,
@@ -27411,6 +30223,11 @@
 "language": "swh",
 "title": "Sadaka ya Ukumbusho"
 },
+"zhs": {
+"content_id": 390936,
+"language": "zhs",
+"title": "纪念物"
+},
 "zht": {
 "content_id": 390936,
 "language": "zht",
@@ -27457,6 +30274,11 @@
 "content_id": 627197,
 "language": "swh",
 "title": "Nofu"
+},
+"zhs": {
+"content_id": 390937,
+"language": "zhs",
+"title": "摩弗"
 },
 "zht": {
 "content_id": 390937,
@@ -27505,6 +30327,11 @@
 "language": "swh",
 "title": "Huruma"
 },
+"zhs": {
+"content_id": 390938,
+"language": "zhs",
+"title": "怜悯"
+},
 "zht": {
 "content_id": 390938,
 "language": "zht",
@@ -27551,6 +30378,11 @@
 "content_id": 627198,
 "language": "swh",
 "title": "Mesheki"
+},
+"zhs": {
+"content_id": 390939,
+"language": "zhs",
+"title": "米设"
 },
 "zht": {
 "content_id": 390939,
@@ -27599,6 +30431,11 @@
 "language": "swh",
 "title": "Mesopotamia"
 },
+"zhs": {
+"content_id": 390940,
+"language": "zhs",
+"title": "美索不达米亚"
+},
 "zht": {
 "content_id": 390940,
 "language": "zht",
@@ -27645,6 +30482,11 @@
 "content_id": 575602,
 "language": "swh",
 "title": "Mjumbe"
+},
+"zhs": {
+"content_id": 390941,
+"language": "zhs",
+"title": "使者"
 },
 "zht": {
 "content_id": 390941,
@@ -27693,6 +30535,11 @@
 "language": "swh",
 "title": "Micah"
 },
+"zhs": {
+"content_id": 390942,
+"language": "zhs",
+"title": "弥迦"
+},
 "zht": {
 "content_id": 390942,
 "language": "zht",
@@ -27739,6 +30586,11 @@
 "content_id": 627201,
 "language": "swh",
 "title": "Mikaeli"
+},
+"zhs": {
+"content_id": 390943,
+"language": "zhs",
+"title": "米迦勒"
 },
 "zht": {
 "content_id": 390943,
@@ -27787,6 +30639,11 @@
 "language": "swh",
 "title": "Midiani"
 },
+"zhs": {
+"content_id": 390944,
+"language": "zhs",
+"title": "米甸"
+},
 "zht": {
 "content_id": 390944,
 "language": "zht",
@@ -27833,6 +30690,11 @@
 "content_id": 575603,
 "language": "swh",
 "title": "Hodari"
+},
+"zhs": {
+"content_id": 390945,
+"language": "zhs",
+"title": "伟大"
 },
 "zht": {
 "content_id": 390945,
@@ -27881,6 +30743,11 @@
 "language": "swh",
 "title": "Akili"
 },
+"zhs": {
+"content_id": 390946,
+"language": "zhs",
+"title": "心思"
+},
 "zht": {
 "content_id": 390946,
 "language": "zht",
@@ -27928,6 +30795,11 @@
 "language": "swh",
 "title": "Mhudumu"
 },
+"zhs": {
+"content_id": 390947,
+"language": "zhs",
+"title": "服事"
+},
 "zht": {
 "content_id": 390947,
 "language": "zht",
@@ -27969,6 +30841,11 @@
 "content_id": 575606,
 "language": "swh",
 "title": "Muujiza"
+},
+"zhs": {
+"content_id": 390948,
+"language": "zhs",
+"title": "神迹"
 },
 "zht": {
 "content_id": 390948,
@@ -28017,6 +30894,11 @@
 "language": "swh",
 "title": "Miriamu"
 },
+"zhs": {
+"content_id": 390949,
+"language": "zhs",
+"title": "米利暗"
+},
 "zht": {
 "content_id": 390949,
 "language": "zht",
@@ -28063,6 +30945,11 @@
 "content_id": 627204,
 "language": "swh",
 "title": "Mishaeli"
+},
+"zhs": {
+"content_id": 390950,
+"language": "zhs",
+"title": "米沙利"
 },
 "zht": {
 "content_id": 390950,
@@ -28111,6 +30998,11 @@
 "language": "swh",
 "title": "Mispa"
 },
+"zhs": {
+"content_id": 390951,
+"language": "zhs",
+"title": "米斯巴"
+},
 "zht": {
 "content_id": 390951,
 "language": "zht",
@@ -28157,6 +31049,11 @@
 "content_id": 627206,
 "language": "swh",
 "title": "Moabu"
+},
+"zhs": {
+"content_id": 390952,
+"language": "zhs",
+"title": "摩押"
 },
 "zht": {
 "content_id": 390952,
@@ -28205,6 +31102,11 @@
 "language": "swh",
 "title": "Kudhihaki"
 },
+"zhs": {
+"content_id": 390953,
+"language": "zhs",
+"title": "嘲笑"
+},
 "zht": {
 "content_id": 390953,
 "language": "zht",
@@ -28251,6 +31153,11 @@
 "content_id": 627207,
 "language": "swh",
 "title": "Ukungu"
+},
+"zhs": {
+"content_id": 390954,
+"language": "zhs",
+"title": "模具"
 },
 "zht": {
 "content_id": 390954,
@@ -28299,6 +31206,11 @@
 "language": "swh",
 "title": "Moleki"
 },
+"zhs": {
+"content_id": 390955,
+"language": "zhs",
+"title": "摩洛"
+},
 "zht": {
 "content_id": 390955,
 "language": "zht",
@@ -28345,6 +31257,11 @@
 "content_id": 627209,
 "language": "swh",
 "title": "Mordekai"
+},
+"zhs": {
+"content_id": 390956,
+"language": "zhs",
+"title": "末底改"
 },
 "zht": {
 "content_id": 390956,
@@ -28393,6 +31310,11 @@
 "language": "swh",
 "title": "Mose"
 },
+"zhs": {
+"content_id": 390957,
+"language": "zhs",
+"title": "摩西"
+},
 "zht": {
 "content_id": 390957,
 "language": "zht",
@@ -28434,6 +31356,11 @@
 "content_id": 627210,
 "language": "swh",
 "title": "Aliye Juu Sana"
+},
+"zhs": {
+"content_id": 390958,
+"language": "zhs",
+"title": "至高者"
 },
 "zht": {
 "content_id": 390958,
@@ -28482,6 +31409,11 @@
 "language": "swh",
 "title": "Mlima Hermoni"
 },
+"zhs": {
+"content_id": 390959,
+"language": "zhs",
+"title": "黑门山"
+},
 "zht": {
 "content_id": 390959,
 "language": "zht",
@@ -28528,6 +31460,11 @@
 "content_id": 575609,
 "language": "swh",
 "title": " Mlima wa Mizeituni"
+},
+"zhs": {
+"content_id": 390960,
+"language": "zhs",
+"title": "橄榄山"
 },
 "zht": {
 "content_id": 390960,
@@ -28576,6 +31513,11 @@
 "language": "swh",
 "title": "Omboleza"
 },
+"zhs": {
+"content_id": 390961,
+"language": "zhs",
+"title": "哀悼"
+},
 "zht": {
 "content_id": 390961,
 "language": "zht",
@@ -28623,6 +31565,11 @@
 "language": "swh",
 "title": "Zidisha"
 },
+"zhs": {
+"content_id": 390962,
+"language": "zhs",
+"title": "加增"
+},
 "zht": {
 "content_id": 390962,
 "language": "zht",
@@ -28664,6 +31611,11 @@
 "content_id": 575612,
 "language": "swh",
 "title": "Manemane"
+},
+"zhs": {
+"content_id": 390963,
+"language": "zhs",
+"title": "没药"
 },
 "zht": {
 "content_id": 390963,
@@ -28712,6 +31664,11 @@
 "language": "swh",
 "title": "Fumbo"
 },
+"zhs": {
+"content_id": 390964,
+"language": "zhs",
+"title": "奥秘"
+},
 "zht": {
 "content_id": 390964,
 "language": "zht",
@@ -28758,6 +31715,11 @@
 "content_id": 627212,
 "language": "swh",
 "title": "Naamani"
+},
+"zhs": {
+"content_id": 390965,
+"language": "zhs",
+"title": "乃缦"
 },
 "zht": {
 "content_id": 390965,
@@ -28806,6 +31768,11 @@
 "language": "swh",
 "title": "Nahori"
 },
+"zhs": {
+"content_id": 390966,
+"language": "zhs",
+"title": "拿鹤"
+},
 "zht": {
 "content_id": 390966,
 "language": "zht",
@@ -28852,6 +31819,11 @@
 "content_id": 627214,
 "language": "swh",
 "title": "Nahumu"
+},
+"zhs": {
+"content_id": 390967,
+"language": "zhs",
+"title": "那鸿"
 },
 "zht": {
 "content_id": 390967,
@@ -28900,6 +31872,11 @@
 "language": "swh",
 "title": "Naftali"
 },
+"zhs": {
+"content_id": 390968,
+"language": "zhs",
+"title": "拿弗他利"
+},
 "zht": {
 "content_id": 390968,
 "language": "zht",
@@ -28946,6 +31923,11 @@
 "content_id": 627215,
 "language": "swh",
 "title": "Nathani"
+},
+"zhs": {
+"content_id": 390969,
+"language": "zhs",
+"title": "拿单"
 },
 "zht": {
 "content_id": 390969,
@@ -28994,6 +31976,11 @@
 "language": "swh",
 "title": "Taifa"
 },
+"zhs": {
+"content_id": 390970,
+"language": "zhs",
+"title": "国家"
+},
 "zht": {
 "content_id": 390970,
 "language": "zht",
@@ -29041,6 +32028,11 @@
 "language": "swh",
 "title": "Nazareti"
 },
+"zhs": {
+"content_id": 390971,
+"language": "zhs",
+"title": "拿撒勒"
+},
 "zht": {
 "content_id": 390971,
 "language": "zht",
@@ -29082,6 +32074,11 @@
 "content_id": 627216,
 "language": "swh",
 "title": "Mnaziri"
+},
+"zhs": {
+"content_id": 390972,
+"language": "zhs",
+"title": "拿细耳人"
 },
 "zht": {
 "content_id": 390972,
@@ -29130,6 +32127,11 @@
 "language": "swh",
 "title": "Nebukadneza"
 },
+"zhs": {
+"content_id": 390973,
+"language": "zhs",
+"title": "尼布甲尼撒"
+},
 "zht": {
 "content_id": 390973,
 "language": "zht",
@@ -29176,6 +32178,11 @@
 "content_id": 627218,
 "language": "swh",
 "title": "Negebu"
+},
+"zhs": {
+"content_id": 390974,
+"language": "zhs",
+"title": "南地"
 },
 "zht": {
 "content_id": 390974,
@@ -29224,6 +32231,11 @@
 "language": "swh",
 "title": "Nehemia"
 },
+"zhs": {
+"content_id": 390975,
+"language": "zhs",
+"title": "尼希米"
+},
 "zht": {
 "content_id": 390975,
 "language": "zht",
@@ -29270,6 +32282,11 @@
 "content_id": 575617,
 "language": "swh",
 "title": "Jirani"
+},
+"zhs": {
+"content_id": 390976,
+"language": "zhs",
+"title": "邻舍"
 },
 "zht": {
 "content_id": 390976,
@@ -29318,6 +32335,11 @@
 "language": "swh",
 "title": "Mwezi Mpya"
 },
+"zhs": {
+"content_id": 390978,
+"language": "zhs",
+"title": "月朔"
+},
 "zht": {
 "content_id": 390978,
 "language": "zht",
@@ -29364,6 +32386,11 @@
 "content_id": 627222,
 "language": "swh",
 "title": "Mto Naili"
+},
+"zhs": {
+"content_id": 390979,
+"language": "zhs",
+"title": "尼罗河"
 },
 "zht": {
 "content_id": 390979,
@@ -29412,6 +32439,11 @@
 "language": "swh",
 "title": "Ninawi"
 },
+"zhs": {
+"content_id": 390980,
+"language": "zhs",
+"title": "尼尼微"
+},
 "zht": {
 "content_id": 390980,
 "language": "zht",
@@ -29458,6 +32490,11 @@
 "content_id": 575619,
 "language": "swh",
 "title": "Nuhu"
+},
+"zhs": {
+"content_id": 390981,
+"language": "zhs",
+"title": "挪亚"
 },
 "zht": {
 "content_id": 390981,
@@ -29506,6 +32543,11 @@
 "language": "swh",
 "title": "Utukufu"
 },
+"zhs": {
+"content_id": 390982,
+"language": "zhs",
+"title": "尊贵"
+},
 "zht": {
 "content_id": 390982,
 "language": "zht",
@@ -29548,6 +32590,11 @@
 "language": "swh",
 "title": "Mwaloni"
 },
+"zhs": {
+"content_id": 390983,
+"language": "zhs",
+"title": "橡木"
+},
 "zht": {
 "content_id": 390983,
 "language": "zht",
@@ -29589,6 +32636,11 @@
 "content_id": 575620,
 "language": "swh",
 "title": "Kiapo"
+},
+"zhs": {
+"content_id": 390984,
+"language": "zhs",
+"title": "誓约"
 },
 "zht": {
 "content_id": 390984,
@@ -29637,6 +32689,11 @@
 "language": "swh",
 "title": "Obadia"
 },
+"zhs": {
+"content_id": 390985,
+"language": "zhs",
+"title": "俄巴底亚"
+},
 "zht": {
 "content_id": 390985,
 "language": "zht",
@@ -29679,6 +32736,11 @@
 "language": "swh",
 "title": "Mafuta"
 },
+"zhs": {
+"content_id": 390987,
+"language": "zhs",
+"title": "油"
+},
 "zht": {
 "content_id": 390987,
 "language": "zht",
@@ -29720,6 +32782,11 @@
 "content_id": 575622,
 "language": "swh",
 "title": "Mzeituni"
+},
+"zhs": {
+"content_id": 390988,
+"language": "zhs",
+"title": "橄榄"
 },
 "zht": {
 "content_id": 390988,
@@ -29768,6 +32835,11 @@
 "language": "swh",
 "title": "Omri"
 },
+"zhs": {
+"content_id": 390989,
+"language": "zhs",
+"title": "暗利"
+},
 "zht": {
 "content_id": 390989,
 "language": "zht",
@@ -29814,6 +32886,11 @@
 "content_id": 575624,
 "language": "swh",
 "title": "Kuweka wakfu"
+},
+"zhs": {
+"content_id": 390991,
+"language": "zhs",
+"title": "按立"
 },
 "zht": {
 "content_id": 390991,
@@ -29862,6 +32939,11 @@
 "language": "swh",
 "title": "Msimamizi"
 },
+"zhs": {
+"content_id": 390993,
+"language": "zhs",
+"title": "监督者"
+},
 "zht": {
 "content_id": 390993,
 "language": "zht",
@@ -29903,6 +32985,11 @@
 "content_id": 575625,
 "language": "swh",
 "title": "Ikulu"
+},
+"zhs": {
+"content_id": 390997,
+"language": "zhs",
+"title": "王宫"
 },
 "zht": {
 "content_id": 390997,
@@ -29946,6 +33033,11 @@
 "language": "swh",
 "title": "mfano"
 },
+"zhs": {
+"content_id": 390999,
+"language": "zhs",
+"title": "比喻"
+},
 "zht": {
 "content_id": 390999,
 "language": "zht",
@@ -29987,6 +33079,11 @@
 "content_id": 627234,
 "language": "swh",
 "title": "Parani"
+},
+"zhs": {
+"content_id": 391000,
+"language": "zhs",
+"title": "巴兰"
 },
 "zht": {
 "content_id": 391000,
@@ -30030,6 +33127,11 @@
 "language": "swh",
 "title": "Pasaka"
 },
+"zhs": {
+"content_id": 391002,
+"language": "zhs",
+"title": "逾越节"
+},
 "zht": {
 "content_id": 391002,
 "language": "zht",
@@ -30071,6 +33173,11 @@
 "content_id": 627235,
 "language": "swh",
 "title": "Mapatriarki"
+},
+"zhs": {
+"content_id": 391004,
+"language": "zhs",
+"title": "族长"
 },
 "zht": {
 "content_id": 391004,
@@ -30119,6 +33226,11 @@
 "language": "swh",
 "title": "Paulo"
 },
+"zhs": {
+"content_id": 391005,
+"language": "zhs",
+"title": "保罗"
+},
 "zht": {
 "content_id": 391005,
 "language": "zht",
@@ -30166,6 +33278,11 @@
 "language": "swh",
 "title": "Amani"
 },
+"zhs": {
+"content_id": 369021,
+"language": "zhs",
+"title": "平安"
+},
 "zht": {
 "content_id": 369021,
 "language": "zht",
@@ -30208,6 +33325,11 @@
 "language": "swh",
 "title": "Sadaka ya Amani"
 },
+"zhs": {
+"content_id": 391006,
+"language": "zhs",
+"title": "平安祭"
+},
 "zht": {
 "content_id": 391006,
 "language": "zht",
@@ -30249,6 +33371,11 @@
 "content_id": 627238,
 "language": "swh",
 "title": "Pentekoste"
+},
+"zhs": {
+"content_id": 391007,
+"language": "zhs",
+"title": "五旬节"
 },
 "zht": {
 "content_id": 391007,
@@ -30297,6 +33424,11 @@
 "language": "swh",
 "title": "Kikundi cha Watu"
 },
+"zhs": {
+"content_id": 391008,
+"language": "zhs",
+"title": "族群"
+},
 "zht": {
 "content_id": 391008,
 "language": "zht",
@@ -30338,6 +33470,11 @@
 "content_id": 575632,
 "language": "swh",
 "title": "Watu wa Mungu"
+},
+"zhs": {
+"content_id": 391009,
+"language": "zhs",
+"title": "神的子民"
 },
 "zht": {
 "content_id": 391009,
@@ -30386,6 +33523,11 @@
 "language": "swh",
 "title": "Kamili"
 },
+"zhs": {
+"content_id": 391011,
+"language": "zhs",
+"title": "完美"
+},
 "zht": {
 "content_id": 391011,
 "language": "zht",
@@ -30432,6 +33574,11 @@
 "content_id": 575634,
 "language": "swh",
 "title": "Kufa"
+},
+"zhs": {
+"content_id": 391012,
+"language": "zhs",
+"title": "灭亡"
 },
 "zht": {
 "content_id": 391012,
@@ -30480,6 +33627,11 @@
 "language": "swh",
 "title": "Kutesa"
 },
+"zhs": {
+"content_id": 391014,
+"language": "zhs",
+"title": "迫害"
+},
 "zht": {
 "content_id": 391014,
 "language": "zht",
@@ -30527,6 +33679,11 @@
 "language": "swh",
 "title": "Uvumulivu"
 },
+"zhs": {
+"content_id": 391015,
+"language": "zhs",
+"title": "忍耐"
+},
 "zht": {
 "content_id": 391015,
 "language": "zht",
@@ -30568,6 +33725,11 @@
 "content_id": 627242,
 "language": "swh",
 "title": "Uajemi"
+},
+"zhs": {
+"content_id": 391016,
+"language": "zhs",
+"title": "波斯"
 },
 "zht": {
 "content_id": 391016,
@@ -30616,6 +33778,11 @@
 "language": "swh",
 "title": "Pindukia"
 },
+"zhs": {
+"content_id": 391017,
+"language": "zhs",
+"title": "悖逆"
+},
 "zht": {
 "content_id": 391017,
 "language": "zht",
@@ -30663,6 +33830,11 @@
 "language": "swh",
 "title": "Petro"
 },
+"zhs": {
+"content_id": 391018,
+"language": "zhs",
+"title": "彼得"
+},
 "zht": {
 "content_id": 391018,
 "language": "zht",
@@ -30704,6 +33876,11 @@
 "content_id": 627243,
 "language": "swh",
 "title": "Farao"
+},
+"zhs": {
+"content_id": 391019,
+"language": "zhs",
+"title": "法老"
 },
 "zht": {
 "content_id": 391019,
@@ -30747,6 +33924,11 @@
 "language": "swh",
 "title": "Farisayo"
 },
+"zhs": {
+"content_id": 391020,
+"language": "zhs",
+"title": "法利赛人"
+},
 "zht": {
 "content_id": 391020,
 "language": "zht",
@@ -30788,6 +33970,11 @@
 "content_id": 627244,
 "language": "swh",
 "title": "Filipo"
+},
+"zhs": {
+"content_id": 391021,
+"language": "zhs",
+"title": "腓利"
 },
 "zht": {
 "content_id": 391021,
@@ -30836,6 +34023,11 @@
 "language": "swh",
 "title": "Filipi"
 },
+"zhs": {
+"content_id": 391022,
+"language": "zhs",
+"title": "腓立比"
+},
 "zht": {
 "content_id": 391022,
 "language": "zht",
@@ -30877,6 +34069,11 @@
 "content_id": 575640,
 "language": "swh",
 "title": "Philipo mtume"
+},
+"zhs": {
+"content_id": 391023,
+"language": "zhs",
+"title": "使徒腓力"
 },
 "zht": {
 "content_id": 391023,
@@ -30920,6 +34117,11 @@
 "language": "swh",
 "title": "Ufilisti"
 },
+"zhs": {
+"content_id": 391024,
+"language": "zhs",
+"title": "非利士"
+},
 "zht": {
 "content_id": 391024,
 "language": "zht",
@@ -30961,6 +34163,11 @@
 "content_id": 627246,
 "language": "swh",
 "title": "Wafilisti"
+},
+"zhs": {
+"content_id": 391025,
+"language": "zhs",
+"title": "非利士人"
 },
 "zht": {
 "content_id": 391025,
@@ -31004,6 +34211,11 @@
 "language": "swh",
 "title": "Finehasi"
 },
+"zhs": {
+"content_id": 391026,
+"language": "zhs",
+"title": "非尼哈"
+},
 "zht": {
 "content_id": 391026,
 "language": "zht",
@@ -31045,6 +34257,11 @@
 "content_id": 627248,
 "language": "swh",
 "title": "Foinike"
+},
+"zhs": {
+"content_id": 391027,
+"language": "zhs",
+"title": "腓尼基"
 },
 "zht": {
 "content_id": 391027,
@@ -31093,6 +34310,11 @@
 "language": "swh",
 "title": "Nguruwe"
 },
+"zhs": {
+"content_id": 391028,
+"language": "zhs",
+"title": "猪"
+},
 "zht": {
 "content_id": 391028,
 "language": "zht",
@@ -31139,6 +34361,11 @@
 "content_id": 575642,
 "language": "swh",
 "title": "Pilato"
+},
+"zhs": {
+"content_id": 391029,
+"language": "zhs",
+"title": "彼拉多"
 },
 "zht": {
 "content_id": 391029,
@@ -31187,6 +34414,11 @@
 "language": "swh",
 "title": "Nguzo"
 },
+"zhs": {
+"content_id": 391030,
+"language": "zhs",
+"title": "柱子"
+},
 "zht": {
 "content_id": 391030,
 "language": "zht",
@@ -31229,6 +34461,11 @@
 "language": "swh",
 "title": "Shimo"
 },
+"zhs": {
+"content_id": 391031,
+"language": "zhs",
+"title": "坑"
+},
 "zht": {
 "content_id": 391031,
 "language": "zht",
@@ -31270,6 +34507,11 @@
 "content_id": 627250,
 "language": "swh",
 "title": "Pigo"
+},
+"zhs": {
+"content_id": 391032,
+"language": "zhs",
+"title": "瘟疫"
 },
 "zht": {
 "content_id": 391032,
@@ -31318,6 +34560,11 @@
 "language": "swh",
 "title": "Kuomba"
 },
+"zhs": {
+"content_id": 391033,
+"language": "zhs",
+"title": "恳求"
+},
 "zht": {
 "content_id": 391033,
 "language": "zht",
@@ -31359,6 +34606,11 @@
 "content_id": 627252,
 "language": "swh",
 "title": "Ahadi"
+},
+"zhs": {
+"content_id": 391034,
+"language": "zhs",
+"title": "保证"
 },
 "zht": {
 "content_id": 391034,
@@ -31402,6 +34654,11 @@
 "language": "swh",
 "title": "Jembe"
 },
+"zhs": {
+"content_id": 391035,
+"language": "zhs",
+"title": "犁"
+},
 "zht": {
 "content_id": 391035,
 "language": "zht",
@@ -31444,6 +34701,11 @@
 "language": "swh",
 "title": "Komamanga"
 },
+"zhs": {
+"content_id": 391037,
+"language": "zhs",
+"title": "石榴"
+},
 "zht": {
 "content_id": 391037,
 "language": "zht",
@@ -31485,6 +34747,11 @@
 "content_id": 627256,
 "language": "swh",
 "title": "Pontio"
+},
+"zhs": {
+"content_id": 391038,
+"language": "zhs",
+"title": "本都"
 },
 "zht": {
 "content_id": 391038,
@@ -31533,6 +34800,11 @@
 "language": "swh",
 "title": "Kumiliki"
 },
+"zhs": {
+"content_id": 391039,
+"language": "zhs",
+"title": "拥有"
+},
 "zht": {
 "content_id": 391039,
 "language": "zht",
@@ -31575,6 +34847,11 @@
 "language": "swh",
 "title": "Potifa"
 },
+"zhs": {
+"content_id": 391040,
+"language": "zhs",
+"title": "波提乏"
+},
 "zht": {
 "content_id": 391040,
 "language": "zht",
@@ -31616,6 +34893,11 @@
 "content_id": 575645,
 "language": "swh",
 "title": "Sifa"
+},
+"zhs": {
+"content_id": 391041,
+"language": "zhs",
+"title": "赞美"
 },
 "zht": {
 "content_id": 391041,
@@ -31664,6 +34946,11 @@
 "language": "swh",
 "title": "Omba"
 },
+"zhs": {
+"content_id": 369022,
+"language": "zhs",
+"title": "祈祷"
+},
 "zht": {
 "content_id": 369022,
 "language": "zht",
@@ -31711,6 +34998,11 @@
 "language": "swh",
 "title": "Hubiri"
 },
+"zhs": {
+"content_id": 391042,
+"language": "zhs",
+"title": "讲道"
+},
 "zht": {
 "content_id": 391042,
 "language": "zht",
@@ -31752,6 +35044,11 @@
 "content_id": 627258,
 "language": "swh",
 "title": "Kusudia"
+},
+"zhs": {
+"content_id": 391043,
+"language": "zhs",
+"title": "预定"
 },
 "zht": {
 "content_id": 391043,
@@ -31795,6 +35092,11 @@
 "language": "swh",
 "title": "Mawindo"
 },
+"zhs": {
+"content_id": 391044,
+"language": "zhs",
+"title": "猎物"
+},
 "zht": {
 "content_id": 391044,
 "language": "zht",
@@ -31837,6 +35139,11 @@
 "language": "swh",
 "title": "kuhani"
 },
+"zhs": {
+"content_id": 391045,
+"language": "zhs",
+"title": "祭司"
+},
 "zht": {
 "content_id": 391045,
 "language": "zht",
@@ -31878,6 +35185,11 @@
 "content_id": 627260,
 "language": "swh",
 "title": "Mwanamfalme"
+},
+"zhs": {
+"content_id": 391046,
+"language": "zhs",
+"title": "王子"
 },
 "zht": {
 "content_id": 391046,
@@ -31926,6 +35238,11 @@
 "language": "swh",
 "title": "Priskila"
 },
+"zhs": {
+"content_id": 391047,
+"language": "zhs",
+"title": "百基拉"
+},
 "zht": {
 "content_id": 391047,
 "language": "zht",
@@ -31972,6 +35289,11 @@
 "content_id": 575649,
 "language": "swh",
 "title": "Matusi"
+},
+"zhs": {
+"content_id": 391048,
+"language": "zhs",
+"title": "亵渎"
 },
 "zht": {
 "content_id": 391048,
@@ -32020,6 +35342,11 @@
 "language": "swh",
 "title": "Faida"
 },
+"zhs": {
+"content_id": 391050,
+"language": "zhs",
+"title": "利益"
+},
 "zht": {
 "content_id": 391050,
 "language": "zht",
@@ -32066,6 +35393,11 @@
 "content_id": 575651,
 "language": "swh",
 "title": "Ahadi"
+},
+"zhs": {
+"content_id": 391051,
+"language": "zhs",
+"title": "应许"
 },
 "zht": {
 "content_id": 391051,
@@ -32114,6 +35446,11 @@
 "language": "swh",
 "title": "Nchi ya Ahadi"
 },
+"zhs": {
+"content_id": 391052,
+"language": "zhs",
+"title": "应许之地"
+},
 "zht": {
 "content_id": 391052,
 "language": "zht",
@@ -32160,6 +35497,11 @@
 "content_id": 575652,
 "language": "swh",
 "title": "nabii"
+},
+"zhs": {
+"content_id": 391053,
+"language": "zhs",
+"title": "先知"
 },
 "zht": {
 "content_id": 391053,
@@ -32208,6 +35550,11 @@
 "language": "swh",
 "title": "Upatanisho"
 },
+"zhs": {
+"content_id": 391054,
+"language": "zhs",
+"title": "挽回祭"
+},
 "zht": {
 "content_id": 391054,
 "language": "zht",
@@ -32255,6 +35602,11 @@
 "language": "swh",
 "title": "Fanikiwa"
 },
+"zhs": {
+"content_id": 369023,
+"language": "zhs",
+"title": "亨通"
+},
 "zht": {
 "content_id": 369023,
 "language": "zht",
@@ -32297,6 +35649,11 @@
 "language": "swh",
 "title": "Malaya"
 },
+"zhs": {
+"content_id": 391055,
+"language": "zhs",
+"title": "娼妓"
+},
 "zht": {
 "content_id": 391055,
 "language": "zht",
@@ -32338,6 +35695,11 @@
 "content_id": 627266,
 "language": "swh",
 "title": "Kunyenyekea"
+},
+"zhs": {
+"content_id": 391056,
+"language": "zhs",
+"title": "俯伏"
 },
 "zht": {
 "content_id": 391056,
@@ -32386,6 +35748,11 @@
 "language": "swh",
 "title": "Mwenye kiburi"
 },
+"zhs": {
+"content_id": 391058,
+"language": "zhs",
+"title": "骄傲"
+},
 "zht": {
 "content_id": 391058,
 "language": "zht",
@@ -32433,6 +35800,11 @@
 "language": "swh",
 "title": "Methali"
 },
+"zhs": {
+"content_id": 391059,
+"language": "zhs",
+"title": "箴言"
+},
 "zht": {
 "content_id": 391059,
 "language": "zht",
@@ -32474,6 +35846,11 @@
 "content_id": 627270,
 "language": "swh",
 "title": "Mkoa"
+},
+"zhs": {
+"content_id": 391060,
+"language": "zhs",
+"title": "省份"
 },
 "zht": {
 "content_id": 391060,
@@ -32522,6 +35899,11 @@
 "language": "swh",
 "title": "Chokoza"
 },
+"zhs": {
+"content_id": 391061,
+"language": "zhs",
+"title": "惹怒"
+},
 "zht": {
 "content_id": 391061,
 "language": "zht",
@@ -32563,6 +35945,11 @@
 "content_id": 627272,
 "language": "swh",
 "title": "Mwenye busara"
+},
+"zhs": {
+"content_id": 391062,
+"language": "zhs",
+"title": "谨慎的"
 },
 "zht": {
 "content_id": 391062,
@@ -32611,6 +35998,11 @@
 "language": "swh",
 "title": "Zaburi"
 },
+"zhs": {
+"content_id": 391063,
+"language": "zhs",
+"title": "诗篇"
+},
 "zht": {
 "content_id": 391063,
 "language": "zht",
@@ -32657,6 +36049,11 @@
 "content_id": 575654,
 "language": "swh",
 "title": "Adhibu"
+},
+"zhs": {
+"content_id": 391064,
+"language": "zhs",
+"title": "刑罚"
 },
 "zht": {
 "content_id": 391064,
@@ -32705,6 +36102,11 @@
 "language": "swh",
 "title": "Safisha"
 },
+"zhs": {
+"content_id": 391065,
+"language": "zhs",
+"title": "洁净"
+},
 "zht": {
 "content_id": 391065,
 "language": "zht",
@@ -32746,6 +36148,11 @@
 "content_id": 627274,
 "language": "swh",
 "title": "Zambarau"
+},
+"zhs": {
+"content_id": 391066,
+"language": "zhs",
+"title": "紫色"
 },
 "zht": {
 "content_id": 391066,
@@ -32794,6 +36201,11 @@
 "language": "swh",
 "title": "Kufuzu"
 },
+"zhs": {
+"content_id": 391067,
+"language": "zhs",
+"title": "符合资格"
+},
 "zht": {
 "content_id": 391067,
 "language": "zht",
@@ -32840,6 +36252,11 @@
 "content_id": 575656,
 "language": "swh",
 "title": "Malkia"
+},
+"zhs": {
+"content_id": 391068,
+"language": "zhs",
+"title": "女王"
 },
 "zht": {
 "content_id": 391068,
@@ -32888,6 +36305,11 @@
 "language": "swh",
 "title": "Zima "
 },
+"zhs": {
+"content_id": 391069,
+"language": "zhs",
+"title": "Quench"
+},
 "zht": {
 "content_id": 391069,
 "language": "zht",
@@ -32935,6 +36357,11 @@
 "language": "swh",
 "title": "Raba"
 },
+"zhs": {
+"content_id": 391070,
+"language": "zhs",
+"title": "拉巴"
+},
 "zht": {
 "content_id": 391070,
 "language": "zht",
@@ -32976,6 +36403,11 @@
 "content_id": 575658,
 "language": "swh",
 "title": "Rabi"
+},
+"zhs": {
+"content_id": 391071,
+"language": "zhs",
+"title": "拉比"
 },
 "zht": {
 "content_id": 391071,
@@ -33024,6 +36456,11 @@
 "language": "swh",
 "title": "Raheli"
 },
+"zhs": {
+"content_id": 391072,
+"language": "zhs",
+"title": "拉结"
+},
 "zht": {
 "content_id": 391072,
 "language": "zht",
@@ -33070,6 +36507,11 @@
 "content_id": 627277,
 "language": "swh",
 "title": "Hasira"
+},
+"zhs": {
+"content_id": 391073,
+"language": "zhs",
+"title": "愤怒"
 },
 "zht": {
 "content_id": 391073,
@@ -33118,6 +36560,11 @@
 "language": "swh",
 "title": "Rahabu"
 },
+"zhs": {
+"content_id": 391074,
+"language": "zhs",
+"title": "喇合"
+},
 "zht": {
 "content_id": 391074,
 "language": "zht",
@@ -33164,6 +36611,11 @@
 "content_id": 575661,
 "language": "swh",
 "title": "Rama"
+},
+"zhs": {
+"content_id": 391075,
+"language": "zhs",
+"title": "拉玛"
 },
 "zht": {
 "content_id": 391075,
@@ -33212,6 +36664,11 @@
 "language": "swh",
 "title": "Ramothi"
 },
+"zhs": {
+"content_id": 391076,
+"language": "zhs",
+"title": "拉末"
+},
 "zht": {
 "content_id": 391076,
 "language": "zht",
@@ -33253,6 +36710,11 @@
 "content_id": 575662,
 "language": "swh",
 "title": "Fidia"
+},
+"zhs": {
+"content_id": 391077,
+"language": "zhs",
+"title": "赎金"
 },
 "zht": {
 "content_id": 391077,
@@ -33301,6 +36763,11 @@
 "language": "swh",
 "title": "Rebeka"
 },
+"zhs": {
+"content_id": 391079,
+"language": "zhs",
+"title": "利百加"
+},
 "zht": {
 "content_id": 391079,
 "language": "zht",
@@ -33347,6 +36814,11 @@
 "content_id": 627281,
 "language": "swh",
 "title": "Kuasi"
+},
+"zhs": {
+"content_id": 391080,
+"language": "zhs",
+"title": "悖逆"
 },
 "zht": {
 "content_id": 391080,
@@ -33395,6 +36867,11 @@
 "language": "swh",
 "title": "Kemea"
 },
+"zhs": {
+"content_id": 391081,
+"language": "zhs",
+"title": "责备"
+},
 "zht": {
 "content_id": 391081,
 "language": "zht",
@@ -33441,6 +36918,11 @@
 "content_id": 575664,
 "language": "swh",
 "title": "Pokea"
+},
+"zhs": {
+"content_id": 369024,
+"language": "zhs",
+"title": "接受"
 },
 "zht": {
 "content_id": 369024,
@@ -33489,6 +36971,11 @@
 "language": "swh",
 "title": "Patana"
 },
+"zhs": {
+"content_id": 391082,
+"language": "zhs",
+"title": "和好"
+},
 "zht": {
 "content_id": 391082,
 "language": "zht",
@@ -33535,6 +37022,11 @@
 "content_id": 627282,
 "language": "swh",
 "title": "Komboa"
+},
+"zhs": {
+"content_id": 391083,
+"language": "zhs",
+"title": "救赎"
 },
 "zht": {
 "content_id": 391083,
@@ -33583,6 +37075,11 @@
 "language": "swh",
 "title": "Bahari ya Shamu"
 },
+"zhs": {
+"content_id": 391084,
+"language": "zhs",
+"title": "红海"
+},
 "zht": {
 "content_id": 391084,
 "language": "zht",
@@ -33629,6 +37126,11 @@
 "content_id": 575666,
 "language": "swh",
 "title": "Reed"
+},
+"zhs": {
+"content_id": 391085,
+"language": "zhs",
+"title": "芦苇"
 },
 "zht": {
 "content_id": 391085,
@@ -33677,6 +37179,11 @@
 "language": "swh",
 "title": "Kimbilio"
 },
+"zhs": {
+"content_id": 391086,
+"language": "zhs",
+"title": "避难所"
+},
 "zht": {
 "content_id": 391086,
 "language": "zht",
@@ -33723,6 +37230,11 @@
 "content_id": 575667,
 "language": "swh",
 "title": "Rehoboamu"
+},
+"zhs": {
+"content_id": 391087,
+"language": "zhs",
+"title": "罗波安"
 },
 "zht": {
 "content_id": 391087,
@@ -33771,6 +37283,11 @@
 "language": "swh",
 "title": "Utawala"
 },
+"zhs": {
+"content_id": 391088,
+"language": "zhs",
+"title": "治理"
+},
 "zht": {
 "content_id": 391088,
 "language": "zht",
@@ -33818,6 +37335,11 @@
 "language": "swh",
 "title": "Kataa"
 },
+"zhs": {
+"content_id": 391089,
+"language": "zhs",
+"title": "弃绝"
+},
 "zht": {
 "content_id": 391089,
 "language": "zht",
@@ -33859,6 +37381,11 @@
 "content_id": 627285,
 "language": "swh",
 "title": "Masalio"
+},
+"zhs": {
+"content_id": 391090,
+"language": "zhs",
+"title": "余民"
 },
 "zht": {
 "content_id": 391090,
@@ -33907,6 +37434,11 @@
 "language": "swh",
 "title": "Umaarufu"
 },
+"zhs": {
+"content_id": 391091,
+"language": "zhs",
+"title": "名声"
+},
 "zht": {
 "content_id": 391091,
 "language": "zht",
@@ -33953,6 +37485,11 @@
 "content_id": 575670,
 "language": "swh",
 "title": "Tubu"
+},
+"zhs": {
+"content_id": 391092,
+"language": "zhs",
+"title": "悔改"
 },
 "zht": {
 "content_id": 391092,
@@ -34001,6 +37538,11 @@
 "language": "swh",
 "title": "Ripoti"
 },
+"zhs": {
+"content_id": 391093,
+"language": "zhs",
+"title": "报告"
+},
 "zht": {
 "content_id": 391093,
 "language": "zht",
@@ -34042,6 +37584,11 @@
 "content_id": 575672,
 "language": "swh",
 "title": "Rejesha"
+},
+"zhs": {
+"content_id": 391094,
+"language": "zhs",
+"title": "复原"
 },
 "zht": {
 "content_id": 391094,
@@ -34090,6 +37637,11 @@
 "language": "swh",
 "title": "ufufuo"
 },
+"zhs": {
+"content_id": 391095,
+"language": "zhs",
+"title": "复活"
+},
 "zht": {
 "content_id": 391095,
 "language": "zht",
@@ -34136,6 +37688,11 @@
 "content_id": 627287,
 "language": "swh",
 "title": "Reubeni"
+},
+"zhs": {
+"content_id": 391096,
+"language": "zhs",
+"title": "吕便"
 },
 "zht": {
 "content_id": 391096,
@@ -34184,6 +37741,11 @@
 "language": "swh",
 "title": "Heshima"
 },
+"zhs": {
+"content_id": 391097,
+"language": "zhs",
+"title": "敬畏"
+},
 "zht": {
 "content_id": 391097,
 "language": "zht",
@@ -34230,6 +37792,11 @@
 "content_id": 575674,
 "language": "swh",
 "title": "Tuzo"
+},
+"zhs": {
+"content_id": 391098,
+"language": "zhs",
+"title": "赏赐"
 },
 "zht": {
 "content_id": 391098,
@@ -34278,6 +37845,11 @@
 "language": "swh",
 "title": "Mwenye Haki"
 },
+"zhs": {
+"content_id": 391099,
+"language": "zhs",
+"title": "公义"
+},
 "zht": {
 "content_id": 391099,
 "language": "zht",
@@ -34324,6 +37896,11 @@
 "content_id": 627289,
 "language": "swh",
 "title": "Rimoni"
+},
+"zhs": {
+"content_id": 391100,
+"language": "zhs",
+"title": "临门"
 },
 "zht": {
 "content_id": 391100,
@@ -34372,6 +37949,11 @@
 "language": "swh",
 "title": "Joho"
 },
+"zhs": {
+"content_id": 391101,
+"language": "zhs",
+"title": "袍子"
+},
 "zht": {
 "content_id": 391101,
 "language": "zht",
@@ -34418,6 +38000,11 @@
 "content_id": 627290,
 "language": "swh",
 "title": "Fimbo"
+},
+"zhs": {
+"content_id": 391102,
+"language": "zhs",
+"title": "杖"
 },
 "zht": {
 "content_id": 391102,
@@ -34466,6 +38053,11 @@
 "language": "swh",
 "title": "Rumi"
 },
+"zhs": {
+"content_id": 391103,
+"language": "zhs",
+"title": "罗马城"
+},
 "zht": {
 "content_id": 391103,
 "language": "zht",
@@ -34512,6 +38104,11 @@
 "content_id": 627292,
 "language": "swh",
 "title": "Kifalme"
+},
+"zhs": {
+"content_id": 391104,
+"language": "zhs",
+"title": "王室的"
 },
 "zht": {
 "content_id": 391104,
@@ -34560,6 +38157,11 @@
 "language": "swh",
 "title": "Kuharibu"
 },
+"zhs": {
+"content_id": 391105,
+"language": "zhs",
+"title": "毁灭"
+},
 "zht": {
 "content_id": 391105,
 "language": "zht",
@@ -34606,6 +38208,11 @@
 "content_id": 575677,
 "language": "swh",
 "title": "Mtawala"
+},
+"zhs": {
+"content_id": 391106,
+"language": "zhs",
+"title": "统治者"
 },
 "zht": {
 "content_id": 391106,
@@ -34654,6 +38261,11 @@
 "language": "swh",
 "title": "Ruthu"
 },
+"zhs": {
+"content_id": 391107,
+"language": "zhs",
+"title": "路得"
+},
 "zht": {
 "content_id": 391107,
 "language": "zht",
@@ -34701,6 +38313,11 @@
 "language": "swh",
 "title": "Sabato"
 },
+"zhs": {
+"content_id": 391108,
+"language": "zhs",
+"title": "安息日"
+},
 "zht": {
 "content_id": 391108,
 "language": "zht",
@@ -34742,6 +38359,11 @@
 "content_id": 575680,
 "language": "swh",
 "title": "Nguo ya gunia"
+},
+"zhs": {
+"content_id": 391109,
+"language": "zhs",
+"title": "麻布"
 },
 "zht": {
 "content_id": 391109,
@@ -34790,6 +38412,11 @@
 "language": "swh",
 "title": "Dhabihu"
 },
+"zhs": {
+"content_id": 391110,
+"language": "zhs",
+"title": "献祭"
+},
 "zht": {
 "content_id": 391110,
 "language": "zht",
@@ -34831,6 +38458,11 @@
 "content_id": 575682,
 "language": "swh",
 "title": "Msadukayo"
+},
+"zhs": {
+"content_id": 391111,
+"language": "zhs",
+"title": "撒都该人"
 },
 "zht": {
 "content_id": 391111,
@@ -34879,6 +38511,11 @@
 "language": "swh",
 "title": "Mtakatifu"
 },
+"zhs": {
+"content_id": 391112,
+"language": "zhs",
+"title": "圣徒"
+},
 "zht": {
 "content_id": 391112,
 "language": "zht",
@@ -34925,6 +38562,11 @@
 "content_id": 627294,
 "language": "swh",
 "title": "Samaki wa chumvi"
+},
+"zhs": {
+"content_id": 391113,
+"language": "zhs",
+"title": "死海"
 },
 "zht": {
 "content_id": 391113,
@@ -34973,6 +38615,11 @@
 "language": "swh",
 "title": "Samaria"
 },
+"zhs": {
+"content_id": 391114,
+"language": "zhs",
+"title": "撒马利亚"
+},
 "zht": {
 "content_id": 391114,
 "language": "zht",
@@ -35019,6 +38666,11 @@
 "content_id": 627295,
 "language": "swh",
 "title": "Samsoni"
+},
+"zhs": {
+"content_id": 391115,
+"language": "zhs",
+"title": "参孙"
 },
 "zht": {
 "content_id": 391115,
@@ -35067,6 +38719,11 @@
 "language": "swh",
 "title": "Samweli"
 },
+"zhs": {
+"content_id": 391116,
+"language": "zhs",
+"title": "撒母耳"
+},
 "zht": {
 "content_id": 391116,
 "language": "zht",
@@ -35114,6 +38771,11 @@
 "language": "swh",
 "title": "Takasa"
 },
+"zhs": {
+"content_id": 391117,
+"language": "zhs",
+"title": "使之成圣"
+},
 "zht": {
 "content_id": 391117,
 "language": "zht",
@@ -35156,6 +38818,11 @@
 "language": "swh",
 "title": "Patakatifu"
 },
+"zhs": {
+"content_id": 391118,
+"language": "zhs",
+"title": "圣所"
+},
 "zht": {
 "content_id": 391118,
 "language": "zht",
@@ -35197,6 +38864,11 @@
 "content_id": 575686,
 "language": "swh",
 "title": "Kiatu cha wazi"
+},
+"zhs": {
+"content_id": 391119,
+"language": "zhs",
+"title": "凉鞋"
 },
 "zht": {
 "content_id": 391119,
@@ -35245,6 +38917,11 @@
 "language": "swh",
 "title": "Sara"
 },
+"zhs": {
+"content_id": 391120,
+"language": "zhs",
+"title": "撒拉"
+},
 "zht": {
 "content_id": 391120,
 "language": "zht",
@@ -35291,6 +38968,11 @@
 "content_id": 575687,
 "language": "swh",
 "title": "Shetani"
+},
+"zhs": {
+"content_id": 391121,
+"language": "zhs",
+"title": "撒但"
 },
 "zht": {
 "content_id": 391121,
@@ -35339,6 +39021,11 @@
 "language": "swh",
 "title": "Sauli"
 },
+"zhs": {
+"content_id": 391122,
+"language": "zhs",
+"title": "扫罗"
+},
 "zht": {
 "content_id": 391122,
 "language": "zht",
@@ -35385,6 +39072,11 @@
 "content_id": 575688,
 "language": "swh",
 "title": "Okoa"
+},
+"zhs": {
+"content_id": 391123,
+"language": "zhs",
+"title": "救"
 },
 "zht": {
 "content_id": 391123,
@@ -35433,6 +39125,11 @@
 "language": "swh",
 "title": "Mwokozi"
 },
+"zhs": {
+"content_id": 391124,
+"language": "zhs",
+"title": "救主"
+},
 "zht": {
 "content_id": 391124,
 "language": "zht",
@@ -35475,6 +39172,11 @@
 "language": "swh",
 "title": "Fimbo ya kifalme"
 },
+"zhs": {
+"content_id": 391125,
+"language": "zhs",
+"title": "权杖"
+},
 "zht": {
 "content_id": 391125,
 "language": "zht",
@@ -35516,6 +39218,11 @@
 "content_id": 575689,
 "language": "swh",
 "title": "Mwandishi"
+},
+"zhs": {
+"content_id": 391126,
+"language": "zhs",
+"title": "文士"
 },
 "zht": {
 "content_id": 391126,
@@ -35564,6 +39271,11 @@
 "language": "swh",
 "title": "Gombo"
 },
+"zhs": {
+"content_id": 391127,
+"language": "zhs",
+"title": "书卷"
+},
 "zht": {
 "content_id": 391127,
 "language": "zht",
@@ -35610,6 +39322,11 @@
 "content_id": 575690,
 "language": "swh",
 "title": "Muhuri"
+},
+"zhs": {
+"content_id": 391128,
+"language": "zhs",
+"title": "印"
 },
 "zht": {
 "content_id": 391128,
@@ -35658,6 +39375,11 @@
 "language": "swh",
 "title": "Bahari la Galilaya"
 },
+"zhs": {
+"content_id": 391129,
+"language": "zhs",
+"title": "加利利海"
+},
 "zht": {
 "content_id": 391129,
 "language": "zht",
@@ -35699,6 +39421,11 @@
 "content_id": 575692,
 "language": "swh",
 "title": "Mbegu"
+},
+"zhs": {
+"content_id": 391130,
+"language": "zhs",
+"title": "种子"
 },
 "zht": {
 "content_id": 391130,
@@ -35747,6 +39474,11 @@
 "language": "swh",
 "title": "Tafuta"
 },
+"zhs": {
+"content_id": 391131,
+"language": "zhs",
+"title": "寻找"
+},
 "zht": {
 "content_id": 391131,
 "language": "zht",
@@ -35789,6 +39521,11 @@
 "language": "swh",
 "title": "Kamata"
 },
+"zhs": {
+"content_id": 391133,
+"language": "zhs",
+"title": "抓住"
+},
 "zht": {
 "content_id": 391133,
 "language": "zht",
@@ -35830,6 +39567,11 @@
 "content_id": 627304,
 "language": "swh",
 "title": "Sela"
+},
+"zhs": {
+"content_id": 391134,
+"language": "zhs",
+"title": "细拉"
 },
 "zht": {
 "content_id": 391134,
@@ -35878,6 +39620,11 @@
 "language": "swh",
 "title": "Kujidhibiti"
 },
+"zhs": {
+"content_id": 391135,
+"language": "zhs",
+"title": "节制"
+},
 "zht": {
 "content_id": 391135,
 "language": "zht",
@@ -35925,6 +39672,11 @@
 "language": "swh",
 "title": "Senakeribu"
 },
+"zhs": {
+"content_id": 391136,
+"language": "zhs",
+"title": "西拿基立"
+},
 "zht": {
 "content_id": 391136,
 "language": "zht",
@@ -35966,6 +39718,11 @@
 "content_id": 575695,
 "language": "swh",
 "title": "Nyoka"
+},
+"zhs": {
+"content_id": 391138,
+"language": "zhs",
+"title": "大蛇"
 },
 "zht": {
 "content_id": 391138,
@@ -36014,6 +39771,11 @@
 "language": "swh",
 "title": "Mtumishi"
 },
+"zhs": {
+"content_id": 391139,
+"language": "zhs",
+"title": "仆人"
+},
 "zht": {
 "content_id": 391139,
 "language": "zht",
@@ -36060,6 +39822,11 @@
 "content_id": 627308,
 "language": "swh",
 "title": "Sethi"
+},
+"zhs": {
+"content_id": 391140,
+"language": "zhs",
+"title": "塞特"
 },
 "zht": {
 "content_id": 391140,
@@ -36108,6 +39875,11 @@
 "language": "swh",
 "title": "Aibu"
 },
+"zhs": {
+"content_id": 391142,
+"language": "zhs",
+"title": "羞愧"
+},
 "zht": {
 "content_id": 391142,
 "language": "zht",
@@ -36154,6 +39926,11 @@
 "content_id": 627310,
 "language": "swh",
 "title": "Sharoni"
+},
+"zhs": {
+"content_id": 391143,
+"language": "zhs",
+"title": "沙仑"
 },
 "zht": {
 "content_id": 391143,
@@ -36202,6 +39979,11 @@
 "language": "swh",
 "title": "Sheba"
 },
+"zhs": {
+"content_id": 391144,
+"language": "zhs",
+"title": "示巴"
+},
 "zht": {
 "content_id": 391144,
 "language": "zht",
@@ -36249,6 +40031,11 @@
 "language": "swh",
 "title": "Shekemu"
 },
+"zhs": {
+"content_id": 391145,
+"language": "zhs",
+"title": "示剑"
+},
 "zht": {
 "content_id": 391145,
 "language": "zht",
@@ -36290,6 +40077,11 @@
 "content_id": 575698,
 "language": "swh",
 "title": "Kondoo"
+},
+"zhs": {
+"content_id": 391146,
+"language": "zhs",
+"title": "绵羊"
 },
 "zht": {
 "content_id": 391146,
@@ -36338,6 +40130,11 @@
 "language": "swh",
 "title": "Shemu"
 },
+"zhs": {
+"content_id": 391147,
+"language": "zhs",
+"title": "闪"
+},
 "zht": {
 "content_id": 391147,
 "language": "zht",
@@ -36380,6 +40177,11 @@
 "language": "swh",
 "title": "Mchungaji"
 },
+"zhs": {
+"content_id": 391148,
+"language": "zhs",
+"title": "牧羊人"
+},
 "zht": {
 "content_id": 391148,
 "language": "zht",
@@ -36421,6 +40223,11 @@
 "content_id": 627314,
 "language": "swh",
 "title": "Ngao"
+},
+"zhs": {
+"content_id": 391149,
+"language": "zhs",
+"title": "盾牌"
 },
 "zht": {
 "content_id": 391149,
@@ -36469,6 +40276,11 @@
 "language": "swh",
 "title": "Shilo"
 },
+"zhs": {
+"content_id": 391150,
+"language": "zhs",
+"title": "示罗"
+},
 "zht": {
 "content_id": 391150,
 "language": "zht",
@@ -36515,6 +40327,11 @@
 "content_id": 627316,
 "language": "swh",
 "title": "Shimei"
+},
+"zhs": {
+"content_id": 391151,
+"language": "zhs",
+"title": "示每"
 },
 "zht": {
 "content_id": 391151,
@@ -36563,6 +40380,11 @@
 "language": "swh",
 "title": "Shinari"
 },
+"zhs": {
+"content_id": 391152,
+"language": "zhs",
+"title": "示拿"
+},
 "zht": {
 "content_id": 391152,
 "language": "zht",
@@ -36604,6 +40426,11 @@
 "content_id": 627318,
 "language": "swh",
 "title": "Mwerevu"
+},
+"zhs": {
+"content_id": 391153,
+"language": "zhs",
+"title": "精明"
 },
 "zht": {
 "content_id": 391153,
@@ -36652,6 +40479,11 @@
 "language": "swh",
 "title": "Sidoni"
 },
+"zhs": {
+"content_id": 391154,
+"language": "zhs",
+"title": "西顿"
+},
 "zht": {
 "content_id": 391154,
 "language": "zht",
@@ -36698,6 +40530,11 @@
 "content_id": 627319,
 "language": "swh",
 "title": "Kuzingira"
+},
+"zhs": {
+"content_id": 391155,
+"language": "zhs",
+"title": "围攻"
 },
 "zht": {
 "content_id": 391155,
@@ -36746,6 +40583,11 @@
 "language": "swh",
 "title": "Ishara"
 },
+"zhs": {
+"content_id": 391156,
+"language": "zhs",
+"title": "迹象"
+},
 "zht": {
 "content_id": 391156,
 "language": "zht",
@@ -36792,6 +40634,11 @@
 "content_id": 627321,
 "language": "swh",
 "title": "Sila"
+},
+"zhs": {
+"content_id": 391158,
+"language": "zhs",
+"title": "西拉"
 },
 "zht": {
 "content_id": 391158,
@@ -36840,6 +40687,11 @@
 "language": "swh",
 "title": "Fedha"
 },
+"zhs": {
+"content_id": 391159,
+"language": "zhs",
+"title": "银"
+},
 "zht": {
 "content_id": 391159,
 "language": "zht",
@@ -36886,6 +40738,11 @@
 "content_id": 627322,
 "language": "swh",
 "title": "Simeoni"
+},
+"zhs": {
+"content_id": 391160,
+"language": "zhs",
+"title": "西缅"
 },
 "zht": {
 "content_id": 391160,
@@ -36934,6 +40791,11 @@
 "language": "swh",
 "title": "Simoni Zelote"
 },
+"zhs": {
+"content_id": 391161,
+"language": "zhs",
+"title": "奋锐党的西门"
+},
 "zht": {
 "content_id": 391161,
 "language": "zht",
@@ -36980,6 +40842,11 @@
 "content_id": 575704,
 "language": "swh",
 "title": "dhambi"
+},
+"zhs": {
+"content_id": 391162,
+"language": "zhs",
+"title": "罪"
 },
 "zht": {
 "content_id": 391162,
@@ -37028,6 +40895,11 @@
 "language": "swh",
 "title": "Sinai"
 },
+"zhs": {
+"content_id": 391163,
+"language": "zhs",
+"title": "西奈"
+},
 "zht": {
 "content_id": 391163,
 "language": "zht",
@@ -37070,6 +40942,11 @@
 "language": "swh",
 "title": "Sadaka ya Dhambi"
 },
+"zhs": {
+"content_id": 391164,
+"language": "zhs",
+"title": "赎罪祭"
+},
 "zht": {
 "content_id": 391164,
 "language": "zht",
@@ -37111,6 +40988,11 @@
 "content_id": 627325,
 "language": "swh",
 "title": "Kuchinja"
+},
+"zhs": {
+"content_id": 391165,
+"language": "zhs",
+"title": "被杀"
 },
 "zht": {
 "content_id": 391165,
@@ -37159,6 +41041,11 @@
 "language": "swh",
 "title": "Uchongezi"
 },
+"zhs": {
+"content_id": 391166,
+"language": "zhs",
+"title": "诽谤"
+},
 "zht": {
 "content_id": 391166,
 "language": "zht",
@@ -37200,6 +41087,11 @@
 "content_id": 627327,
 "language": "swh",
 "title": "Uchinjaji"
+},
+"zhs": {
+"content_id": 391167,
+"language": "zhs",
+"title": "屠杀"
 },
 "zht": {
 "content_id": 391167,
@@ -37248,6 +41140,11 @@
 "language": "swh",
 "title": "Snare"
 },
+"zhs": {
+"content_id": 391168,
+"language": "zhs",
+"title": "网罗"
+},
 "zht": {
 "content_id": 391168,
 "language": "zht",
@@ -37289,6 +41186,11 @@
 "content_id": 575706,
 "language": "swh",
 "title": "Theluji"
+},
+"zhs": {
+"content_id": 391169,
+"language": "zhs",
+"title": "雪"
 },
 "zht": {
 "content_id": 391169,
@@ -37337,6 +41239,11 @@
 "language": "swh",
 "title": "Sodoma"
 },
+"zhs": {
+"content_id": 391170,
+"language": "zhs",
+"title": "所多玛"
+},
 "zht": {
 "content_id": 391170,
 "language": "zht",
@@ -37383,6 +41290,11 @@
 "content_id": 575708,
 "language": "swh",
 "title": "Solomoni"
+},
+"zhs": {
+"content_id": 391171,
+"language": "zhs",
+"title": "所罗门"
 },
 "zht": {
 "content_id": 391171,
@@ -37431,6 +41343,11 @@
 "language": "swh",
 "title": "MWANA WA MUNGU"
 },
+"zhs": {
+"content_id": 391172,
+"language": "zhs",
+"title": "神的儿子"
+},
 "zht": {
 "content_id": 391172,
 "language": "zht",
@@ -37472,6 +41389,11 @@
 "content_id": 575710,
 "language": "swh",
 "title": "Mwana wa Adamu"
+},
+"zhs": {
+"content_id": 391173,
+"language": "zhs",
+"title": "人子"
 },
 "zht": {
 "content_id": 391173,
@@ -37515,6 +41437,11 @@
 "language": "swh",
 "title": "Wana wa Mungu"
 },
+"zhs": {
+"content_id": 391174,
+"language": "zhs",
+"title": "神的儿子们"
+},
 "zht": {
 "content_id": 391174,
 "language": "zht",
@@ -37556,6 +41483,11 @@
 "content_id": 627328,
 "language": "swh",
 "title": "Uchawi"
+},
+"zhs": {
+"content_id": 391175,
+"language": "zhs",
+"title": "巫术"
 },
 "zht": {
 "content_id": 391175,
@@ -37604,6 +41536,11 @@
 "language": "swh",
 "title": "Nafsi"
 },
+"zhs": {
+"content_id": 369025,
+"language": "zhs",
+"title": "灵魂"
+},
 "zht": {
 "content_id": 369025,
 "language": "zht",
@@ -37646,6 +41583,11 @@
 "language": "swh",
 "title": "Panda"
 },
+"zhs": {
+"content_id": 391176,
+"language": "zhs",
+"title": "撒种"
+},
 "zht": {
 "content_id": 391176,
 "language": "zht",
@@ -37687,6 +41629,11 @@
 "content_id": 627329,
 "language": "swh",
 "title": "Mkuki"
+},
+"zhs": {
+"content_id": 391177,
+"language": "zhs",
+"title": "矛"
 },
 "zht": {
 "content_id": 391177,
@@ -37735,6 +41682,11 @@
 "language": "swh",
 "title": "Roho"
 },
+"zhs": {
+"content_id": 391178,
+"language": "zhs",
+"title": "灵"
+},
 "zht": {
 "content_id": 391178,
 "language": "zht",
@@ -37776,6 +41728,11 @@
 "content_id": 627330,
 "language": "swh",
 "title": "Utukufu"
+},
+"zhs": {
+"content_id": 391179,
+"language": "zhs",
+"title": "光辉"
 },
 "zht": {
 "content_id": 391179,
@@ -37819,6 +41776,11 @@
 "language": "swh",
 "title": "Fimbo"
 },
+"zhs": {
+"content_id": 391180,
+"language": "zhs",
+"title": "竿（杖）"
+},
 "zht": {
 "content_id": 391180,
 "language": "zht",
@@ -37860,6 +41822,11 @@
 "content_id": 627331,
 "language": "swh",
 "title": "Sheria"
+},
+"zhs": {
+"content_id": 391181,
+"language": "zhs",
+"title": "律例"
 },
 "zht": {
 "content_id": 391181,
@@ -37908,6 +41875,11 @@
 "language": "swh",
 "title": "Stefano"
 },
+"zhs": {
+"content_id": 391182,
+"language": "zhs",
+"title": "司提反"
+},
 "zht": {
 "content_id": 391182,
 "language": "zht",
@@ -37950,6 +41922,11 @@
 "language": "swh",
 "title": "Jiwe"
 },
+"zhs": {
+"content_id": 391183,
+"language": "zhs",
+"title": "石头"
+},
 "zht": {
 "content_id": 391183,
 "language": "zht",
@@ -37991,6 +41968,11 @@
 "content_id": 575717,
 "language": "swh",
 "title": "Ghala"
+},
+"zhs": {
+"content_id": 391184,
+"language": "zhs",
+"title": "仓库"
 },
 "zht": {
 "content_id": 391184,
@@ -38039,6 +42021,11 @@
 "language": "swh",
 "title": "Ugomvi"
 },
+"zhs": {
+"content_id": 391185,
+"language": "zhs",
+"title": "争斗"
+},
 "zht": {
 "content_id": 391185,
 "language": "zht",
@@ -38081,6 +42068,11 @@
 "language": "swh",
 "title": "Kinywaji Chenye Kileo Kikali"
 },
+"zhs": {
+"content_id": 391186,
+"language": "zhs",
+"title": "浓酒"
+},
 "zht": {
 "content_id": 391186,
 "language": "zht",
@@ -38122,6 +42114,11 @@
 "content_id": 627335,
 "language": "swh",
 "title": "Ngome imara"
+},
+"zhs": {
+"content_id": 391187,
+"language": "zhs",
+"title": "堡垒"
 },
 "zht": {
 "content_id": 391187,
@@ -38170,6 +42167,11 @@
 "language": "swh",
 "title": "Jikwaa"
 },
+"zhs": {
+"content_id": 391188,
+"language": "zhs",
+"title": "跌倒"
+},
 "zht": {
 "content_id": 391188,
 "language": "zht",
@@ -38216,6 +42218,11 @@
 "content_id": 627337,
 "language": "swh",
 "title": "Somo"
+},
+"zhs": {
+"content_id": 391190,
+"language": "zhs",
+"title": "服从"
 },
 "zht": {
 "content_id": 391190,
@@ -38264,6 +42271,11 @@
 "language": "swh",
 "title": "Jisalimisha"
 },
+"zhs": {
+"content_id": 391191,
+"language": "zhs",
+"title": "顺服"
+},
 "zht": {
 "content_id": 391191,
 "language": "zht",
@@ -38310,6 +42322,11 @@
 "content_id": 627339,
 "language": "swh",
 "title": "Sukothi"
+},
+"zhs": {
+"content_id": 391192,
+"language": "zhs",
+"title": "疏割"
 },
 "zht": {
 "content_id": 391192,
@@ -38358,6 +42375,11 @@
 "language": "swh",
 "title": "Teseka"
 },
+"zhs": {
+"content_id": 391193,
+"language": "zhs",
+"title": "受苦"
+},
 "zht": {
 "content_id": 391193,
 "language": "zht",
@@ -38399,6 +42421,11 @@
 "content_id": 627340,
 "language": "swh",
 "title": "Salfa"
+},
+"zhs": {
+"content_id": 391194,
+"language": "zhs",
+"title": "硫磺"
 },
 "zht": {
 "content_id": 391194,
@@ -38442,6 +42469,11 @@
 "language": "swh",
 "title": "Fagia"
 },
+"zhs": {
+"content_id": 391195,
+"language": "zhs",
+"title": "扫除"
+},
 "zht": {
 "content_id": 391195,
 "language": "zht",
@@ -38484,6 +42516,11 @@
 "language": "swh",
 "title": "Upanga"
 },
+"zhs": {
+"content_id": 391196,
+"language": "zhs",
+"title": "剑"
+},
 "zht": {
 "content_id": 391196,
 "language": "zht",
@@ -38525,6 +42562,11 @@
 "content_id": 575722,
 "language": "swh",
 "title": "Sinagogi"
+},
+"zhs": {
+"content_id": 391197,
+"language": "zhs",
+"title": "会堂"
 },
 "zht": {
 "content_id": 391197,
@@ -38573,6 +42615,11 @@
 "language": "swh",
 "title": "Syria"
 },
+"zhs": {
+"content_id": 391198,
+"language": "zhs",
+"title": "叙利亚"
+},
 "zht": {
 "content_id": 391198,
 "language": "zht",
@@ -38614,6 +42661,11 @@
 "content_id": 627341,
 "language": "swh",
 "title": "Hema"
+},
+"zhs": {
+"content_id": 391199,
+"language": "zhs",
+"title": "会幕"
 },
 "zht": {
 "content_id": 391199,
@@ -38657,6 +42709,11 @@
 "language": "swh",
 "title": "Tamari"
 },
+"zhs": {
+"content_id": 391200,
+"language": "zhs",
+"title": "她玛"
+},
 "zht": {
 "content_id": 391200,
 "language": "zht",
@@ -38698,6 +42755,11 @@
 "content_id": 627342,
 "language": "swh",
 "title": "Tarshishi"
+},
+"zhs": {
+"content_id": 391201,
+"language": "zhs",
+"title": "他施"
 },
 "zht": {
 "content_id": 391201,
@@ -38741,6 +42803,11 @@
 "language": "swh",
 "title": "Tarso"
 },
+"zhs": {
+"content_id": 391202,
+"language": "zhs",
+"title": "大数"
+},
 "zht": {
 "content_id": 391202,
 "language": "zht",
@@ -38782,6 +42849,11 @@
 "content_id": 575725,
 "language": "swh",
 "title": "Kodi"
+},
+"zhs": {
+"content_id": 391203,
+"language": "zhs",
+"title": "税"
 },
 "zht": {
 "content_id": 391203,
@@ -38830,6 +42902,11 @@
 "language": "swh",
 "title": "Mwalimu"
 },
+"zhs": {
+"content_id": 391204,
+"language": "zhs",
+"title": "老师"
+},
 "zht": {
 "content_id": 391204,
 "language": "zht",
@@ -38876,6 +42953,11 @@
 "content_id": 575727,
 "language": "swh",
 "title": "Hekalu"
+},
+"zhs": {
+"content_id": 391205,
+"language": "zhs",
+"title": "圣殿"
 },
 "zht": {
 "content_id": 391205,
@@ -38924,6 +43006,11 @@
 "language": "swh",
 "title": "Jaribu"
 },
+"zhs": {
+"content_id": 391206,
+"language": "zhs",
+"title": "试探"
+},
 "zht": {
 "content_id": 391206,
 "language": "zht",
@@ -38965,6 +43052,11 @@
 "content_id": 627344,
 "language": "swh",
 "title": "Amri Kumi"
+},
+"zhs": {
+"content_id": 391207,
+"language": "zhs",
+"title": "十诫"
 },
 "zht": {
 "content_id": 391207,
@@ -39008,6 +43100,11 @@
 "language": "swh",
 "title": "Hema"
 },
+"zhs": {
+"content_id": 391208,
+"language": "zhs",
+"title": "帐棚"
+},
 "zht": {
 "content_id": 391208,
 "language": "zht",
@@ -39049,6 +43146,11 @@
 "content_id": 575729,
 "language": "swh",
 "title": "Fungu la kumi"
+},
+"zhs": {
+"content_id": 391209,
+"language": "zhs",
+"title": "十分之一"
 },
 "zht": {
 "content_id": 391209,
@@ -39092,6 +43194,11 @@
 "language": "swh",
 "title": "Hema la Kukutania"
 },
+"zhs": {
+"content_id": 391210,
+"language": "zhs",
+"title": "帐幕"
+},
 "zht": {
 "content_id": 391210,
 "language": "zht",
@@ -39134,6 +43241,11 @@
 "language": "swh",
 "title": "Tera"
 },
+"zhs": {
+"content_id": 391211,
+"language": "zhs",
+"title": "他拉"
+},
 "zht": {
 "content_id": 391211,
 "language": "zht",
@@ -39175,6 +43287,11 @@
 "content_id": 627348,
 "language": "swh",
 "title": "Hofu"
+},
+"zhs": {
+"content_id": 391212,
+"language": "zhs",
+"title": "恐怖"
 },
 "zht": {
 "content_id": 391212,
@@ -39223,6 +43340,11 @@
 "language": "swh",
 "title": "Jaribio"
 },
+"zhs": {
+"content_id": 391213,
+"language": "zhs",
+"title": "试验"
+},
 "zht": {
 "content_id": 391213,
 "language": "zht",
@@ -39270,6 +43392,11 @@
 "language": "swh",
 "title": "Ushuhuda"
 },
+"zhs": {
+"content_id": 369026,
+"language": "zhs",
+"title": "见证"
+},
 "zht": {
 "content_id": 369026,
 "language": "zht",
@@ -39311,6 +43438,11 @@
 "content_id": 575732,
 "language": "swh",
 "title": "Tetrarki"
+},
+"zhs": {
+"content_id": 391214,
+"language": "zhs",
+"title": "分封王"
 },
 "zht": {
 "content_id": 391214,
@@ -39359,6 +43491,11 @@
 "language": "swh",
 "title": "Thesalonike"
 },
+"zhs": {
+"content_id": 391215,
+"language": "zhs",
+"title": "帖撒罗尼迦"
+},
 "zht": {
 "content_id": 391215,
 "language": "zht",
@@ -39400,6 +43537,11 @@
 "content_id": 575733,
 "language": "swh",
 "title": "Kumi na wawili"
+},
+"zhs": {
+"content_id": 391216,
+"language": "zhs",
+"title": "十二门徒"
 },
 "zht": {
 "content_id": 391216,
@@ -39448,6 +43590,11 @@
 "language": "swh",
 "title": "Mwizi"
 },
+"zhs": {
+"content_id": 391217,
+"language": "zhs",
+"title": "贼"
+},
 "zht": {
 "content_id": 391217,
 "language": "zht",
@@ -39490,6 +43637,11 @@
 "language": "swh",
 "title": "Tomaso"
 },
+"zhs": {
+"content_id": 391218,
+"language": "zhs",
+"title": "多马"
+},
 "zht": {
 "content_id": 391218,
 "language": "zht",
@@ -39531,6 +43683,11 @@
 "content_id": 575736,
 "language": "swh",
 "title": "Mwiba"
+},
+"zhs": {
+"content_id": 391219,
+"language": "zhs",
+"title": "荆棘"
 },
 "zht": {
 "content_id": 391219,
@@ -39579,6 +43736,11 @@
 "language": "swh",
 "title": "Pura"
 },
+"zhs": {
+"content_id": 391220,
+"language": "zhs",
+"title": "打谷"
+},
 "zht": {
 "content_id": 391220,
 "language": "zht",
@@ -39620,6 +43782,11 @@
 "content_id": 627350,
 "language": "swh",
 "title": "Kizingiti"
+},
+"zhs": {
+"content_id": 391221,
+"language": "zhs",
+"title": "门槛"
 },
 "zht": {
 "content_id": 391221,
@@ -39668,6 +43835,11 @@
 "language": "swh",
 "title": "Enzi"
 },
+"zhs": {
+"content_id": 391222,
+"language": "zhs",
+"title": "宝座"
+},
 "zht": {
 "content_id": 391222,
 "language": "zht",
@@ -39714,6 +43886,11 @@
 "content_id": 575739,
 "language": "swh",
 "title": "Wakati"
+},
+"zhs": {
+"content_id": 391223,
+"language": "zhs",
+"title": "时间"
 },
 "zht": {
 "content_id": 391223,
@@ -39762,6 +43939,11 @@
 "language": "swh",
 "title": "Timotheo"
 },
+"zhs": {
+"content_id": 391224,
+"language": "zhs",
+"title": "提摩太"
+},
 "zht": {
 "content_id": 391224,
 "language": "zht",
@@ -39803,6 +43985,11 @@
 "content_id": 627352,
 "language": "swh",
 "title": "Tirza"
+},
+"zhs": {
+"content_id": 391225,
+"language": "zhs",
+"title": "得撒"
 },
 "zht": {
 "content_id": 391225,
@@ -39851,6 +44038,11 @@
 "language": "swh",
 "title": "Tito"
 },
+"zhs": {
+"content_id": 391226,
+"language": "zhs",
+"title": "提多"
+},
 "zht": {
 "content_id": 391226,
 "language": "zht",
@@ -39893,6 +44085,11 @@
 "language": "swh",
 "title": "Kaburi"
 },
+"zhs": {
+"content_id": 391227,
+"language": "zhs",
+"title": "墓穴"
+},
 "zht": {
 "content_id": 391227,
 "language": "zht",
@@ -39934,6 +44131,11 @@
 "content_id": 627354,
 "language": "swh",
 "title": "Ulimi"
+},
+"zhs": {
+"content_id": 391228,
+"language": "zhs",
+"title": "舌头"
 },
 "zht": {
 "content_id": 391228,
@@ -39982,6 +44184,11 @@
 "language": "swh",
 "title": "Mateso"
 },
+"zhs": {
+"content_id": 391229,
+"language": "zhs",
+"title": "折磨"
+},
 "zht": {
 "content_id": 391229,
 "language": "zht",
@@ -40029,6 +44236,11 @@
 "language": "swh",
 "title": "Mapokeo"
 },
+"zhs": {
+"content_id": 391230,
+"language": "zhs",
+"title": "传统"
+},
 "zht": {
 "content_id": 391230,
 "language": "zht",
@@ -40070,6 +44282,11 @@
 "content_id": 575743,
 "language": "swh",
 "title": "Kukanyaga"
+},
+"zhs": {
+"content_id": 391231,
+"language": "zhs",
+"title": "践踏"
 },
 "zht": {
 "content_id": 391231,
@@ -40118,6 +44335,11 @@
 "language": "swh",
 "title": "Uvunjaji wa sheria"
 },
+"zhs": {
+"content_id": 391232,
+"language": "zhs",
+"title": "违背"
+},
 "zht": {
 "content_id": 391232,
 "language": "zht",
@@ -40164,6 +44386,11 @@
 "content_id": 575744,
 "language": "swh",
 "title": "Tetemeka"
+},
+"zhs": {
+"content_id": 391233,
+"language": "zhs",
+"title": "颤动"
 },
 "zht": {
 "content_id": 391233,
@@ -40212,6 +44439,11 @@
 "language": "swh",
 "title": "Thambi"
 },
+"zhs": {
+"content_id": 391234,
+"language": "zhs",
+"title": "侵害"
+},
 "zht": {
 "content_id": 391234,
 "language": "zht",
@@ -40259,6 +44491,11 @@
 "language": "swh",
 "title": "Jaribio"
 },
+"zhs": {
+"content_id": 391235,
+"language": "zhs",
+"title": "试炼"
+},
 "zht": {
 "content_id": 391235,
 "language": "zht",
@@ -40300,6 +44537,11 @@
 "content_id": 575746,
 "language": "swh",
 "title": "Kabila"
+},
+"zhs": {
+"content_id": 391236,
+"language": "zhs",
+"title": "支派"
 },
 "zht": {
 "content_id": 391236,
@@ -40348,6 +44590,11 @@
 "language": "swh",
 "title": "Dhiki"
 },
+"zhs": {
+"content_id": 391237,
+"language": "zhs",
+"title": "患难"
+},
 "zht": {
 "content_id": 391237,
 "language": "zht",
@@ -40389,6 +44636,11 @@
 "content_id": 575748,
 "language": "swh",
 "title": "Kodi"
+},
+"zhs": {
+"content_id": 391238,
+"language": "zhs",
+"title": "贡物"
 },
 "zht": {
 "content_id": 391238,
@@ -40437,6 +44689,11 @@
 "language": "swh",
 "title": "Troa"
 },
+"zhs": {
+"content_id": 391239,
+"language": "zhs",
+"title": "特罗亚"
+},
 "zht": {
 "content_id": 391239,
 "language": "zht",
@@ -40483,6 +44740,11 @@
 "content_id": 575749,
 "language": "swh",
 "title": "Shida"
+},
+"zhs": {
+"content_id": 391240,
+"language": "zhs",
+"title": "麻烦"
 },
 "zht": {
 "content_id": 391240,
@@ -40531,6 +44793,11 @@
 "language": "swh",
 "title": "Tarumbeta"
 },
+"zhs": {
+"content_id": 391241,
+"language": "zhs",
+"title": "号角"
+},
 "zht": {
 "content_id": 391241,
 "language": "zht",
@@ -40578,6 +44845,11 @@
 "language": "swh",
 "title": "Imani"
 },
+"zhs": {
+"content_id": 391242,
+"language": "zhs",
+"title": "信任"
+},
 "zht": {
 "content_id": 391242,
 "language": "zht",
@@ -40620,6 +44892,11 @@
 "language": "swh",
 "title": "Tubali"
 },
+"zhs": {
+"content_id": 391243,
+"language": "zhs",
+"title": "土巴"
+},
 "zht": {
 "content_id": 391243,
 "language": "zht",
@@ -40661,6 +44938,11 @@
 "content_id": 575752,
 "language": "swh",
 "title": "kanzu"
+},
+"zhs": {
+"content_id": 391244,
+"language": "zhs",
+"title": "内袍"
 },
 "zht": {
 "content_id": 391244,
@@ -40709,6 +44991,11 @@
 "language": "swh",
 "title": "Tikiko"
 },
+"zhs": {
+"content_id": 391245,
+"language": "zhs",
+"title": "推基古"
+},
 "zht": {
 "content_id": 391245,
 "language": "zht",
@@ -40750,6 +45037,11 @@
 "content_id": 575753,
 "language": "swh",
 "title": "Tiro"
+},
+"zhs": {
+"content_id": 391246,
+"language": "zhs",
+"title": "泰尔"
 },
 "zht": {
 "content_id": 391246,
@@ -40798,6 +45090,11 @@
 "language": "swh",
 "title": "Kuelewa"
 },
+"zhs": {
+"content_id": 391247,
+"language": "zhs",
+"title": "理解"
+},
 "zht": {
 "content_id": 391247,
 "language": "zht",
@@ -40839,6 +45136,11 @@
 "content_id": 575755,
 "language": "swh",
 "title": "Mkate Usiotiwa Chachu"
+},
+"zhs": {
+"content_id": 391248,
+"language": "zhs",
+"title": "无酵饼"
 },
 "zht": {
 "content_id": 391248,
@@ -40887,6 +45189,11 @@
 "language": "swh",
 "title": "Uria"
 },
+"zhs": {
+"content_id": 391250,
+"language": "zhs",
+"title": "乌利亚"
+},
 "zht": {
 "content_id": 391250,
 "language": "zht",
@@ -40933,6 +45240,11 @@
 "content_id": 575757,
 "language": "swh",
 "title": "Uzia"
+},
+"zhs": {
+"content_id": 391251,
+"language": "zhs",
+"title": "乌西雅"
 },
 "zht": {
 "content_id": 391251,
@@ -40981,6 +45293,11 @@
 "language": "swh",
 "title": "Bure"
 },
+"zhs": {
+"content_id": 391252,
+"language": "zhs",
+"title": "徒然"
+},
 "zht": {
 "content_id": 391252,
 "language": "zht",
@@ -41022,6 +45339,11 @@
 "content_id": 627361,
 "language": "swh",
 "title": "Vashti"
+},
+"zhs": {
+"content_id": 391253,
+"language": "zhs",
+"title": "瓦实提"
 },
 "zht": {
 "content_id": 391253,
@@ -41070,6 +45392,11 @@
 "language": "swh",
 "title": "Utaji"
 },
+"zhs": {
+"content_id": 391254,
+"language": "zhs",
+"title": "帕子"
+},
 "zht": {
 "content_id": 391254,
 "language": "zht",
@@ -41116,6 +45443,11 @@
 "content_id": 575759,
 "language": "swh",
 "title": "Mzabibu"
+},
+"zhs": {
+"content_id": 391255,
+"language": "zhs",
+"title": "葡萄藤"
 },
 "zht": {
 "content_id": 391255,
@@ -41164,6 +45496,11 @@
 "language": "swh",
 "title": "Shamba la mizabibu"
 },
+"zhs": {
+"content_id": 391256,
+"language": "zhs",
+"title": "葡萄园"
+},
 "zht": {
 "content_id": 391256,
 "language": "zht",
@@ -41210,6 +45547,11 @@
 "content_id": 575761,
 "language": "swh",
 "title": "Bikira"
+},
+"zhs": {
+"content_id": 391257,
+"language": "zhs",
+"title": "童贞女"
 },
 "zht": {
 "content_id": 391257,
@@ -41258,6 +45600,11 @@
 "language": "swh",
 "title": "Maono"
 },
+"zhs": {
+"content_id": 391258,
+"language": "zhs",
+"title": "异象"
+},
 "zht": {
 "content_id": 391258,
 "language": "zht",
@@ -41305,6 +45652,11 @@
 "language": "swh",
 "title": "Shujaa"
 },
+"zhs": {
+"content_id": 391260,
+"language": "zhs",
+"title": "战士"
+},
 "zht": {
 "content_id": 391260,
 "language": "zht",
@@ -41346,6 +45698,11 @@
 "content_id": 575764,
 "language": "swh",
 "title": "Potea"
+},
+"zhs": {
+"content_id": 391261,
+"language": "zhs",
+"title": "浪费"
 },
 "zht": {
 "content_id": 391261,
@@ -41389,6 +45746,11 @@
 "language": "swh",
 "title": "Tazama"
 },
+"zhs": {
+"content_id": 391262,
+"language": "zhs",
+"title": "关注"
+},
 "zht": {
 "content_id": 391262,
 "language": "zht",
@@ -41430,6 +45792,11 @@
 "content_id": 575766,
 "language": "swh",
 "title": "Mnara wa Mlinzi"
+},
+"zhs": {
+"content_id": 391263,
+"language": "zhs",
+"title": "瞭望塔"
 },
 "zht": {
 "content_id": 391263,
@@ -41473,6 +45840,11 @@
 "language": "swh",
 "title": "Kisima"
 },
+"zhs": {
+"content_id": 391264,
+"language": "zhs",
+"title": "好"
+},
 "zht": {
 "content_id": 391264,
 "language": "zht",
@@ -41514,6 +45886,11 @@
 "content_id": 575767,
 "language": "swh",
 "title": "Ngano"
+},
+"zhs": {
+"content_id": 391265,
+"language": "zhs",
+"title": "小麦"
 },
 "zht": {
 "content_id": 391265,
@@ -41562,6 +45939,11 @@
 "language": "swh",
 "title": "Mapenzi ya Mungu"
 },
+"zhs": {
+"content_id": 391266,
+"language": "zhs",
+"title": "神的旨意"
+},
 "zht": {
 "content_id": 391266,
 "language": "zht",
@@ -41609,6 +45991,11 @@
 "language": "swh",
 "title": "Divai"
 },
+"zhs": {
+"content_id": 391267,
+"language": "zhs",
+"title": "葡萄酒"
+},
 "zht": {
 "content_id": 391267,
 "language": "zht",
@@ -41651,6 +46038,11 @@
 "language": "swh",
 "title": "Mashine ya Kukamua Divai"
 },
+"zhs": {
+"content_id": 391268,
+"language": "zhs",
+"title": "酒榨"
+},
 "zht": {
 "content_id": 391268,
 "language": "zht",
@@ -41692,6 +46084,11 @@
 "content_id": 575771,
 "language": "swh",
 "title": "Pepeta"
+},
+"zhs": {
+"content_id": 391269,
+"language": "zhs",
+"title": "筛选"
 },
 "zht": {
 "content_id": 391269,
@@ -41740,6 +46137,11 @@
 "language": "swh",
 "title": "Mwerevu"
 },
+"zhs": {
+"content_id": 391270,
+"language": "zhs",
+"title": "智慧"
+},
 "zht": {
 "content_id": 391270,
 "language": "zht",
@@ -41781,6 +46183,11 @@
 "content_id": 627365,
 "language": "swh",
 "title": "Watu wenye hekima"
+},
+"zhs": {
+"content_id": 391271,
+"language": "zhs",
+"title": "谋士（术士）"
 },
 "zht": {
 "content_id": 391271,
@@ -41824,6 +46231,11 @@
 "language": "swh",
 "title": "Ole"
 },
+"zhs": {
+"content_id": 391272,
+"language": "zhs",
+"title": "祸患"
+},
 "zht": {
 "content_id": 391272,
 "language": "zht",
@@ -41865,6 +46277,11 @@
 "content_id": 575774,
 "language": "swh",
 "title": "Mbwa mwitu"
+},
+"zhs": {
+"content_id": 391273,
+"language": "zhs",
+"title": "狼"
 },
 "zht": {
 "content_id": 391273,
@@ -41913,6 +46330,11 @@
 "language": "swh",
 "title": "Tumbo la uzazi"
 },
+"zhs": {
+"content_id": 391274,
+"language": "zhs",
+"title": "子宫"
+},
 "zht": {
 "content_id": 391274,
 "language": "zht",
@@ -41959,6 +46381,11 @@
 "content_id": 575776,
 "language": "swh",
 "title": "Neno la Mungu"
+},
+"zhs": {
+"content_id": 391275,
+"language": "zhs",
+"title": "神的话"
 },
 "zht": {
 "content_id": 391275,
@@ -42007,6 +46434,11 @@
 "language": "swh",
 "title": "Dunia"
 },
+"zhs": {
+"content_id": 391276,
+"language": "zhs",
+"title": "世界"
+},
 "zht": {
 "content_id": 391276,
 "language": "zht",
@@ -42053,6 +46485,11 @@
 "content_id": 575778,
 "language": "swh",
 "title": "Kuabudu"
+},
+"zhs": {
+"content_id": 391277,
+"language": "zhs",
+"title": "敬拜"
 },
 "zht": {
 "content_id": 391277,
@@ -42101,6 +46538,11 @@
 "language": "swh",
 "title": "Ghadhabu"
 },
+"zhs": {
+"content_id": 391278,
+"language": "zhs",
+"title": "忿怒"
+},
 "zht": {
 "content_id": 391278,
 "language": "zht",
@@ -42148,6 +46590,11 @@
 "language": "swh",
 "title": "Kosa"
 },
+"zhs": {
+"content_id": 391279,
+"language": "zhs",
+"title": "冤枉"
+},
 "zht": {
 "content_id": 391279,
 "language": "zht",
@@ -42189,6 +46636,11 @@
 "content_id": 627366,
 "language": "swh",
 "title": "Mungu"
+},
+"zhs": {
+"content_id": 391280,
+"language": "zhs",
+"title": "雅巍"
 },
 "zht": {
 "content_id": 391280,
@@ -42232,6 +46684,11 @@
 "language": "swh",
 "title": "Bwana  wa Majeshi"
 },
+"zhs": {
+"content_id": 391281,
+"language": "zhs",
+"title": "万军之雅巍"
+},
 "zht": {
 "content_id": 391281,
 "language": "zht",
@@ -42273,6 +46730,11 @@
 "content_id": 575781,
 "language": "swh",
 "title": "Chachu"
+},
+"zhs": {
+"content_id": 391282,
+"language": "zhs",
+"title": "酵母"
 },
 "zht": {
 "content_id": 391282,
@@ -42321,6 +46783,11 @@
 "language": "swh",
 "title": "Nira"
 },
+"zhs": {
+"content_id": 391283,
+"language": "zhs",
+"title": "轭"
+},
 "zht": {
 "content_id": 391283,
 "language": "zht",
@@ -42368,6 +46835,11 @@
 "language": "swh",
 "title": "Wivu"
 },
+"zhs": {
+"content_id": 391286,
+"language": "zhs",
+"title": "热情"
+},
 "zht": {
 "content_id": 391286,
 "language": "zht",
@@ -42409,6 +46881,11 @@
 "content_id": 575784,
 "language": "swh",
 "title": "Zebedayo"
+},
+"zhs": {
+"content_id": 391287,
+"language": "zhs",
+"title": "西庇太"
 },
 "zht": {
 "content_id": 391287,
@@ -42452,6 +46929,11 @@
 "language": "swh",
 "title": "Zakaria AJ"
 },
+"zhs": {
+"content_id": 391289,
+"language": "zhs",
+"title": "撒迦利亚 NT"
+},
 "zht": {
 "content_id": 391289,
 "language": "zht",
@@ -42494,6 +46976,11 @@
 "language": "swh",
 "title": "Zekaria Agano la Kale"
 },
+"zhs": {
+"content_id": 391290,
+"language": "zhs",
+"title": "撒迦利亚 （旧约）"
+},
 "zht": {
 "content_id": 391290,
 "language": "zht",
@@ -42535,6 +47022,11 @@
 "content_id": 575788,
 "language": "swh",
 "title": "Sayuni"
+},
+"zhs": {
+"content_id": 391295,
+"language": "zhs",
+"title": "锡安"
 },
 "zht": {
 "content_id": 391295,
