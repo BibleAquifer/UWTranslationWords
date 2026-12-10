@@ -1252,7 +1252,15 @@
 "language": "arb"
 }
 ],
-"acai": []
+"acai": [
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.5605,
+"match_method": "scored",
+"preferred_label": "عتبة الباب"
+}
+]
 }
 },
 {
@@ -1446,7 +1454,7 @@
 {
 "id": "group:Arabia",
 "type": "group",
-"confidence": 0.5582,
+"confidence": 0.6199,
 "match_method": "scored",
 "preferred_label": "عَرَبٌ"
 }
@@ -6757,7 +6765,7 @@
 {
 "id": "place:Eden.2",
 "type": "place",
-"confidence": 0.7787,
+"confidence": 0.7458,
 "match_method": "scored",
 "preferred_label": "جَنَّة عَدْن"
 }
@@ -8172,16 +8180,16 @@
 {
 "id": "person:Hananiah.15",
 "type": "person",
-"confidence": 0.669,
+"confidence": 0.6526,
 "match_method": "scored",
 "preferred_label": "حَنَنْيَا"
 },
 {
-"id": "person:Amariah.2",
+"id": "person:Azariahu",
 "type": "person",
-"confidence": 0.5508,
+"confidence": 0.6105,
 "match_method": "scored",
-"preferred_label": "أَمَرْيَا"
+"preferred_label": "عَزَرْيَاهُو"
 }
 ]
 }
@@ -11989,7 +11997,7 @@
 {
 "id": "group:Ammon",
 "type": "group",
-"confidence": 0.8499,
+"confidence": 0.8385,
 "match_method": "scored",
 "preferred_label": "العمونيون"
 }
@@ -12504,16 +12512,9 @@
 {
 "id": "realia:Lyre",
 "type": "realia",
-"confidence": 0.6957,
+"confidence": 0.7105,
 "match_method": "scored",
 "preferred_label": "عود"
-},
-{
-"id": "realia:Flute",
-"type": "realia",
-"confidence": 0.5515,
-"match_method": "scored",
-"preferred_label": "ناي"
 }
 ]
 }
@@ -12978,7 +12979,7 @@
 {
 "id": "keyterm:Passover",
 "type": "keyterm",
-"confidence": 0.9446,
+"confidence": 0.9506,
 "match_method": "scored",
 "preferred_label": "فِصْح"
 }

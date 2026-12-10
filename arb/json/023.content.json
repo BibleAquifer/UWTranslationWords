@@ -143,7 +143,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.5627,
+"confidence": 0.5685,
 "match_method": "scored",
 "preferred_label": "أُورُشَلِيم"
 }
@@ -3886,7 +3886,7 @@
 {
 "id": "keyterm:Repent",
 "type": "keyterm",
-"confidence": 0.6539,
+"confidence": 0.6475,
 "match_method": "scored",
 "preferred_label": "تاب"
 }
@@ -6076,7 +6076,7 @@
 {
 "id": "keyterm:Serve",
 "type": "keyterm",
-"confidence": 0.6357,
+"confidence": 0.6222,
 "match_method": "scored",
 "preferred_label": "يَخْدِم"
 }
@@ -7486,7 +7486,7 @@
 {
 "id": "keyterm:Salvation",
 "type": "keyterm",
-"confidence": 0.5693,
+"confidence": 0.5691,
 "match_method": "scored",
 "preferred_label": "خَلَاص"
 }
@@ -10680,7 +10680,7 @@
 {
 "id": "group:Issachar",
 "type": "group",
-"confidence": 0.8778,
+"confidence": 0.8811,
 "match_method": "scored",
 "preferred_label": "سبط يساكر"
 }
@@ -32982,7 +32982,7 @@
 {
 "id": "keyterm:Dispossess",
 "type": "keyterm",
-"confidence": 0.5822,
+"confidence": 0.5824,
 "match_method": "scored",
 "preferred_label": "يَجْرُدُ مِنْ مِلْكِهِ"
 }
@@ -37027,6 +37027,20 @@
 "confidence": 1.0,
 "match_method": "content_id",
 "preferred_label": "اليهودية"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.5916,
+"match_method": "scored",
+"preferred_label": "يهوذا"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.5851,
+"match_method": "scored",
+"preferred_label": "سِبْطُ يَهوذَا"
 }
 ]
 }
@@ -37473,7 +37487,7 @@
 {
 "id": "group:Judah",
 "type": "group",
-"confidence": 0.7595,
+"confidence": 0.7806,
 "match_method": "scored",
 "preferred_label": "سِبْطُ يَهوذَا"
 }
