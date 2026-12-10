@@ -6468,7 +6468,7 @@
 {
 "id": "keyterm:Complete",
 "type": "keyterm",
-"confidence": 0.5932,
+"confidence": 0.5889,
 "match_method": "scored",
 "preferred_label": "Ukamilifu"
 }
@@ -8595,7 +8595,7 @@
 {
 "id": "place:CarmelMount",
 "type": "place",
-"confidence": 0.5835,
+"confidence": 0.5798,
 "match_method": "scored",
 "preferred_label": "Mlima Karmeli"
 }
@@ -17997,7 +17997,15 @@
 "language": "swh"
 }
 ],
-"acai": []
+"acai": [
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.5605,
+"match_method": "scored",
+"preferred_label": "Kizingiti cha mlango"
+}
+]
 }
 },
 {
@@ -32033,7 +32041,7 @@
 {
 "id": "keyterm:Dispossess",
 "type": "keyterm",
-"confidence": 0.5822,
+"confidence": 0.5824,
 "match_method": "scored",
 "preferred_label": "Kupotoa milki"
 }
