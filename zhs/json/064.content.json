@@ -1,0 +1,79 @@
+[
+{
+"content_id": "390959",
+"reference_id": 26033,
+"version": "1.0.4",
+"title": "黑门山",
+"media_type": "Text",
+"index_reference": "黑门山",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>黑门山</h1><h2>史实：</h2><p>黑门山是以色列最高的山，位于黎巴嫩山脉的南端。</p><ul><li><p>它位于加利利海的北部，在以色列和叙利亚的北部边界。</p></li><li><p>其它民族给黑门山的名称是「西连山」和「示尼珥山」。</p></li><li><p>黑门山有三个主要山峰。最高的山峰约有2,800公尺高。</p></li></ul><p>（翻译相关建议：如何翻译名字）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"390809\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">以色列</data>，<data class=\"resource-ref\" data-content-id=\"391129\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">加利利海</data>，<data class=\"resource-ref\" data-content-id=\"391198\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">叙利亚</data>）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"13005023\" data-end-ref=\"13005024\">历代志上5:23–24</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"26027004\" data-end-ref=\"26027005\">以西结书27:4–5</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"06011016\" data-end-ref=\"06011017\">约书亚记11:16–17</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"19042006\" data-end-ref=\"19042006\">诗篇42:6</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"22004008\" data-end-ref=\"22004008\">雅歌4:8</data></p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：H2022，H2768，H2769，H8149</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "19042006",
+"start_ref_usfm": "PSA 42:6",
+"end_ref": "19042006",
+"end_ref_usfm": "PSA 42:6"
+},
+{
+"start_ref": "22004008",
+"start_ref_usfm": "SNG 4:8",
+"end_ref": "22004008",
+"end_ref_usfm": "SNG 4:8"
+},
+{
+"start_ref": "06011016",
+"start_ref_usfm": "JOS 11:16",
+"end_ref": "06011017",
+"end_ref_usfm": "JOS 11:17"
+},
+{
+"start_ref": "26027004",
+"start_ref_usfm": "EZK 27:4",
+"end_ref": "26027005",
+"end_ref_usfm": "EZK 27:5"
+},
+{
+"start_ref": "13005023",
+"start_ref_usfm": "1CH 5:23",
+"end_ref": "13005024",
+"end_ref_usfm": "1CH 5:24"
+}
+],
+"resource": [
+{
+"reference_id": "25879",
+"content_id": "390809",
+"resource_code": "UWTranslationWords",
+"label": "以色列",
+"language": "zhs"
+},
+{
+"reference_id": "26207",
+"content_id": "391129",
+"resource_code": "UWTranslationWords",
+"label": "加利利海",
+"language": "zhs"
+},
+{
+"reference_id": "26277",
+"content_id": "391198",
+"resource_code": "UWTranslationWords",
+"label": "叙利亚",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "place:HermonMount",
+"type": "place",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "黑门山"
+}
+]
+}
+}
+]

@@ -1,0 +1,101 @@
+[
+{
+"content_id": "390965",
+"reference_id": 26039,
+"version": "1.0.4",
+"title": "乃缦",
+"media_type": "Text",
+"index_reference": "乃缦",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>乃缦</h1><h2>史实：</h2><p>在旧约中，乃缦是亚兰王军队的元帅。</p><ul><li><p>乃缦患有一种无法治愈的可怕皮肤病，称为麻风病。</p></li><li><p>在乃缦家中的一个犹太奴隶告诉他去找先知以利沙治疗。</p></li><li><p>以利沙告诉乃缦在约旦河中洗七次。当乃缦听从时，神就治愈了他的疾病。</p></li><li><p>结果，乃缦相信了唯一的真神，雅巍（和合本译为：耶和华）。</p></li><li><p>另外两个名叫乃缦的人是雅各儿子便雅悯的后代。</p></li></ul><p>（翻译相关建议：如何翻译名字）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"390412\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">亚兰</data>，<data class=\"resource-ref\" data-content-id=\"390847\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">约旦河</data>，<data class=\"resource-ref\" data-content-id=\"390893\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">麻风病</data>，<data class=\"resource-ref\" data-content-id=\"391053\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">先知</data>）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"13008006\" data-end-ref=\"13008007\">历代志上8:6–7</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"12005001\" data-end-ref=\"12005001\">列王纪下5:1</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"42004027\" data-end-ref=\"42004027\">路加福音4:27</data></p></li></ul><h2>圣经开卷故事集里的例子：</h2><ul><li><p><strong>19:14</strong> 一个神迹行在<strong>乃缦</strong>身上，他是敌军的元帅，得了可怕的皮肤病。</p></li><li><p><strong>19:15</strong> 开始，<strong>乃缦</strong>很生气，认为这很愚蠢，不愿这样做。但是后来，他改变了主意，将自己七次浸到约旦河里。</p></li><li><p><strong>26:6</strong> 「他（以利沙）只医治了以色列敌人的首领<strong>乃缦</strong>。」</p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：H5283，G34970</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "01046021",
+"start_ref_usfm": "GEN 46:21",
+"end_ref": "01046021",
+"end_ref_usfm": "GEN 46:21"
+},
+{
+"start_ref": "12005001",
+"start_ref_usfm": "2KI 5:1",
+"end_ref": "12005001",
+"end_ref_usfm": "2KI 5:1"
+},
+{
+"start_ref": "42004027",
+"start_ref_usfm": "LUK 4:27",
+"end_ref": "42004027",
+"end_ref_usfm": "LUK 4:27"
+},
+{
+"start_ref": "13008006",
+"start_ref_usfm": "1CH 8:6",
+"end_ref": "13008007",
+"end_ref_usfm": "1CH 8:7"
+}
+],
+"resource": [
+{
+"reference_id": "25471",
+"content_id": "390412",
+"resource_code": "UWTranslationWords",
+"label": "亚兰",
+"language": "zhs"
+},
+{
+"reference_id": "25917",
+"content_id": "390847",
+"resource_code": "UWTranslationWords",
+"label": "约旦河",
+"language": "zhs"
+},
+{
+"reference_id": "25965",
+"content_id": "390893",
+"resource_code": "UWTranslationWords",
+"label": "麻风病",
+"language": "zhs"
+},
+{
+"reference_id": "26129",
+"content_id": "391053",
+"resource_code": "UWTranslationWords",
+"label": "先知",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "person:Naaman.2",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "乃幔"
+},
+{
+"id": "person:Naaman.3",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "乃缦"
+},
+{
+"id": "person:Naaman.4",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "乃缦"
+},
+{
+"id": "person:Naaman",
+"type": "person",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "乃缦"
+}
+]
+}
+}
+]

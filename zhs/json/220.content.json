@@ -1,0 +1,66 @@
+[
+{
+"content_id": "390368",
+"reference_id": 25427,
+"version": "1.0.4",
+"title": "皂荚木",
+"media_type": "Text",
+"index_reference": "皂荚木",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1><span>皂荚木</span></h1><h2>定义：</h2><p>「<span>皂荚木（</span>acacia<span>）</span>」是古代迦南地区常见的一种灌木或树木；今天在该地区仍然很常见。</p><ul><li><p>皂荚树的木料为橙棕色，非常坚硬耐用，是打造物品的好材料。</p></li><li><p>这种木材非常耐腐蚀，因为它非常密实，可以防止水分渗入，并且含有天然防腐剂，可以防止被昆虫破坏。</p></li><li><p>在圣经中，皂荚木被用来建造会幕和约柜。</p></li></ul><p>（另见：<span>如何翻译未知内容</span>）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"390416\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">约柜</data>、<data class=\"resource-ref\" data-content-id=\"391199\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">会幕</data>）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"05010003\" data-end-ref=\"05010004\">申命记10:3–4</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"02025003\" data-end-ref=\"02025007\">出埃及记25:3–7</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"02038006\" data-end-ref=\"02038007\">出埃及记38:6–7</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"23041019\" data-end-ref=\"23041020\">以赛亚书41:19–20</data></p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：H7848</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "05010003",
+"start_ref_usfm": "DEU 10:3",
+"end_ref": "05010004",
+"end_ref_usfm": "DEU 10:4"
+},
+{
+"start_ref": "02025003",
+"start_ref_usfm": "EXO 25:3",
+"end_ref": "02025007",
+"end_ref_usfm": "EXO 25:7"
+},
+{
+"start_ref": "02038006",
+"start_ref_usfm": "EXO 38:6",
+"end_ref": "02038007",
+"end_ref_usfm": "EXO 38:7"
+},
+{
+"start_ref": "23041019",
+"start_ref_usfm": "ISA 41:19",
+"end_ref": "23041020",
+"end_ref_usfm": "ISA 41:20"
+}
+],
+"resource": [
+{
+"reference_id": "25475",
+"content_id": "390416",
+"resource_code": "UWTranslationWords",
+"label": "约柜",
+"language": "zhs"
+},
+{
+"reference_id": "26278",
+"content_id": "391199",
+"resource_code": "UWTranslationWords",
+"label": "会幕",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "flora:Acacia",
+"type": "flora",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "皂荚木"
+}
+]
+}
+}
+]

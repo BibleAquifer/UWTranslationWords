@@ -1,0 +1,105 @@
+[
+{
+"content_id": "391141",
+"reference_id": 26219,
+"version": "1.0.4",
+"title": "沙代",
+"media_type": "Text",
+"index_reference": "沙代",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>沙代（全能）</h1><h2>定义：</h2><p>「沙代」这个词是描述神的希伯来语词汇。在旧约中，它被用作神的专有名称。这个词的具体来源（因此其含义）尚不清楚。学者们提出了不同的可能性，其中最可能的是「沙代」意指「山」或「山脉」。</p><ul><li><p>希伯来文「沙代」通常翻译成「全能者」。</p></li><li><p>希伯来语短语「伊勒沙代」通常翻译成英文为「全能神」。</p></li><li><p>如果「沙代」意指「山」或「山脉」，那么希伯来语片语「伊勒沙代」的字面意思就是「神，山岳的神」。</p></li><li><p>有些译本是将该词翻译为「沙代」，与旧约希伯来经文一致。</p></li></ul><h2>翻译相关建议：</h2><ul><li><p>尽管「沙代」是神的名字，但它通常被翻译为「全能者」这样的称呼或描述，而不是作为名字。如果在您的地区的圣经已有翻译，您可能希望以相同的方式翻译这个词。如果没有翻译，您可能希望使用名字「沙代」。</p></li><li><p>如果您选择将「沙代」翻译为名字，您可以按照它在您的语言中的发音来拼写。同样的，您也可以按照它在您的语言中的发音来拼写「伊勒沙代」这个片语。</p></li></ul><p>（翻译相关建议：如何翻译名字）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"369014\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">神</data>）</p>",
+"associations": {
+"passage": [],
+"resource": [
+{
+"reference_id": "25788",
+"content_id": "369014",
+"resource_code": "UWTranslationWords",
+"label": "神",
+"language": "zhs"
+}
+],
+"acai": []
+}
+},
+{
+"content_id": "391143",
+"reference_id": 26221,
+"version": "1.0.4",
+"title": "沙仑",
+"media_type": "Text",
+"index_reference": "沙仑",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>沙仑，沙仑平原</h1><h2>史实：</h2><p>沙仑是地中海沿岸一片平坦、肥沃的土地，位于迦密山以南。它也被称为「沙仑平原」。</p><ul><li><p>圣经中提到的几个城市位于沙仑平原上，包括约帕、吕大和凯撒利亚。</p></li><li><p>该词可以翻译为「称为沙仑的平原」或「沙仑平原」。</p></li><li><p>住在沙仑地区的人被称为「沙仑人」。</p></li></ul><p>（翻译相关建议：如何翻译名字）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"390503\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">凯撒利亚</data>、<data class=\"resource-ref\" data-content-id=\"390515\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">迦密山</data>、<data class=\"resource-ref\" data-content-id=\"390845\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">约帕</data>、海）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"13005016\" data-end-ref=\"13005017\">历代志上5:16–17</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"44009035\" data-end-ref=\"44009035\">使徒行传9:35</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"23033009\" data-end-ref=\"23033009\">以赛亚书33:9</data></p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：H8289，H8290</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "23033009",
+"start_ref_usfm": "ISA 33:9",
+"end_ref": "23033009",
+"end_ref_usfm": "ISA 33:9"
+},
+{
+"start_ref": "44009035",
+"start_ref_usfm": "ACT 9:35",
+"end_ref": "44009035",
+"end_ref_usfm": "ACT 9:35"
+},
+{
+"start_ref": "13005016",
+"start_ref_usfm": "1CH 5:16",
+"end_ref": "13005017",
+"end_ref_usfm": "1CH 5:17"
+}
+],
+"resource": [
+{
+"reference_id": "25563",
+"content_id": "390503",
+"resource_code": "UWTranslationWords",
+"label": "凯撒利亚",
+"language": "zhs"
+},
+{
+"reference_id": "25575",
+"content_id": "390515",
+"resource_code": "UWTranslationWords",
+"label": "迦密山",
+"language": "zhs"
+},
+{
+"reference_id": "25915",
+"content_id": "390845",
+"resource_code": "UWTranslationWords",
+"label": "约帕",
+"language": "zhs"
+},
+{
+"reference_id": 26006,
+"content_id": 390932,
+"resource_code": "UWTranslationWords",
+"label": "地中海",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "place:Sharon",
+"type": "place",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "沙仑"
+},
+{
+"id": "place:Sharon.2",
+"type": "place",
+"confidence": 0.7095,
+"match_method": "scored",
+"preferred_label": "沙仑平原"
+}
+]
+}
+}
+]
