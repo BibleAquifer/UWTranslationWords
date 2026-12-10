@@ -1,0 +1,104 @@
+[
+{
+"content_id": "391186",
+"reference_id": 26265,
+"version": "1.0.4",
+"title": "浓酒",
+"media_type": "Text",
+"index_reference": "浓酒",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>浓酒</h1><h2>定义：</h2><p>「浓酒」一词指的是经过发酵并含有酒精的饮品。</p><ul><li><p>酒精饮料是由谷物或水果制成，并经过发酵。</p></li><li><p>「浓酒」的种类包括葡萄酒、棕榈酒、啤酒和苹果酒。在圣经中，最常提到的浓酒是葡萄酒。</p></li><li><p>祭司和任何立下特别誓言的人，例如「拿细耳人誓愿」，都不允许喝发酵饮料。</p></li><li><p>这个词也可以翻译为「发酵饮料」或「含酒精饮料」。</p></li></ul><p>（另见：<data class=\"resource-ref\" data-content-id=\"390734\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">葡萄</data>、<data class=\"resource-ref\" data-content-id=\"390972\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">拿细耳人</data>、誓言、<data class=\"resource-ref\" data-content-id=\"391267\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">酒</data>）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"23005011\" data-end-ref=\"23005012\">以赛亚书5:11–12</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"03010009\" data-end-ref=\"03010009\">利未记10:9</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"42001014\" data-end-ref=\"42001015\">路加福音1:14–15</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"04006003\" data-end-ref=\"04006003\">民数记6:3</data></p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：H5435，H7941，G46080</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "03010009",
+"start_ref_usfm": "LEV 10:9",
+"end_ref": "03010009",
+"end_ref_usfm": "LEV 10:9"
+},
+{
+"start_ref": "04006003",
+"start_ref_usfm": "NUM 6:3",
+"end_ref": "04006003",
+"end_ref_usfm": "NUM 6:3"
+},
+{
+"start_ref": "20020001",
+"start_ref_usfm": "PRO 20:1",
+"end_ref": "20020001",
+"end_ref_usfm": "PRO 20:1"
+},
+{
+"start_ref": "20031004",
+"start_ref_usfm": "PRO 31:4",
+"end_ref": "20031004",
+"end_ref_usfm": "PRO 31:4"
+},
+{
+"start_ref": "20031006",
+"start_ref_usfm": "PRO 31:6",
+"end_ref": "20031006",
+"end_ref_usfm": "PRO 31:6"
+},
+{
+"start_ref": "42001015",
+"start_ref_usfm": "LUK 1:15",
+"end_ref": "42001015",
+"end_ref_usfm": "LUK 1:15"
+},
+{
+"start_ref": "23005011",
+"start_ref_usfm": "ISA 5:11",
+"end_ref": "23005012",
+"end_ref_usfm": "ISA 5:12"
+},
+{
+"start_ref": "42001014",
+"start_ref_usfm": "LUK 1:14",
+"end_ref": "42001015",
+"end_ref_usfm": "LUK 1:15"
+}
+],
+"resource": [
+{
+"reference_id": "25803",
+"content_id": "390734",
+"resource_code": "UWTranslationWords",
+"label": "葡萄",
+"language": "zhs"
+},
+{
+"reference_id": "26046",
+"content_id": "390972",
+"resource_code": "UWTranslationWords",
+"label": "拿细耳人",
+"language": "zhs"
+},
+{
+"reference_id": "26347",
+"content_id": "391267",
+"resource_code": "UWTranslationWords",
+"label": "酒",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "realia:StrongDrink",
+"type": "realia",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "浓酒"
+},
+{
+"id": "realia:Wine",
+"type": "realia",
+"confidence": 0.8241,
+"match_method": "scored",
+"preferred_label": "酒"
+}
+]
+}
+}
+]

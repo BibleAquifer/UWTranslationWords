@@ -1,0 +1,60 @@
+[
+{
+"content_id": "390457",
+"reference_id": 25516,
+"version": "1.0.4",
+"title": "熊-动物",
+"media_type": "Text",
+"index_reference": "熊动物",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>熊</h1><h2>定义：</h2><p>熊是一种大型、四足的有毛的动物，毛色为深棕色或黑色，拥有尖锐的牙齿和爪子。在圣经时代，熊在以色列很常见。</p><ul><li><p>这些动物生活在森林和山区；它们吃鱼、昆虫和植物。</p></li><li><p>在旧约中，熊被当作力量的象征。</p></li><li><p>牧羊人大卫在牧羊时与一只熊搏斗并击败了它。</p></li><li><p>有两只熊从树林里出来，攻击了一群嘲笑先知以利沙的少年人。</p></li></ul><p>（另见：<data class=\"resource-ref\" data-content-id=\"390582\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">大卫</data>、<data class=\"resource-ref\" data-content-id=\"390634\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">以利沙</data>）</p><h2>原文参照：</h2><ul><li><p>史特朗号：H1677，G07150</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "20017012",
+"start_ref_usfm": "PRO 17:12",
+"end_ref": "20017012",
+"end_ref_usfm": "PRO 17:12"
+},
+{
+"start_ref": "20028015",
+"start_ref_usfm": "PRO 28:15",
+"end_ref": "20028015",
+"end_ref_usfm": "PRO 28:15"
+},
+{
+"start_ref": "66013002",
+"start_ref_usfm": "REV 13:2",
+"end_ref": "66013002",
+"end_ref_usfm": "REV 13:2"
+}
+],
+"resource": [
+{
+"reference_id": "25645",
+"content_id": "390582",
+"resource_code": "UWTranslationWords",
+"label": "大卫",
+"language": "zhs"
+},
+{
+"reference_id": "25698",
+"content_id": "390634",
+"resource_code": "UWTranslationWords",
+"label": "以利沙",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "fauna:Bear",
+"type": "fauna",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "熊"
+}
+]
+}
+}
+]

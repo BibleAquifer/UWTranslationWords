@@ -6176,7 +6176,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.5627,
+"confidence": 0.5685,
 "match_method": "scored",
 "preferred_label": "Jerusalém"
 }
@@ -7062,7 +7062,7 @@
 {
 "id": "place:JerichoValley",
 "type": "place",
-"confidence": 0.6067,
+"confidence": 0.6066,
 "match_method": "scored",
 "preferred_label": "Vale de Jericó"
 }
@@ -19557,7 +19557,7 @@
 {
 "id": "group:Judah",
 "type": "group",
-"confidence": 0.7595,
+"confidence": 0.7806,
 "match_method": "scored",
 "preferred_label": "Tribo de Judá"
 }
@@ -20493,6 +20493,20 @@
 "confidence": 1.0,
 "match_method": "content_id",
 "preferred_label": "Judeia"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.5916,
+"match_method": "scored",
+"preferred_label": "Judá"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.5851,
+"match_method": "scored",
+"preferred_label": "Tribo de Judá"
 }
 ]
 }

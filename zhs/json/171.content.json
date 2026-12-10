@@ -1,0 +1,92 @@
+[
+{
+"content_id": "390675",
+"reference_id": 25741,
+"version": "1.0.4",
+"title": "松树",
+"media_type": "Text",
+"index_reference": "松树",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>松树</h1><h2>定义：</h2><p>松树是一种全年常绿并有含种子的球果的树。</p><ul><li><p>松树也被称为「常绿」树。</p></li><li><p>在古代，松木被用来制作乐器和建造结构，如船只、房屋和圣殿。</p></li><li><p>圣经中提到的一些松树例子有黄杨树、香柏树、松树（cypress）和<span>杜松</span>。</p></li></ul><p>（另见：如何翻译未知内容）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"390517\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">香柏树</data>，<data class=\"resource-ref\" data-content-id=\"390573\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">松树</data>）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"26027004\" data-end-ref=\"26027005\">以西结书27:4–5</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"23037024\" data-end-ref=\"23037025\">以赛亚书37:24–25</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"23041019\" data-end-ref=\"23041020\">以赛亚书41:19–20</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"23044014\" data-end-ref=\"23044014\">以赛亚书44:14</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"23060012\" data-end-ref=\"23060013\">以赛亚书60:12–13</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"19104016\" data-end-ref=\"19104018\">诗篇104:16–18</data></p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：H0766，H1265，H1266</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "23044014",
+"start_ref_usfm": "ISA 44:14",
+"end_ref": "23044014",
+"end_ref_usfm": "ISA 44:14"
+},
+{
+"start_ref": "23041019",
+"start_ref_usfm": "ISA 41:19",
+"end_ref": "23041020",
+"end_ref_usfm": "ISA 41:20"
+},
+{
+"start_ref": "26027004",
+"start_ref_usfm": "EZK 27:4",
+"end_ref": "26027005",
+"end_ref_usfm": "EZK 27:5"
+},
+{
+"start_ref": "23037024",
+"start_ref_usfm": "ISA 37:24",
+"end_ref": "23037025",
+"end_ref_usfm": "ISA 37:25"
+},
+{
+"start_ref": "23060012",
+"start_ref_usfm": "ISA 60:12",
+"end_ref": "23060013",
+"end_ref_usfm": "ISA 60:13"
+},
+{
+"start_ref": "19104016",
+"start_ref_usfm": "PSA 104:16",
+"end_ref": "19104018",
+"end_ref_usfm": "PSA 104:18"
+}
+],
+"resource": [
+{
+"reference_id": "25578",
+"content_id": "390517",
+"resource_code": "UWTranslationWords",
+"label": "香柏树",
+"language": "zhs"
+},
+{
+"reference_id": "25636",
+"content_id": "390573",
+"resource_code": "UWTranslationWords",
+"label": "松树",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "flora:Fir",
+"type": "flora",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "松树"
+},
+{
+"id": "flora:Juniper",
+"type": "flora",
+"confidence": 0.5642,
+"match_method": "scored",
+"preferred_label": "希腊桧"
+},
+{
+"id": "flora:Cypress",
+"type": "flora",
+"confidence": 0.5642,
+"match_method": "scored",
+"preferred_label": "柏树"
+}
+]
+}
+}
+]

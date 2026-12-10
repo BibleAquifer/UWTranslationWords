@@ -1,0 +1,73 @@
+[
+{
+"content_id": "391038",
+"reference_id": 26113,
+"version": "1.0.4",
+"title": "本都",
+"media_type": "Text",
+"index_reference": "本都",
+"language": "zhs",
+"review_level": "None",
+"content": "<h1>本都</h1><h2>史实：</h2><p>本都在罗马帝国时期及早期教会时期是罗马的一个省份。它位于黑海的南岸，即现今土耳其北部。</p><ul><li><p>根据使徒行传的记载，当圣灵在五旬节首次降临到使徒身上时，来自本都省的人也在耶路撒冷。</p></li><li><p>信徒亚居拉来自本都。</p></li><li><p>当彼得写信给分散在各处的基督徒时，本都是他提到的地方之一。</p></li></ul><p>（翻译相关建议：如何翻译名字）</p><p>（另见：<data class=\"resource-ref\" data-content-id=\"390409\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">亚居拉</data>、<data class=\"resource-ref\" data-content-id=\"391007\" data-resource-code=\"UWTranslationWords\" data-language=\"zhs\">五旬节</data>）</p><h2>参考经文：</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"60001001\" data-end-ref=\"60001002\">彼得前书1:1–2</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"44002009\" data-end-ref=\"44002009\">使徒行传2:9</data></p></li></ul><h2>原文参照：</h2><ul><li><p>史特朗号：G41930，G41950</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "44002009",
+"start_ref_usfm": "ACT 2:9",
+"end_ref": "44002009",
+"end_ref_usfm": "ACT 2:9"
+},
+{
+"start_ref": "44018002",
+"start_ref_usfm": "ACT 18:2",
+"end_ref": "44018002",
+"end_ref_usfm": "ACT 18:2"
+},
+{
+"start_ref": "60001001",
+"start_ref_usfm": "1PE 1:1",
+"end_ref": "60001001",
+"end_ref_usfm": "1PE 1:1"
+},
+{
+"start_ref": "60001001",
+"start_ref_usfm": "1PE 1:1",
+"end_ref": "60001002",
+"end_ref_usfm": "1PE 1:2"
+}
+],
+"resource": [
+{
+"reference_id": "25468",
+"content_id": "390409",
+"resource_code": "UWTranslationWords",
+"label": "亚居拉",
+"language": "zhs"
+},
+{
+"reference_id": "26082",
+"content_id": "391007",
+"resource_code": "UWTranslationWords",
+"label": "五旬节",
+"language": "zhs"
+}
+],
+"acai": [
+{
+"id": "place:Pontus",
+"type": "place",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "本都"
+},
+{
+"id": "group:Pontus",
+"type": "group",
+"confidence": 1.0,
+"match_method": "content_id",
+"preferred_label": "本都人"
+}
+]
+}
+}
+]

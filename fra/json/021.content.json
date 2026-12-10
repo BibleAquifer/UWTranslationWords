@@ -130,21 +130,21 @@
 {
 "id": "place:Sheba.2",
 "type": "place",
-"confidence": 0.696,
+"confidence": 0.7379,
 "match_method": "scored",
 "preferred_label": "Séba"
 },
 {
 "id": "person:Seba",
 "type": "person",
-"confidence": 0.5825,
+"confidence": 0.5781,
 "match_method": "scored",
 "preferred_label": "Saba"
 },
 {
 "id": "place:Seba",
 "type": "place",
-"confidence": 0.5665,
+"confidence": 0.5643,
 "match_method": "scored",
 "preferred_label": "Saba"
 }
@@ -694,7 +694,7 @@
 {
 "id": "keyterm:Sabbath",
 "type": "keyterm",
-"confidence": 0.9797,
+"confidence": 0.9805,
 "match_method": "scored",
 "preferred_label": "sabbat"
 }
@@ -976,7 +976,7 @@
 {
 "id": "keyterm:Offering",
 "type": "keyterm",
-"confidence": 0.6805,
+"confidence": 0.6849,
 "match_method": "scored",
 "preferred_label": "offrande"
 }
@@ -1856,14 +1856,14 @@
 {
 "id": "keyterm:Offering",
 "type": "keyterm",
-"confidence": 0.6638,
+"confidence": 0.6585,
 "match_method": "scored",
 "preferred_label": "offrande"
 },
 {
 "id": "keyterm:Slaughtering",
 "type": "keyterm",
-"confidence": 0.583,
+"confidence": 0.5797,
 "match_method": "scored",
 "preferred_label": "immolation"
 }
@@ -7980,18 +7980,18 @@
 "preferred_label": "cyprès"
 },
 {
-"id": "flora:Cypress",
-"type": "flora",
-"confidence": 0.5642,
-"match_method": "scored",
-"preferred_label": "cyprès"
-},
-{
 "id": "flora:Juniper",
 "type": "flora",
 "confidence": 0.5642,
 "match_method": "scored",
 "preferred_label": "genévrier de Grèce"
+},
+{
+"id": "flora:Cypress",
+"type": "flora",
+"confidence": 0.5642,
+"match_method": "scored",
+"preferred_label": "cyprès"
 }
 ]
 }
@@ -9981,7 +9981,7 @@
 {
 "id": "keyterm:Salvation",
 "type": "keyterm",
-"confidence": 0.5693,
+"confidence": 0.5691,
 "match_method": "scored",
 "preferred_label": "salut"
 }
@@ -10735,7 +10735,7 @@
 {
 "id": "group:Shimei",
 "type": "group",
-"confidence": 0.616,
+"confidence": 0.6143,
 "match_method": "scored",
 "preferred_label": "famille de Schimeï"
 }
@@ -11837,59 +11837,6 @@
 "start_ref_usfm": "MAT 9:23",
 "end_ref": "40009024",
 "end_ref_usfm": "MAT 9:24"
-}
-],
-"resource": [],
-"acai": []
-}
-},
-{
-"content_id": "467016",
-"reference_id": 25870,
-"version": "1.0.4",
-"title": "Se renseigner",
-"media_type": "Text",
-"index_reference": "se renseigner",
-"language": "fra",
-"review_level": "None",
-"content": "<h1>Se renseigner</h1><h2>Définition :</h2><p>&quot;Le terme &quot; se renseigner&quot; signifie demander une information à quelqu&apos;un.</p><ul><li><p>L&apos; Ancien Testament a mentionné plusieurs cas où le peuple se renseignait sur Dieu.</p></li><li><p>Le mot peut aussi être utilisé par un roi ou un officier du gouvernement faisant une recherche dans un document officiel enregisté.</p></li></ul>",
-"associations": {
-"passage": [
-{
-"start_ref": "02018015",
-"start_ref_usfm": "EXO 18:15",
-"end_ref": "02018015",
-"end_ref_usfm": "EXO 18:15"
-},
-{
-"start_ref": "05019018",
-"start_ref_usfm": "DEU 19:18",
-"end_ref": "05019018",
-"end_ref_usfm": "DEU 19:18"
-},
-{
-"start_ref": "15007014",
-"start_ref_usfm": "EZR 7:14",
-"end_ref": "15007014",
-"end_ref_usfm": "EZR 7:14"
-},
-{
-"start_ref": "18010007",
-"start_ref_usfm": "JOB 10:7",
-"end_ref": "18010007",
-"end_ref_usfm": "JOB 10:7"
-},
-{
-"start_ref": "26020001",
-"start_ref_usfm": "EZK 20:1",
-"end_ref": "26020001",
-"end_ref_usfm": "EZK 20:1"
-},
-{
-"start_ref": "26020030",
-"start_ref_usfm": "EZK 20:30",
-"end_ref": "26020032",
-"end_ref_usfm": "EZK 20:32"
 }
 ],
 "resource": [],
@@ -25269,7 +25216,15 @@
 "language": "fra"
 }
 ],
-"acai": []
+"acai": [
+{
+"id": "realia:Doorstep",
+"type": "realia",
+"confidence": 0.5605,
+"match_method": "scored",
+"preferred_label": "seuil"
+}
+]
 }
 },
 {
@@ -25468,14 +25423,14 @@
 {
 "id": "place:Moreh",
 "type": "place",
-"confidence": 0.6073,
+"confidence": 0.6071,
 "match_method": "scored",
 "preferred_label": "chênes de Moré"
 },
 {
 "id": "group:Shechem",
 "type": "group",
-"confidence": 0.6073,
+"confidence": 0.6071,
 "match_method": "scored",
 "preferred_label": "Sichémites"
 }
@@ -26813,7 +26768,7 @@
 {
 "id": "group:Simeon",
 "type": "group",
-"confidence": 0.8057,
+"confidence": 0.8162,
 "match_method": "scored",
 "preferred_label": "tribu de Siméon"
 }

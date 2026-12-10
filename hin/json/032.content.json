@@ -143,7 +143,7 @@
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.5627,
+"confidence": 0.5685,
 "match_method": "scored",
 "preferred_label": "यरूशलेम"
 }
@@ -517,7 +517,7 @@
 {
 "id": "place:JerichoValley",
 "type": "place",
-"confidence": 0.6067,
+"confidence": 0.6066,
 "match_method": "scored",
 "preferred_label": "यरीहो की तराई"
 }
@@ -2704,7 +2704,7 @@
 {
 "id": "group:Judah",
 "type": "group",
-"confidence": 0.7595,
+"confidence": 0.7806,
 "match_method": "scored",
 "preferred_label": "यहूदा का गोत्र"
 }
@@ -2781,14 +2781,14 @@
 {
 "id": "group:Judah",
 "type": "group",
-"confidence": 0.5892,
+"confidence": 0.5901,
 "match_method": "scored",
 "preferred_label": "यहूदा का गोत्र"
 },
 {
 "id": "person:Judah.4",
 "type": "person",
-"confidence": 0.5712,
+"confidence": 0.5721,
 "match_method": "scored",
 "preferred_label": "यहूदा"
 }
@@ -3602,6 +3602,20 @@
 "confidence": 1.0,
 "match_method": "content_id",
 "preferred_label": "यहूदिया"
+},
+{
+"id": "person:Judah.4",
+"type": "person",
+"confidence": 0.5916,
+"match_method": "scored",
+"preferred_label": "यहूदा"
+},
+{
+"id": "group:Judah",
+"type": "group",
+"confidence": 0.5851,
+"match_method": "scored",
+"preferred_label": "यहूदा का गोत्र"
 }
 ]
 }

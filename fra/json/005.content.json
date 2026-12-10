@@ -1617,7 +1617,7 @@
 {
 "id": "place:CarmelMount",
 "type": "place",
-"confidence": 0.5835,
+"confidence": 0.5798,
 "match_method": "scored",
 "preferred_label": "mont Carmel"
 }
@@ -1753,7 +1753,7 @@
 {
 "id": "realia:Chariot",
 "type": "realia",
-"confidence": 0.6493,
+"confidence": 0.6585,
 "match_method": "scored",
 "preferred_label": "char"
 }
@@ -2769,7 +2769,7 @@
 {
 "id": "place:Chaldea",
 "type": "place",
-"confidence": 0.7899,
+"confidence": 0.7919,
 "match_method": "scored",
 "preferred_label": "Chaldée"
 }
@@ -5829,7 +5829,7 @@
 {
 "id": "realia:WingedCreature",
 "type": "realia",
-"confidence": 0.7712,
+"confidence": 0.7792,
 "match_method": "scored",
 "preferred_label": "créature ailée"
 }
@@ -12475,14 +12475,14 @@
 {
 "id": "person:David",
 "type": "person",
-"confidence": 0.6133,
+"confidence": 0.6253,
 "match_method": "scored",
 "preferred_label": "David"
 },
 {
 "id": "place:Jerusalem",
 "type": "place",
-"confidence": 0.5649,
+"confidence": 0.5586,
 "match_method": "scored",
 "preferred_label": "Jérusalem"
 }
@@ -22761,6 +22761,77 @@
 }
 },
 {
+"content_id": "467016",
+"reference_id": 25870,
+"version": "1.0.4",
+"title": "consulter, rechercher, faire des recherches, inspecter, s'enquérir",
+"media_type": "Text",
+"index_reference": "consulter rechercher faire des recherches inspecter senquérir",
+"language": "fra",
+"review_level": "None",
+"content": "<h1>consulter, rechercher, faire des recherches, inspecter, s&apos;enquérir</h1><h2>Définition</h2><p>«&nbsp;Consulter&nbsp;» l&apos;Éternel signifie lui poser une question, lui demander sa direction.</p><ul><li><p>L&apos;Ancien Testament mentionne de nombreuses occasions auxquelles le peuple ou des individus consultent Dieu.</p></li><li><p>L&apos;Ancien Testament mentionne aussi des cas où un roi ou un fonctionnaire fait des recherches dans des documents officiels.</p></li></ul><h2>Passages de la Bible</h2><ul><li><p><data class=\"bible-ref\" data-start-ref=\"05019018\" data-end-ref=\"05019018\">Deutéronome 19.18</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"26020001\" data-end-ref=\"26020001\">Ézéchiel 20.1</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"26020030\" data-end-ref=\"26020032\">Ézéchiel 20.30–32</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"15007014\" data-end-ref=\"15007014\">Esdras 7.14</data></p></li><li><p><data class=\"bible-ref\" data-start-ref=\"18010007\" data-end-ref=\"18010007\">Job 10.7</data></p></li></ul><h2>Données sur les mots grecs et hébreux</h2><ul><li><p>Lexique Strong&nbsp;: H1240, H1245, H1875, G18300</p></li></ul>",
+"associations": {
+"passage": [
+{
+"start_ref": "02018015",
+"start_ref_usfm": "EXO 18:15",
+"end_ref": "02018015",
+"end_ref_usfm": "EXO 18:15"
+},
+{
+"start_ref": "05019018",
+"start_ref_usfm": "DEU 19:18",
+"end_ref": "05019018",
+"end_ref_usfm": "DEU 19:18"
+},
+{
+"start_ref": "15007014",
+"start_ref_usfm": "EZR 7:14",
+"end_ref": "15007014",
+"end_ref_usfm": "EZR 7:14"
+},
+{
+"start_ref": "18010007",
+"start_ref_usfm": "JOB 10:7",
+"end_ref": "18010007",
+"end_ref_usfm": "JOB 10:7"
+},
+{
+"start_ref": "26020001",
+"start_ref_usfm": "EZK 20:1",
+"end_ref": "26020001",
+"end_ref_usfm": "EZK 20:1"
+},
+{
+"start_ref": "26020030",
+"start_ref_usfm": "EZK 20:30",
+"end_ref": "26020032",
+"end_ref_usfm": "EZK 20:32"
+},
+{
+"start_ref": "05019017",
+"start_ref_usfm": "DEU 19:17",
+"end_ref": "05019019",
+"end_ref_usfm": "DEU 19:19"
+},
+{
+"start_ref": "15007014",
+"start_ref_usfm": "EZR 7:14",
+"end_ref": "15007016",
+"end_ref_usfm": "EZR 7:16"
+},
+{
+"start_ref": "18010004",
+"start_ref_usfm": "JOB 10:4",
+"end_ref": "18010007",
+"end_ref_usfm": "JOB 10:7"
+}
+],
+"resource": [],
+"acai": []
+}
+},
+{
 "content_id": "466777",
 "reference_id": 25610,
 "version": "1.0.4",
@@ -28388,14 +28459,14 @@
 {
 "id": "flora:Fir",
 "type": "flora",
-"confidence": 0.8194,
+"confidence": 0.8317,
 "match_method": "scored",
 "preferred_label": "cyprès"
 },
 {
 "id": "flora:Juniper",
 "type": "flora",
-"confidence": 0.6694,
+"confidence": 0.6817,
 "match_method": "scored",
 "preferred_label": "genévrier de Grèce"
 }
